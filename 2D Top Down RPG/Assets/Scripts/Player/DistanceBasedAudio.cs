@@ -5,8 +5,9 @@ public class DistanceBasedAudio : MonoBehaviour
     // Sesi çalacak olan "hoparlör" bileþeni
     public AudioSource audioSource;
 
-    // Mesafeyi ölçmek için oyuncunun Transform'u
-    public Transform player;
+    // --- DEÐÝÞÝKLÝK: Player deðiþkenini kaldýrdýk ---
+    // public Transform player; // ARTIK GEREK YOK
+    // ----------------------------------------------
 
     // Sesin duyulabileceði maksimum uzaklýk
     public float maxDistance = 5f;
@@ -15,26 +16,28 @@ public class DistanceBasedAudio : MonoBehaviour
     // Her frame'de çalýþýr
     void Update()
     {
-        // 1. Oyuncu ile bu obje (su) arasýndaki mesafeyi hesapla
-        float distance = Vector3.Distance(player.position, transform.position);
+        // --- YENÝ: Player'ý Singleton üzerinden bul ---
+        // Eðer Player henüz oluþmadýysa veya sahne geçiþinde yok olduysa hata verme, bekle.
+        if (PlayerController.Instance == null) return;
 
-        // 2. Mesafeye göre ses seviyesini (yüzdesini) hesapla
+        // Player'ýn pozisyonunu Singleton Instance üzerinden al
+        Vector3 playerPosition = PlayerController.Instance.transform.position;
+        // -----------------------------------------------------
+
+        // 1. Mesafe hesapla (Otomatik bulunan pozisyona göre)
+        float distance = Vector3.Distance(playerPosition, transform.position);
+
+        // 2. Ses seviyesini hesapla
         float volumePercent = 1f - (distance / maxDistance);
 
-        // 3. Bulunan yüzdeyi 'maxVolume' ile çarparak nihai sesi ayarla
+        // 3. Sesi uygula
         audioSource.volume = Mathf.Clamp01(volumePercent * maxVolume);
     }
 
-    // --- YENÝ EKLENEN FONKSÝYON ---
-    // Bu fonksiyon SADECE Unity Editör'de çalýþýr
-    // ve objeyi Sahnede seçtiðinizde görünür hale gelir.
+    // Editörde etki alanýný görmek için
     private void OnDrawGizmosSelected()
     {
-        // 1. Gizmo'nun (çizginin) rengini beyaz yap
         Gizmos.color = Color.white;
-
-        // 2. Bu objenin pozisyonunu (transform.position) merkez alarak,
-        // 'maxDistance' yarýçapýnda bir daire (WireSphere) çiz
         Gizmos.DrawWireSphere(transform.position, maxDistance);
     }
 }

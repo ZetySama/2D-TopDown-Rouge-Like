@@ -4,19 +4,19 @@ using System.Runtime.CompilerServices;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class PlayerController : MonoBehaviour
+// DEÐÝÞÝKLÝK 1: Singleton<PlayerController>'dan miras alýyor
+public class PlayerController : Singleton<PlayerController>
 {
     public bool FacingLeft { get { return facingLeft; } set { facingLeft = value; } }
-    public static PlayerController Instance;
+
+    // DEÐÝÞÝKLÝK 2: 'Instance' deðiþkenini sildik çünkü Singleton sýnýfýndan otomatik geliyor.
 
     [SerializeField] private float moveSpeed = 1f;
     [SerializeField] private float dashSpeed = 4f;
     [SerializeField] private TrailRenderer myTrailRenderer;
 
-    // --- YENÝ SES DEÐÝÞKENÝ ---
     [Tooltip("Dash AudioSource'u")]
-    [SerializeField] private AudioSource dashSound; // <-- YENÝ
-    // ----------------------------
+    [SerializeField] private AudioSource dashSound;
 
     private PlayerControls playerControls;
     private Vector2 movement;
@@ -27,9 +27,11 @@ public class PlayerController : MonoBehaviour
     private bool facingLeft = false;
     private bool isDashing = false;
 
-    private void Awake()
+    // DEÐÝÞÝKLÝK 3: 'protected override void Awake()' yapýldý ve 'base.Awake()' eklendi.
+    protected override void Awake()
     {
-        Instance = this;
+        base.Awake(); // Singleton kurulumunu yap (Kalýcý ol)
+
         playerControls = new PlayerControls();
         rb = GetComponent<Rigidbody2D>();
         myAanimator = GetComponent<Animator>();
@@ -46,9 +48,11 @@ public class PlayerController : MonoBehaviour
         playerControls.Enable();
     }
 
-    private void OnDisable() // <-- EKSÝK METOT (Eklemeniz iyi bir pratiktir)
+    private void OnDisable()
     {
-        playerControls.Disable();
+        // Null kontrolü (Player yok edilirken hata vermemesi için)
+        if (playerControls != null)
+            playerControls.Disable();
     }
 
     private void PlayerInput()
@@ -76,6 +80,9 @@ public class PlayerController : MonoBehaviour
 
     private void AdjustPlayerFacingDirection()
     {
+        // Kamera yoksa hata vermemesi için kontrol
+        if (Camera.main == null) return;
+
         Vector2 mousePos = Mouse.current.position.ReadValue();
         Vector3 playerScreenPoint = Camera.main.WorldToScreenPoint(transform.position);
 
@@ -99,12 +106,10 @@ public class PlayerController : MonoBehaviour
             moveSpeed *= dashSpeed;
             myTrailRenderer.emitting = true;
 
-            // --- YENÝ SES ÇALMA KODU ---
             if (dashSound != null)
             {
-                dashSound.Play(); // <-- YENÝ
+                dashSound.Play();
             }
-            // ---------------------------
 
             StartCoroutine(EndDashRoutine());
         }

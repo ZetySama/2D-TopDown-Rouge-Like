@@ -510,7 +510,7 @@ MonoBehaviour:
   chaseMoveSpeed: 5
   patrolWaitTime: 2
   patrolRadius: 5
-  wallCheckDistance: 1
+  wallCheckDistance: 2
   wallLayer:
     serializedVersion: 2
     m_Bits: 768

@@ -1,45 +1,51 @@
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
+using System.IO;
 
-public class SceneSwitcher : MonoBehaviour
+public class QuickSceneMenu : EditorWindow
 {
-    // --- BURAYI KENDÝ SAHNE ÝSÝMLERÝNE GÖRE DÜZENLE ---
-
-    // Menüde "Scenes" -> "Ana Menü" seçeneðini oluþturur
-    [MenuItem("Scenes/Ana Menü")]
-    public static void OpenMainMenu()
+    // Üst menüde görünecek baþlýk
+    [MenuItem("Oyun Sahneleri/Sahne Seçici Penceresi")]
+    public static void ShowWindow()
     {
-        OpenScene("MainMenu"); // Sahne dosyanýn adý neyse onu yaz
+        // Pencereyi aç
+        GetWindow<QuickSceneMenu>("Sahneler");
     }
 
-    // Menüde "Scenes" -> "Level 1" seçeneðini oluþturur
-    [MenuItem("Scenes/Level 1")]
-    public static void OpenLevel1()
-    {
-        // Görüntüdeki sahne adýna istinaden:
-        OpenScene("Scene1");
-    }
+    // Scroll (kaydýrma) pozisyonunu tutmak için
+    Vector2 scrollPos;
 
-    // Menüde "Scenes" -> "Level 2" seçeneðini oluþturur
-    [MenuItem("Scenes/Level 2")]
-    public static void OpenLevel2()
+    void OnGUI()
     {
-        // Görüntüdeki sahne adýna istinaden:
-        OpenScene("Scene2");
-    }
+        GUILayout.Label("Hýzlý Sahne Geçiþi", EditorStyles.boldLabel);
+        GUILayout.Space(10);
 
-    // --- BU KISIM STANDART FONKSÝYON (DOKUNMANA GEREK YOK) ---
-    static void OpenScene(string sceneName)
-    {
-        // Önce mevcut sahneyi kaydetmek ister misin diye sorar (veri kaybýný önler)
-        if (EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
+        scrollPos = EditorGUILayout.BeginScrollView(scrollPos);
+
+        // --- DEÐÝÞÝKLÝK BURADA ---
+        // Sadece "Assets/Scenes" klasöründeki sahneleri ara
+        string[] sceneGuids = AssetDatabase.FindAssets("t:Scene", new[] { "Assets/Scenes" });
+        // -------------------------
+
+        foreach (string guid in sceneGuids)
         {
-            // Sahne dosyasýný bulur ve açar
-            // Not: Sahnelerin "Assets/Scenes/" klasöründe olduðunu varsayar.
-            // Farklý yerdeyse yolu tam yazman gerekebilir (örn: "Assets/Maps/Level1.unity")
-            string path = "Assets/Scenes/" + sceneName + ".unity";
-            EditorSceneManager.OpenScene(path);
+            string path = AssetDatabase.GUIDToAssetPath(guid);
+            string sceneName = Path.GetFileNameWithoutExtension(path);
+
+            GUI.backgroundColor = Color.cyan;
+
+            if (GUILayout.Button(sceneName, GUILayout.Height(30)))
+            {
+                if (EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
+                {
+                    EditorSceneManager.OpenScene(path);
+                }
+            }
+
+            GUILayout.Space(2);
         }
+
+        EditorGUILayout.EndScrollView();
     }
 }
