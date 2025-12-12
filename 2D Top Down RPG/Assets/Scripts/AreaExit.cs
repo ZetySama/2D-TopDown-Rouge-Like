@@ -5,11 +5,11 @@ using UnityEngine.SceneManagement; // Sahne yükleme için gerekli
 
 public class AreaExit : MonoBehaviour
 {
-    [Tooltip("Yüklenecek olan sahnenin tam adý (Örn: 'Scene2')")]
     [SerializeField] private string sceneToLoad;
-
-    [Tooltip("Bu kapýnýn kimliði (Örn: 'KoydenOrmanaGiris')")]
     [SerializeField] private string sceneTransitionName;
+
+    // Geçiþten önce beklenecek süre (Fade süresine baðlý)
+    [SerializeField] private float waitToLoadTime = 1f;
 
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -19,8 +19,26 @@ public class AreaExit : MonoBehaviour
             // 1. Yöneticiye kapý adýný kaydet
             SceneManagement.Instance.SetTransitionName(sceneTransitionName);
 
-            // 2. Sahneyi yükle
-            SceneManager.LoadScene(sceneToLoad);
+            // 2. Ekraný karartma emri ver
+            UIFade.Instance.FadeToBlack();
+
+            // 3. Sahneyi yükleme coroutine'ini baþlat
+            StartCoroutine(LoadSceneRoutine());
         }
+    }
+
+    // Yükleme iþlemini yöneten Coroutine
+    private IEnumerator LoadSceneRoutine()
+    {
+        // Kararma süresi kadar bekle (Geri sayým yaparak bekleme)
+        float timer = waitToLoadTime;
+        while (timer > 0)
+        {
+            timer -= Time.deltaTime;
+            yield return null;
+        }
+
+        // Bekleme bitti, sahneyi yükle
+        SceneManager.LoadScene(sceneToLoad);
     }
 }

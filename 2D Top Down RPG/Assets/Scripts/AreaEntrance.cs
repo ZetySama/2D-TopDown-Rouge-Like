@@ -8,11 +8,18 @@ public class AreaEntrance : MonoBehaviour
 
     private void Start()
     {
+        // Eðer SceneManagement'taki isim, benim ismimle eþleþiyorsa...
         if (transitionName == SceneManagement.Instance.SceneTransitionName)
         {
+            // Player'ý bul ve benim olduðum yere ýþýnla
             PlayerController.Instance.transform.position = this.transform.position;
-            // Ýhtiyaç varsa kamera takibi için:
+
+            // Kameranýn Player'ý takip etmeye baþlamasýný saðla
             CameraController.Instance.SetPlayerCameraFollow();
+
+            // Sahneye girince ekraný aydýnlat
+            UIFade.Instance.FadeToClear();
+            // --------------------------
         }
     }
 }
