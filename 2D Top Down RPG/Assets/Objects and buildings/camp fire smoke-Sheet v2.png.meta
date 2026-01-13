@@ -1,0 +1,438 @@
+fileFormatVersion: 2
+guid: 968e4ef0535c21e4d98a9bbf3fb0bc56
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8513682278000951006
+    second: camp fire smoke-Sheet v2_0
+  - first:
+      213: -1666874567453354971
+    second: camp fire smoke-Sheet v2_1
+  - first:
+      213: -6106504907288481321
+    second: camp fire smoke-Sheet v2_2
+  - first:
+      213: -6399955628976307974
+    second: camp fire smoke-Sheet v2_3
+  - first:
+      213: 449871759733020373
+    second: camp fire smoke-Sheet v2_4
+  - first:
+      213: -7900678451505425941
+    second: camp fire smoke-Sheet v2_5
+  - first:
+      213: -1726542987935014440
+    second: camp fire smoke-Sheet v2_6
+  - first:
+      213: -5207681844390718963
+    second: camp fire smoke-Sheet v2_7
+  - first:
+      213: -6595674687363762632
+    second: camp fire smoke-Sheet v2_8
+  - first:
+      213: 2731386145119397924
+    second: camp fire smoke-Sheet v2_9
+  - first:
+      213: -2068407047402161852
+    second: camp fire smoke-Sheet v2_10
+  - first:
+      213: 7745759821815795364
+    second: camp fire smoke-Sheet v2_11
+  - first:
+      213: -7070454100896208694
+    second: camp fire smoke-Sheet v2_12
+  - first:
+      213: -5389037385473587930
+    second: camp fire smoke-Sheet v2_13
+  - first:
+      213: -742389071204425740
+    second: camp fire smoke-Sheet v2_14
+  - first:
+      213: -5726368592901458726
+    second: camp fire smoke-Sheet v2_15
+  - first:
+      213: -7115527836674725870
+    second: camp fire smoke-Sheet v2_16
+  - first:
+      213: 3899301874522463311
+    second: camp fire smoke-Sheet v2_17
+  - first:
+      213: -7120216822578382614
+    second: camp fire smoke-Sheet v2_18
+  - first:
+      213: -7482493357425585341
+    second: camp fire smoke-Sheet v2_19
+  - first:
+      213: -1571182967818559957
+    second: camp fire smoke-Sheet v2_20
+  - first:
+      213: -4539797055080419671
+    second: camp fire smoke-Sheet v2_21
+  - first:
+      213: 3125658801378840785
+    second: camp fire smoke-Sheet v2_22
+  - first:
+      213: 5274545787366742784
+    second: camp fire smoke-Sheet v2_23
+  - first:
+      213: 3598586612266890001
+    second: camp fire smoke-Sheet v2_24
+  - first:
+      213: 793606231855421767
+    second: camp fire smoke-Sheet v2_25
+  - first:
+      213: 8238885009800651267
+    second: camp fire smoke-Sheet v2_26
+  - first:
+      213: 3563415820443229939
+    second: camp fire smoke-Sheet v2_27
+  - first:
+      213: 7957718401145609447
+    second: camp fire smoke-Sheet v2_28
+  - first:
+      213: 2795559235912626420
+    second: camp fire smoke-Sheet v2_29
+  - first:
+      213: -7330005074175217226
+    second: camp fire smoke-Sheet v2_30
+  - first:
+      213: -8853015166171874082
+    second: camp fire smoke-Sheet v2_31
+  - first:
+      213: -7242853771231336240
+    second: camp fire smoke-Sheet v2_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: camp fire smoke-Sheet v2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edef8c6aceca62670800000000000000
+      internalID: 8513682278000951006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camp fire smoke-Sheet v2_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5245fc199621ed8e0800000000000000
+      internalID: -1666874567453354971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camp fire smoke-Sheet v2_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1f3e5f326514ba0800000000000000
+      internalID: -6106504907288481321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camp fire smoke-Sheet v2_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af00b9c834ace27a0800000000000000
+      internalID: -6399955628976307974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camp fire smoke-Sheet v2_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 16
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6dd516bf34e3600800000000000000
+      internalID: 449871759733020373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camp fire smoke-Sheet v2_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be19f65dec62b5290800000000000000
+      internalID: -7900678451505425941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camp fire smoke-Sheet v2_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 16
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d121b2dc461a08e0800000000000000
+      internalID: -1726542987935014440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camp fire smoke-Sheet v2_7
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 16
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0217d934f89ab7b0800000000000000
+      internalID: -5207681844390718963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: camp fire smoke-Sheet v2_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 16
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836b5a531d47774a0800000000000000
+      internalID: -6595674687363762632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2c569235dbedb304098ff31b3ee339e1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      camp fire smoke-Sheet v2_0: 8513682278000951006
+      camp fire smoke-Sheet v2_1: -1666874567453354971
+      camp fire smoke-Sheet v2_2: -6106504907288481321
+      camp fire smoke-Sheet v2_3: -6399955628976307974
+      camp fire smoke-Sheet v2_4: 449871759733020373
+      camp fire smoke-Sheet v2_5: -7900678451505425941
+      camp fire smoke-Sheet v2_6: -1726542987935014440
+      camp fire smoke-Sheet v2_7: -5207681844390718963
+      camp fire smoke-Sheet v2_8: -6595674687363762632
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

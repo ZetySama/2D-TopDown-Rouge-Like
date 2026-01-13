@@ -265,7 +265,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DistanceBasedAudio
   audioSource: {fileID: 7405246913923570908}
   maxDistance: 5
-  maxVolume: 0.8
+  maxVolume: 0.5
 --- !u!1 &3845996523624753727
 GameObject:
   m_ObjectHideFlags: 0
