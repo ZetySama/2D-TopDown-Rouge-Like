@@ -30,7 +30,7 @@ public class ActiveInventory : MonoBehaviour
         ToggleActiveHighlight(numValue - 1);
     }
 
-    private void ToggleActiveHighlight(int indexNum)  // Bu fonksiyon aktif envanter slotunu deðiþtirir
+    private void ToggleActiveHighlight(int indexNum)
     {
         activeSlotIndexNum = indexNum;
 

@@ -1,36 +1,33 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.InputSystem; // 1. BU KÜTÜPHANEYÝ MUTLAKA EKLE
+using UnityEngine.InputSystem; // 1. BU KÜTÜPHANEYÝ EKLE
 
 public class Staff : MonoBehaviour, IWeapon
 {
-    // Input sistemini tanýmlýyoruz
+    // Input Sistemini dinlemek için gerekli deðiþken
     private PlayerControls playerControls;
 
-    // --- UNITY METOTLARI ---
+    // --- UNITY METOTLARI (Setup) ---
 
     private void Awake()
     {
-        // Kontrolleri oluþtur
         playerControls = new PlayerControls();
     }
 
     private void OnEnable()
     {
-        // Script açýlýnca dinlemeyi baþlat
         playerControls.Enable();
     }
 
     private void OnDisable()
     {
-        // Script kapanýnca dinlemeyi durdur
         playerControls.Disable();
     }
 
     private void Start()
     {
-        // Týklama olduðunda Attack fonksiyonunu çalýþtýr
+        // Fareye týklandýðýnda Attack fonksiyonunu çalýþtýr
         playerControls.Combat.Attack.started += _ => Attack();
     }
 
@@ -44,23 +41,23 @@ public class Staff : MonoBehaviour, IWeapon
     public void Attack()
     {
         Debug.Log("Staff Attack");
-
-        // Asalar genelde animasyon bitiþini beklemez, büyüyü hemen atar.
-        // Ama þimdilik Sword mantýðýyla ayný býrakýyorum.
+        // Asa saldýrýsý anlýk olduðu için attacking durumunu hemen kapatýyoruz
         ActiveWeapon.Instance.ToggleIsAttacking(false);
     }
 
     private void MouseFollowWithOffset()
     {
-        // HATA ÇÖZÜMÜ: Input.mousePosition yerine bunu kullanýyoruz
+        // Eski kod: Vector3 mousePos = Input.mousePosition;
+        // YENÝ KOD:
         if (Mouse.current == null) return;
         Vector3 mousePos = Mouse.current.position.ReadValue();
 
-        // PlayerController.Instance.transform.position kullanarak oyuncu konumunu alýyoruz
         Vector3 playerScreenPoint = Camera.main.WorldToScreenPoint(PlayerController.Instance.transform.position);
 
+        // Açýyý hesapla
         float angle = Mathf.Atan2(mousePos.y, mousePos.x) * Mathf.Rad2Deg;
 
+        // Fare oyuncunun solunda mý saðýnda mý kontrolü
         if (mousePos.x < playerScreenPoint.x)
         {
             ActiveWeapon.Instance.transform.rotation = Quaternion.Euler(0, -180, angle);
