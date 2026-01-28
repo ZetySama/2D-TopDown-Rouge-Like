@@ -1,7 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.UI; // <-- UI (Slider) için gerekli
+using UnityEngine.UI; // <-- UI (Slider) iï¿½in gerekli
 
 public class EnemyHealth : MonoBehaviour
 {
@@ -9,7 +9,7 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField] private Slider healthSlider;
 
 
-    [Tooltip("Ölüm animasyonunun yaklaþýk ne kadar sürdüðü (saniye).")]
+    [Tooltip("ï¿½lï¿½m animasyonunun yaklaï¿½ï¿½k ne kadar sï¿½rdï¿½ï¿½ï¿½ (saniye).")]
     [SerializeField] private float deathAnimationTime = 1f;
     private Animator myAnimator;
     private Collider2D myCollider;
@@ -17,9 +17,9 @@ public class EnemyHealth : MonoBehaviour
     private Rigidbody2D rb;
     private bool isDead = false;
 
-    // --- SES DEÐÝÞKENLERÝ ---
+    // --- SES DEï¿½ï¿½ï¿½KENLERï¿½ ---
     [SerializeField] private AudioSource deathsound;
-    [SerializeField] private AudioSource takeDamageSound; // <-- YENÝ (Hasar alma sesini buraya atayýn)
+    [SerializeField] private AudioSource takeDamageSound; // <-- YENï¿½ (Hasar alma sesini buraya atayï¿½n)
     // -------------------------
 
     private int currentHealth;
@@ -48,11 +48,11 @@ public class EnemyHealth : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
-        // Eðer zaten ölüyorsa, tekrar hasar almasýn (ve ses çalmasýn)
+        // Eï¿½er zaten ï¿½lï¿½yorsa, tekrar hasar almasï¿½n (ve ses ï¿½almasï¿½n)
         if (isDead) return;
 
-        // --- YENÝ EKLENEN KISIM ---
-        // Hasar aldýðýnda sesi çal
+        // --- YENï¿½ EKLENEN KISIM ---
+        // Hasar aldï¿½ï¿½ï¿½nda sesi ï¿½al
         if (takeDamageSound != null)
         {
             takeDamageSound.Play();
@@ -79,21 +79,21 @@ public class EnemyHealth : MonoBehaviour
         if (currentHealth <= 0 && !isDead) 
         {
             isDead = true;
-            Debug.Log(gameObject.name + " öldü!");
+            Debug.Log(gameObject.name + " Ã¶ldÃ¼!");
 
             // 1. Animasyonu tetikle
             if (myAnimator) myAnimator.SetTrigger("Death");
 
-            // 2. Ölüm sesini çal
+            // 2. ï¿½lï¿½m sesini ï¿½al
             if (deathsound) deathsound.Play();
 
-            // 3. Düþmaný "pasif" hale getir
+            // 3. Dï¿½ï¿½manï¿½ "pasif" hale getir
             if (pathfinding) pathfinding.enabled = false;
             if (myCollider) myCollider.enabled = false;
-            if (rb) rb.velocity = Vector2.zero;
+            if (rb) rb.linearVelocity = Vector2.zero;
             if (knockback) knockback.enabled = false;
 
-            // 4. Can barýný gizle
+            // 4. Can barï¿½nï¿½ gizle
             if (healthSlider != null)
             {
                 healthSlider.gameObject.SetActive(false);
@@ -107,13 +107,13 @@ public class EnemyHealth : MonoBehaviour
     {
         float soundDelay = 0f;
 
-        // Ölüm sesi klibinin uzunluðunu al
+        // ï¿½lï¿½m sesi klibinin uzunluï¿½unu al
         if (deathsound != null && deathsound.clip != null)
         {
             soundDelay = deathsound.clip.length;
         }
 
-        // Animasyon ve ses süresinden en uzun olaný bekle
+        // Animasyon ve ses sï¿½resinden en uzun olanï¿½ bekle
         float timeToWait = Mathf.Max(animationDelay, soundDelay);
 
         yield return new WaitForSeconds(timeToWait);

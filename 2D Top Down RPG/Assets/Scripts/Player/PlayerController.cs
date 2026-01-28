@@ -5,7 +5,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 // DEÐÝÞÝKLÝK 1: Singleton<PlayerController>'dan miras alýyor
-public class PlayerController : Singleton<PlayerController>
+public class PlayerController : Singleton<PlayerController> 
 {
     public bool FacingLeft { get { return facingLeft; } set { facingLeft = value; } }
 
@@ -14,6 +14,7 @@ public class PlayerController : Singleton<PlayerController>
     [SerializeField] private float moveSpeed = 1f;
     [SerializeField] private float dashSpeed = 4f;
     [SerializeField] private TrailRenderer myTrailRenderer;
+    [SerializeField] private Transform weaponCollider;
 
     [Tooltip("Dash AudioSource'u")]
     [SerializeField] private AudioSource dashSound;
@@ -54,6 +55,12 @@ public class PlayerController : Singleton<PlayerController>
         if (playerControls != null)
             playerControls.Disable();
     }
+
+    public Transform GetWeaponCollider()
+    {
+        return weaponCollider;
+    }
+
 
     private void PlayerInput()
     {

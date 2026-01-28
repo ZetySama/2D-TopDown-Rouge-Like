@@ -2,11 +2,11 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-// HATA BURADAYDI: "KnockBack" idi, "Knockback" olmalý (küçük 'b')
+// HATA BURADAYDI: "KnockBack" idi, "Knockback" olmalï¿½ (kï¿½ï¿½ï¿½k 'b')
 public class Knockback : MonoBehaviour
 {
-    // Dýþarýdan okunabilen, ancak sadece bu script tarafýndan ayarlanabilen bir özellik (property).
-    // Diðer script'ler (mesela PlayerMovement) bu objenin þu an geri tepme yaþayýp yaþamadýðýný
+    // Dï¿½ï¿½arï¿½dan okunabilen, ancak sadece bu script tarafï¿½ndan ayarlanabilen bir ï¿½zellik (property).
+    // Diï¿½er script'ler (mesela PlayerMovement) bu objenin ï¿½u an geri tepme yaï¿½ayï¿½p yaï¿½amadï¿½ï¿½ï¿½nï¿½
     // buradan kontrol edebilir.
     public bool gettingKnockedBack { get; private set; }
 
@@ -24,26 +24,26 @@ public class Knockback : MonoBehaviour
     {
         gettingKnockedBack = true;
 
-        // Geri tepme yönünü ve kuvvetini hesapla
-        // (Bizim Pozisyonumuz - Hasar Verenin Pozisyonu) = Hasar verenden uzaða doðru bir yön vektörü
+        // Geri tepme yï¿½nï¿½nï¿½ ve kuvvetini hesapla
+        // (Bizim Pozisyonumuz - Hasar Verenin Pozisyonu) = Hasar verenden uzaï¿½a doï¿½ru bir yï¿½n vektï¿½rï¿½
         Vector2 difference = (transform.position - damageSource.position).normalized * knockBackThrust * rb.mass;
 
-        // Anlýk bir kuvvet uygula (Impulse)
+        // Anlï¿½k bir kuvvet uygula (Impulse)
         rb.AddForce(difference, ForceMode2D.Impulse);
 
-        // Geri tepmeyi durduracak olan Coroutine'i (zamanlayýcýyý) baþlat
+        // Geri tepmeyi durduracak olan Coroutine'i (zamanlayï¿½cï¿½yï¿½) baï¿½lat
         StartCoroutine(KnockRoutine());
     }
 
     private IEnumerator KnockRoutine()
     {
-        // Belirlenen 'knockBackTime' süresi kadar (0.2 saniye) bekle
+        // Belirlenen 'knockBackTime' sï¿½resi kadar (0.2 saniye) bekle
         yield return new WaitForSeconds(knockBackTime);
 
-        // Süre dolunca, geri tepmeden kaynaklanan tüm hýzý sýfýrla (kaymayý durdur)
-        rb.velocity = Vector2.zero;
+        // Sï¿½re dolunca, geri tepmeden kaynaklanan tï¿½m hï¿½zï¿½ sï¿½fï¿½rla (kaymayï¿½ durdur)
+        rb.linearVelocity = Vector2.zero;
 
-        // Durumu "geri tepmiyor" olarak güncelle
+        // Durumu "geri tepmiyor" olarak gï¿½ncelle
         gettingKnockedBack = false;
     }
 }

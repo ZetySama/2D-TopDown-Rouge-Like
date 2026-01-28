@@ -197,6 +197,7 @@ GameObject:
   - component: {fileID: 639170400000804170}
   - component: {fileID: 1847672921159832075}
   - component: {fileID: 8701879380742225756}
+  - component: {fileID: 4705040962966212571}
   - component: {fileID: 933793865699462221}
   - component: {fileID: 3012481590536496213}
   - component: {fileID: 7269644758675633754}
@@ -491,7 +492,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2197311755205508617}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8638d8d69d4f44446afff524fe7b917c, type: 3}
   m_Name: 
@@ -516,6 +517,36 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 768
   maxPatrolDuration: 10
+--- !u!114 &4705040962966212571
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2197311755205508617}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40f31e8e66d935e4792b0640cde1e1ce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MushroomAI
+  detectionRange: 10
+  attackRange: 0.9
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  patrolMoveSpeed: 3
+  chaseMoveSpeed: 5
+  patrolWaitTime: 2
+  patrolRadius: 5
+  wallCheckDistance: 2
+  wallLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  maxPatrolDuration: 10
+  attackCooldown: 2
+  explosionRadius: 3
+  explosionSource: {fileID: 2586229481002408645}
+  drawExplosionGizmo: 1
 --- !u!114 &933793865699462221
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -14,45 +14,45 @@ public class EnemyAI : MonoBehaviour
     private Knockback knockback;
     private Rigidbody2D rb;
 
-    // --- Kilit Mekanizmasý ---
+    // --- Kilit Mekanizmasï¿½ ---
     private bool isAttacking = false;
 
     // --- AI GENEL AYARLAR ---
-    [Header("Mesafe Ayarlarý")]
-    [Tooltip("Düþmanýn oyuncuyu fark edeceði mesafe.")]
+    [Header("Mesafe Ayarlarï¿½")]
+    [Tooltip("Dï¿½ï¿½manï¿½n oyuncuyu fark edeceï¿½i mesafe.")]
     [SerializeField] private float detectionRange = 10f;
-    [Tooltip("Düþmanýn durup saldýracaðý (veya patlayacaðý) mesafe.")]
+    [Tooltip("Dï¿½ï¿½manï¿½n durup saldï¿½racaï¿½ï¿½ (veya patlayacaï¿½ï¿½) mesafe.")]
     [SerializeField] private float attackRange = 1.5f;
     [SerializeField] private LayerMask playerLayer;
 
-    [Header("Saldýrý Ayarlarý")]
-    [Tooltip("Saldýrýlar arasý bekleme süresi.")]
+    [Header("Saldï¿½rï¿½ Ayarlarï¿½")]
+    [Tooltip("Saldï¿½rï¿½lar arasï¿½ bekleme sï¿½resi.")]
     [SerializeField] private float attackCooldown = 1.5f;
     private float timeSinceLastAttack = 0f;
 
-    [Tooltip("ÝÞARETLÝ: Saldýrýrken donar (Mantar).\nÝÞARETSÝZ: Saldýrýrken hareket edebilir (Slime).")]
+    [Tooltip("ï¿½ï¿½ARETLï¿½: Saldï¿½rï¿½rken donar (Mantar).\nï¿½ï¿½ARETSï¿½Z: Saldï¿½rï¿½rken hareket edebilir (Slime).")]
     [SerializeField] private bool lockStateOnAttack = false;
 
-    // --- SALDIRI TÝPÝNE ÖZEL AYARLAR ---
-    [Header("Slime Ayarlarý (Atýlma)")]
+    // --- SALDIRI Tï¿½Pï¿½NE ï¿½ZEL AYARLAR ---
+    [Header("Slime Ayarlarï¿½ (Atï¿½lma)")]
     [SerializeField] private float lungeForce = 12f;
 
-    [Header("Mantar Ayarlarý (Patlama)")]
+    [Header("Mantar Ayarlarï¿½ (Patlama)")]
     [SerializeField] private float explosionRadius = 3f;
     [SerializeField] private bool drawExplosionGizmo = true;
 
-    // --- GÜNCEL SES AYARI ---
-    [Tooltip("Patlama sesini çalacak olan AudioSource bileþeni.")]
+    // --- Gï¿½NCEL SES AYARI ---
+    [Tooltip("Patlama sesini ï¿½alacak olan AudioSource bileï¿½eni.")]
     [SerializeField] private AudioSource explosionSource;
     // ------------------------
 
-    [Header("Hareket Ayarlarý")]
+    [Header("Hareket Ayarlarï¿½")]
     [SerializeField] private float patrolMoveSpeed = 1f;
     [SerializeField] private float chaseMoveSpeed = 3f;
     [SerializeField] private float patrolWaitTime = 2f;
     [SerializeField] private float patrolRadius = 5f;
 
-    [Header("Duvar & Takýlma Kontrolü")]
+    [Header("Duvar & Takï¿½lma Kontrolï¿½")]
     [SerializeField] private float wallCheckDistance = 1f;
     [SerializeField] private LayerMask wallLayer;
     [SerializeField] private float maxPatrolDuration = 10f;
@@ -82,7 +82,7 @@ public class EnemyAI : MonoBehaviour
         startPosition = transform.position;
         SetNewPatrolPoint();
 
-        // Ýlk saldýrýya hazýr baþla (Beklemesiz)
+        // ï¿½lk saldï¿½rï¿½ya hazï¿½r baï¿½la (Beklemesiz)
         timeSinceLastAttack = attackCooldown;
     }
 
@@ -91,7 +91,7 @@ public class EnemyAI : MonoBehaviour
         if (playerTransform == null) return;
         if (knockback != null && knockback.gettingKnockedBack) return;
 
-        // KÝLÝT KONTROLÜ (Mantar saldýrýyorsa düþünmeyi durdur)
+        // Kï¿½Lï¿½T KONTROLï¿½ (Mantar saldï¿½rï¿½yorsa dï¿½ï¿½ï¿½nmeyi durdur)
         if (isAttacking && lockStateOnAttack) return;
 
         // Durum Belirleme
@@ -103,13 +103,13 @@ public class EnemyAI : MonoBehaviour
         else if (isPlayerInDetectionRange) currentState = EnemyState.Chase;
         else currentState = EnemyState.Patrol;
 
-        // Saldýrýya Giriþ (Hareketi Durdur)
+        // Saldï¿½rï¿½ya Giriï¿½ (Hareketi Durdur)
         if (currentState == EnemyState.Attack && previousState != EnemyState.Attack)
         {
             pathfinding.enabled = false;
-            rb.velocity = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
         }
-        // Saldýrýdan Çýkýþ (Hareketi Baþlat)
+        // Saldï¿½rï¿½dan ï¿½ï¿½kï¿½ï¿½ (Hareketi Baï¿½lat)
         if (currentState != EnemyState.Attack && previousState == EnemyState.Attack)
         {
             pathfinding.enabled = true;
@@ -120,7 +120,7 @@ public class EnemyAI : MonoBehaviour
     {
         if (playerTransform == null) return;
 
-        // KÝLÝT KONTROLÜ (Mantar saldýrýyorsa hareket etme)
+        // Kï¿½Lï¿½T KONTROLï¿½ (Mantar saldï¿½rï¿½yorsa hareket etme)
         if (isAttacking && lockStateOnAttack) return;
 
         switch (currentState)
@@ -133,7 +133,7 @@ public class EnemyAI : MonoBehaviour
                 pathfinding.moveSpeed = chaseMoveSpeed;
                 Vector2 directionToPlayer = (playerTransform.position - transform.position).normalized;
 
-                // Duvar Kontrolü (Kovalarken)
+                // Duvar Kontrolï¿½ (Kovalarken)
                 RaycastHit2D hit = Physics2D.Raycast(transform.position, directionToPlayer, wallCheckDistance, wallLayer);
                 if (hit.collider != null) pathfinding.MoveTo(Vector2.zero);
                 else pathfinding.MoveTo(directionToPlayer);
@@ -145,7 +145,7 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
-    // --- PATROL FONKSÝYONLARI ---
+    // --- PATROL FONKSï¿½YONLARI ---
     private void HandlePatrol()
     {
         pathfinding.moveSpeed = patrolMoveSpeed;
@@ -183,30 +183,30 @@ public class EnemyAI : MonoBehaviour
         currentPatrolTimer = 0f;
     }
 
-    // --- SALDIRI YÖNETÝMÝ ---
+    // --- SALDIRI Yï¿½NETï¿½Mï¿½ ---
     void HandleAttack()
     {
         timeSinceLastAttack += Time.fixedDeltaTime;
 
-        // Süre dolduysa ve þu an zaten saldýrmýyorsak
+        // Sï¿½re dolduysa ve ï¿½u an zaten saldï¿½rmï¿½yorsak
         if (timeSinceLastAttack >= attackCooldown && !isAttacking)
         {
             timeSinceLastAttack = 0f;
             isAttacking = true;
 
-            // Mantar için patlama kilidini aç (Slime'da yoksa hata vermez, sadece uyarý verir)
+            // Mantar iï¿½in patlama kilidini aï¿½ (Slime'da yoksa hata vermez, sadece uyarï¿½ verir)
             myAnimator.SetBool("isExploding", true);
 
-            // Her ikisi için de saldýrý animasyonunu baþlat
+            // Her ikisi iï¿½in de saldï¿½rï¿½ animasyonunu baï¿½lat
             myAnimator.SetTrigger("Attack");
 
             // Hareketi durdur
             pathfinding.enabled = false;
-            rb.velocity = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
         }
     }
 
-    // SLIME ÝÇÝN: Saldýrý bitince kilidi aç (Animation Event ile çaðrýlýr)
+    // SLIME ï¿½ï¿½ï¿½N: Saldï¿½rï¿½ bitince kilidi aï¿½ (Animation Event ile ï¿½aï¿½rï¿½lï¿½r)
     public void FinishAttack()
     {
         isAttacking = false;
@@ -214,10 +214,10 @@ public class EnemyAI : MonoBehaviour
     }
 
     // ========================================================================
-    // EVENT FONKSÝYONLARI
+    // EVENT FONKSï¿½YONLARI
     // ========================================================================
 
-    // 1. SLIME ÝÇÝN: Atýlma (Lunge)
+    // 1. SLIME ï¿½ï¿½ï¿½N: Atï¿½lma (Lunge)
     public void ApplyAttackLunge()
     {
         if (playerTransform == null) return;
@@ -225,7 +225,7 @@ public class EnemyAI : MonoBehaviour
         rb.AddForce(directionToPlayer * lungeForce, ForceMode2D.Impulse);
     }
 
-    // 2. MANTAR ÝÇÝN: Patlama (Explosion) - Coroutine Baþlatýr
+    // 2. MANTAR ï¿½ï¿½ï¿½N: Patlama (Explosion) - Coroutine Baï¿½latï¿½r
     public void TriggerExplosion()
     {
         StartCoroutine(ExplosionRoutine());
@@ -233,7 +233,7 @@ public class EnemyAI : MonoBehaviour
 
     private IEnumerator ExplosionRoutine()
     {
-        // 1. Hasar Kontrolü
+        // 1. Hasar Kontrolï¿½
         Collider2D player = Physics2D.OverlapCircle(transform.position, explosionRadius, playerLayer);
         if (player != null)
         {
@@ -241,17 +241,17 @@ public class EnemyAI : MonoBehaviour
             // player.GetComponent<PlayerHealth>().TakeDamage(1);
         }
 
-        // 2. Sesi Çal
+        // 2. Sesi ï¿½al
         if (explosionSource != null)
         {
             explosionSource.Play();
         }
 
-        // 3. Mantarý Görünmez ve Etkisiz Yap (Ses Çalarken)
+        // 3. Mantarï¿½ Gï¿½rï¿½nmez ve Etkisiz Yap (Ses ï¿½alarken)
         GetComponent<SpriteRenderer>().enabled = false;
         GetComponent<Collider2D>().enabled = false;
         rb.simulated = false;
-        // Varsa üzerindeki Canvas'ý da kapat
+        // Varsa ï¿½zerindeki Canvas'ï¿½ da kapat
         var canvas = GetComponentInChildren<Canvas>();
         if (canvas) canvas.enabled = false;
 
@@ -262,7 +262,7 @@ public class EnemyAI : MonoBehaviour
             waitTime = explosionSource.clip.length;
         }
 
-        // Ses uzunluðu kadar (veya en az 0.1 sn) bekle
+        // Ses uzunluï¿½u kadar (veya en az 0.1 sn) bekle
         yield return new WaitForSeconds(Mathf.Max(waitTime, 0.1f));
 
         // 5. Objeyi Yok Et

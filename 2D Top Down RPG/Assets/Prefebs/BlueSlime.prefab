@@ -586,6 +586,7 @@ GameObject:
   - component: {fileID: 1717330964934735389}
   - component: {fileID: 607623800710223601}
   - component: {fileID: 5862863066949647131}
+  - component: {fileID: 703419715830764039}
   m_Layer: 0
   m_Name: BlueSlime
   m_TagString: Untagged
@@ -740,7 +741,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6310946261720273467}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8638d8d69d4f44446afff524fe7b917c, type: 3}
   m_Name: 
@@ -941,6 +942,34 @@ MonoBehaviour:
   UseImpactDirection: 0
   ScaleImpactWithMass: 0
   ScaleImpactWithSpeed: 0
+--- !u!114 &703419715830764039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6310946261720273467}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a446c308031af5343a2a54fc4aa83eef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlimeAI
+  detectionRange: 12
+  attackRange: 5
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  patrolMoveSpeed: 3
+  chaseMoveSpeed: 5
+  patrolWaitTime: 1
+  patrolRadius: 5
+  wallCheckDistance: 2
+  wallLayer:
+    serializedVersion: 2
+    m_Bits: 768
+  maxPatrolDuration: 4
+  attackCooldown: 1.5
+  lungeForce: 5
 --- !u!1 &7375877096473226577
 GameObject:
   m_ObjectHideFlags: 0
