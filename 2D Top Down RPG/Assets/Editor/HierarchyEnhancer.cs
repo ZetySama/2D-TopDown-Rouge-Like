@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEditor;
 using System.Collections.Generic;
 
-// --- 1. BÖLÜM: HÝYERARÞÝYÝ ÇÝZEN ANA SINIF ---
+// --- 1. Bï¿½Lï¿½M: Hï¿½YERARï¿½ï¿½Yï¿½ ï¿½ï¿½ZEN ANA SINIF ---
 [InitializeOnLoad]
 public class HierarchyEnhancer
 {
@@ -10,25 +10,25 @@ public class HierarchyEnhancer
     private static readonly Color LineColor = new Color(0.5f, 0.5f, 0.5f, 0.4f);
     private const int IndentWidth = 14;
 
-    // --- BAÞLANGIÇ ---
+    // --- BAï¿½LANGIï¿½ ---    
     static HierarchyEnhancer()
     {
         EditorApplication.hierarchyWindowItemOnGUI += HandleHierarchyWindowItemOnGUI;
     }
 
-    // --- HÝYERARÞÝ ÇÝZÝM DÖNGÜSÜ ---
+    // --- Hï¿½YERARï¿½ï¿½ ï¿½ï¿½Zï¿½M Dï¿½NGï¿½Sï¿½ ---
     private static void HandleHierarchyWindowItemOnGUI(int instanceID, Rect selectionRect)
     {
         GameObject obj = EditorUtility.InstanceIDToObject(instanceID) as GameObject;
         if (obj == null) return;
 
-        // 1. ÇÝZGÝLERÝ ÇÝZ (Tree Lines)
+        // 1. ï¿½ï¿½ZGï¿½LERï¿½ ï¿½ï¿½Z (Tree Lines)
         if (obj.transform.parent != null)
         {
             DrawHierarchyLines(obj, selectionRect);
         }
 
-        // 2. ÝKONLARI ÇÝZ (Custom Icons)
+        // 2. ï¿½KONLARI ï¿½ï¿½Z (Custom Icons)
         HierarchyIcon iconComponent = obj.GetComponent<HierarchyIcon>();
         if (iconComponent != null && !string.IsNullOrEmpty(iconComponent.iconName))
         {
@@ -36,7 +36,7 @@ public class HierarchyEnhancer
         }
     }
 
-    // --- ÝKON ÇÝZÝM FONKSÝYONU ---
+    // --- ï¿½KON ï¿½ï¿½Zï¿½M FONKSï¿½YONU ---
     private static void DrawCustomIcon(Rect rect, HierarchyIcon iconData)
     {
         Rect iconRect = new Rect(rect.width + rect.x - 20, rect.y, 18, 18);
@@ -51,7 +51,7 @@ public class HierarchyEnhancer
         }
     }
 
-    // --- ÇÝZGÝ ÇÝZÝM FONKSÝYONU ---
+    // --- ï¿½ï¿½ZGï¿½ ï¿½ï¿½Zï¿½M FONKSï¿½YONU ---
     private static void DrawHierarchyLines(GameObject obj, Rect rect)
     {
         float offset = -IndentWidth;
@@ -80,7 +80,7 @@ public class HierarchyEnhancer
         }
     }
 
-    // --- SAÐ TIK MENÜSÜ ---
+    // --- SAï¿½ TIK MENï¿½Sï¿½ ---
     [MenuItem("GameObject/Style/Set Icon...", false, 0)]
     private static void OpenIconWindow(MenuCommand menuCommand)
     {
@@ -92,13 +92,13 @@ public class HierarchyEnhancer
     }
 }
 
-// --- 2. BÖLÜM: ÝKON SEÇÝM PENCERESÝ (DÜZELTÝLMÝÞ LÝSTE ÝLE) ---
+// --- 2. Bï¿½Lï¿½M: ï¿½KON SEï¿½ï¿½M PENCERESï¿½ (Dï¿½ZELTï¿½LMï¿½ï¿½ Lï¿½STE ï¿½LE) ---
 public class IconPickerWindow : EditorWindow
 {
     private GameObject targetObject;
     private Vector2 scrollPos;
 
-    // --- GÜNCELLENMÝÞ VE GÜVENLÝ ÝKON LÝSTESÝ ---
+    // --- Gï¿½NCELLENMï¿½ï¿½ VE Gï¿½VENLï¿½ ï¿½KON Lï¿½STESï¿½ ---
     private readonly string[] iconNames = new string[]
     {
         // Temel
@@ -109,12 +109,12 @@ public class IconPickerWindow : EditorWindow
         "GameObject Icon", "GameManager Icon", "Camera Icon", "Light Icon", "DirectionalLight Icon",
         // Ses
         "AudioSource Icon", "AudioListener Icon", "AudioMixerController Icon",
-        // UI (Arayüz)
+        // UI (Arayï¿½z)
         "Canvas Icon", "RectTransform Icon", "Button Icon", "Text Icon", "Image Icon", "RawImage Icon", "Slider Icon", "Scrollbar Icon", "Toggle Icon", "InputField Icon", "Dropdown Icon",
         // Fizik 2D/3D
         "Rigidbody Icon", "BoxCollider Icon", "SphereCollider Icon", "CapsuleCollider Icon", "MeshCollider Icon",
         "Rigidbody2D Icon", "BoxCollider2D Icon", "CircleCollider2D Icon", "EdgeCollider2D Icon",
-        // Görselleþtirme
+        // Gï¿½rselleï¿½tirme
         "MeshRenderer Icon", "SkinnedMeshRenderer Icon", "SpriteRenderer Icon", "ParticleSystem Icon", "TrailRenderer Icon", "LineRenderer Icon",
         // Animasyon
         "Animator Icon", "Animation Icon", "Avatar Icon",
@@ -162,10 +162,10 @@ public class IconPickerWindow : EditorWindow
 
                 string iconName = iconNames[index];
 
-                // Ýkonu yüklemeyi dene
+                // ï¿½konu yï¿½klemeyi dene
                 GUIContent content = EditorGUIUtility.IconContent(iconName);
 
-                // Eðer ikon yüklenemezse yedek göster
+                // Eï¿½er ikon yï¿½klenemezse yedek gï¿½ster
                 if (content == null || content.image == null)
                 {
                     content = EditorGUIUtility.IconContent("_Help");
