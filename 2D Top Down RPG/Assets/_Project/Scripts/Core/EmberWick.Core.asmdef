@@ -1,0 +1,6 @@
+{
+  "name": "EmberWick.Core",
+  "rootNamespace": "EmberWick.Roguelite",
+  "references": ["Unity.InputSystem"],
+  "autoReferenced": true
+}

@@ -1,0 +1,6 @@
+{
+  "name": "EmberWick.Audio",
+  "rootNamespace": "EmberWick.Roguelite",
+  "references": ["EmberWick.Core"],
+  "autoReferenced": true
+}

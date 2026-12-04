@@ -97,3 +97,15 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# Gizli anahtarlar
+.env
+
+# Unity otomatik kurtarma sahneleri
+**/Assets/_Recovery/
+**/Assets/_Recovery.meta
+# Ham indirme arşivleri (açılmış PNG'ler tutulur)
+ArtSource/**/*.zip
+# Kişisel editör ayarları
+.vscode/
+**/.vscode/

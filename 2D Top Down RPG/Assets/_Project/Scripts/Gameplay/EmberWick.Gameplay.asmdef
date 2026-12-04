@@ -1,0 +1,6 @@
+{
+  "name": "EmberWick.Gameplay",
+  "rootNamespace": "EmberWick.Roguelite",
+  "references": ["EmberWick.Core","Unity.InputSystem","Unity.Cinemachine","Unity.RenderPipelines.Universal.Runtime","Unity.RenderPipelines.Core.Runtime","Unity.TextMeshPro","UnityEngine.UI","Unity.Timeline"],
+  "autoReferenced": true
+}

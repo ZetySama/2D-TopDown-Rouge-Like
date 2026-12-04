@@ -1,0 +1,6 @@
+{
+  "name": "EmberWick.UI",
+  "rootNamespace": "EmberWick.Roguelite",
+  "references": ["EmberWick.Core","Unity.InputSystem","Unity.TextMeshPro","UnityEngine.UI"],
+  "autoReferenced": true
+}

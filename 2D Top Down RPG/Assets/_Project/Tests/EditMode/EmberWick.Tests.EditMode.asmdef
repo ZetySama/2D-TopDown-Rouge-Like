@@ -1,0 +1,10 @@
+{
+  "name": "EmberWick.Tests.EditMode",
+  "rootNamespace": "EmberWick.Roguelite.Tests",
+  "references": ["EmberWick.Core","EmberWick.Gameplay","EmberWick.UI","EmberWick.Audio","UnityEngine.TestRunner","UnityEditor.TestRunner","Unity.InputSystem"],
+  "includePlatforms": ["Editor"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll"],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}
