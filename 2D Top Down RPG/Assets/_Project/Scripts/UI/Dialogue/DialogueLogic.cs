@@ -52,4 +52,22 @@ namespace EmberWick.Roguelite.UI
             return false;
         }
     }
+
+    /// <summary>What the dialogue box does for the input of one frame.</summary>
+    public enum DialogueInputAction { None, CompleteLine, Advance, Skip }
+
+    /// <summary>Pure input decision for the dialogue box (testable without Input System).</summary>
+    public static class DialogueInputLogic
+    {
+        /// <summary>
+        /// Esc / gamepad East always skips the whole conversation. Any other press completes a running typewriter, or asks for
+        /// the next line when the line is complete. Presses on the frame a line appeared are ignored (the opening key press).
+        /// </summary>
+        public static DialogueInputAction Resolve(bool anyPressed, bool skipPressed, bool typing, bool lineStartedThisFrame)
+        {
+            if (skipPressed) return DialogueInputAction.Skip;
+            if (!anyPressed || lineStartedThisFrame) return DialogueInputAction.None;
+            return typing ? DialogueInputAction.CompleteLine : DialogueInputAction.Advance;
+        }
+    }
 }

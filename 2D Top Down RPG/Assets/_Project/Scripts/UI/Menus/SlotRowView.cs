@@ -18,6 +18,11 @@ namespace EmberWick.Roguelite.UI
         [SerializeField] private Image[] _weaponIcons = new Image[0];
         [SerializeField] private TMP_Text _overflow;
 
+        private const float ColumnPad = 6f;
+        private const float NumberColumnWidth = 56f;
+        private const float ContentLeft = ColumnPad + NumberColumnWidth + 6f;
+        private const float TextSplit = 0.62f;
+
         public Button Button => _button;
 
         /// <summary>Creates the row widgets under <paramref name="parent"/>. Called by SlotSelectView.BuildContent.</summary>
@@ -30,20 +35,28 @@ namespace EmberWick.Roguelite.UI
             DestroyChild(t.Find("Label"));
             button.gameObject.AddComponent<MainMenuScrollFollow>();
 
+            // Left column: fixed-width "SLOT 01" (top) and the run badge (bottom); right block: profile name + progress on the
+            // top line, playtime / last played + weapon icons on the bottom line. Nothing shares a rect, so nothing overlaps.
             row._number = MainMenuUiKit.NewText(t, "Number", theme, null, 8f, MainMenuUiKit.Muted, TextAlignmentOptions.Left);
-            SetRect(row._number.rectTransform, 0f, 0.14f, 6f);
+            RectTransform numRt = row._number.rectTransform;
+            numRt.anchorMin = new Vector2(0f, 0.4f);
+            numRt.anchorMax = new Vector2(0f, 1f);
+            numRt.pivot = new Vector2(0f, 0.5f);
+            numRt.offsetMin = new Vector2(ColumnPad, 0f);
+            numRt.offsetMax = new Vector2(ColumnPad + NumberColumnWidth, -1f);
             row._title = MainMenuUiKit.NewText(t, "Title", theme, null, 10f, MainMenuUiKit.TextCol, TextAlignmentOptions.Left);
-            SetRect(row._title.rectTransform, 0.14f, 0.55f, 0f, 0.5f, 1f);
+            SetRect(row._title.rectTransform, 0f, TextSplit, ContentLeft, 0.5f, 1f);
+            row._title.rectTransform.offsetMax = new Vector2(0f, -2f);
             row._info = MainMenuUiKit.NewText(t, "Info", theme, null, 6.5f, MainMenuUiKit.Muted, TextAlignmentOptions.Left);
-            SetRect(row._info.rectTransform, 0.14f, 0.6f, 0f, 0f, 0.5f);
+            SetRect(row._info.rectTransform, 0f, TextSplit, ContentLeft, 0f, 0.5f);
+            row._info.rectTransform.offsetMin = new Vector2(ContentLeft, 2f);
             row._progress = MainMenuUiKit.NewText(t, "Progress", theme, null, 7f, MainMenuUiKit.Gold, TextAlignmentOptions.Right);
-            SetRect(row._progress.rectTransform, 0.6f, 1f, 6f, 0.5f, 1f);
-            row._progress.rectTransform.offsetMin = new Vector2(0f, row._progress.rectTransform.offsetMin.y);
-            row._progress.rectTransform.offsetMax = new Vector2(-6f, row._progress.rectTransform.offsetMax.y);
+            SetRect(row._progress.rectTransform, TextSplit, 1f, 2f, 0.5f, 1f);
+            row._progress.rectTransform.offsetMax = new Vector2(-6f, -2f);
 
             row._weaponIcons = new Image[iconCount];
             RectTransform icons = MainMenuUiKit.NewRect("Icons", t);
-            icons.anchorMin = new Vector2(0.6f, 0f);
+            icons.anchorMin = new Vector2(TextSplit, 0f);
             icons.anchorMax = new Vector2(1f, 0.5f);
             icons.offsetMin = new Vector2(0f, 2f);
             icons.offsetMax = new Vector2(-6f, -1f);
@@ -60,10 +73,10 @@ namespace EmberWick.Roguelite.UI
 
             Image badge = MainMenuUiKit.NewPanel(t, "Badge", theme, MainMenuUiKit.Ember);
             var badgeRt = badge.rectTransform;
-            badgeRt.anchorMin = badgeRt.anchorMax = new Vector2(0.5f, 1f);
-            badgeRt.pivot = new Vector2(0.5f, 0.5f);
-            badgeRt.sizeDelta = new Vector2(72f, 10f);
-            badgeRt.anchoredPosition = new Vector2(20f, -3f);
+            badgeRt.anchorMin = badgeRt.anchorMax = new Vector2(0f, 0f);
+            badgeRt.pivot = new Vector2(0f, 0f);
+            badgeRt.sizeDelta = new Vector2(NumberColumnWidth, 10f);
+            badgeRt.anchoredPosition = new Vector2(ColumnPad, 3f);
             badge.raycastTarget = false;
             TextMeshProUGUI badgeText = MainMenuUiKit.NewText(badge.transform, "Text", theme, "slot.run_badge", 6f, MainMenuUiKit.Outline, TextAlignmentOptions.Center);
             MainMenuUiKit.Stretch(badgeText.rectTransform, 0f);

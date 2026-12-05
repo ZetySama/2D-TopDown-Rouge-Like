@@ -40,6 +40,7 @@ namespace EmberWick.Roguelite.EditorTools
             Scene scene = EditorSceneManager.NewPreviewScene();
             RenderTexture rt = null;
             Texture2D tex = null;
+            Camera cam = null;
             RenderTexture previous = RenderTexture.active;
             try
             {
@@ -62,7 +63,7 @@ namespace EmberWick.Roguelite.EditorTools
 
                 var camGo = new GameObject("PreviewCamera");
                 SceneManager.MoveGameObjectToScene(camGo, scene);
-                var cam = camGo.AddComponent<Camera>();
+                cam = camGo.AddComponent<Camera>();
                 cam.orthographic = true;
                 cam.orthographicSize = size.y * 0.5f;
                 cam.clearFlags = CameraClearFlags.SolidColor;
@@ -96,6 +97,7 @@ namespace EmberWick.Roguelite.EditorTools
             finally
             {
                 RenderTexture.active = previous;
+                if (cam != null) cam.targetTexture = null;
                 if (rt != null) { rt.Release(); Object.DestroyImmediate(rt); }
                 if (tex != null) Object.DestroyImmediate(tex);
                 EditorSceneManager.ClosePreviewScene(scene);

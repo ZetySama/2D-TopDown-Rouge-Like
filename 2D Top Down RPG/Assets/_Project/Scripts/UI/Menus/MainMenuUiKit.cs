@@ -162,8 +162,7 @@ namespace EmberWick.Roguelite.UI
             t.color = color;
             t.alignment = align;
             t.raycastTarget = false;
-            t.textWrappingMode = TextWrappingModes.NoWrap;
-            t.overflowMode = TextOverflowModes.Overflow;
+            UiTextFit.Apply(t, true);
             if (!string.IsNullOrEmpty(locKey))
             {
                 MainMenuLoc.EnsureRegistered();
@@ -233,7 +232,7 @@ namespace EmberWick.Roguelite.UI
             handleArea.offsetMax = new Vector2(-4f, 0f);
             Image handle = NewImage(handleArea, "Handle", theme.Pixel, TextCol, false, true);
             var handleRt = (RectTransform)handle.transform;
-            handleRt.sizeDelta = new Vector2(6f, size.y);
+            handleRt.sizeDelta = new Vector2(6f, 0f); // Slider stretches the handle vertically; a y size here would double its height.
 
             slider.fillRect = fillRt;
             slider.handleRect = handleRt;

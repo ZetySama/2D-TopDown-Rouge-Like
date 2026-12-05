@@ -89,19 +89,19 @@ namespace EmberWick.Roguelite.UI
             Image panel = MainMenuUiKit.NewPanel(root, "Panel", Theme, Color.white);
             RectTransform panelRt = panel.rectTransform;
             panelRt.anchorMin = panelRt.anchorMax = new Vector2(0.5f, 0.5f);
-            panelRt.sizeDelta = new Vector2(380f, 232f);
+            panelRt.sizeDelta = new Vector2(420f, 232f);
 
             TextMeshProUGUI title = MainMenuUiKit.NewText(panelRt, "Title", Theme, "settings.title", 14f, MainMenuUiKit.Ember, TextAlignmentOptions.Center);
             PlaceTop(title.rectTransform, 8f, 18f, 300f);
 
             // Tabs
             RectTransform tabs = MainMenuUiKit.NewRect("Tabs", panelRt);
-            PlaceTop(tabs, 30f, 16f, 360f);
+            PlaceTop(tabs, 30f, 16f, 404f);
             MainMenuUiKit.AddHorizontal(tabs.gameObject, 4f, 0, TextAnchor.MiddleCenter);
             _tabButtons = new Button[TabCount];
             _tabPanels = new GameObject[TabCount];
             for (int i = 0; i < TabCount; i++)
-                _tabButtons[i] = MainMenuUiKit.NewButton(tabs, "Tab" + i, Theme, TabKeys[i], new Vector2(86f, 16f), 8f);
+                _tabButtons[i] = MainMenuUiKit.NewButton(tabs, "Tab" + i, Theme, TabKeys[i], new Vector2(98f, 16f), 8f);
 
             _sliders = new Slider[SliderCount];
             _sliderValues = new TMP_Text[SliderCount];
@@ -163,7 +163,7 @@ namespace EmberWick.Roguelite.UI
         private RectTransform NewTab(Transform parent, string name, int index)
         {
             RectTransform tab = MainMenuUiKit.NewRect(name, parent);
-            PlaceTop(tab, 52f, 150f, 350f);
+            PlaceTop(tab, 52f, 150f, 390f);
             MainMenuUiKit.AddVertical(tab.gameObject, 4f, 0, TextAnchor.UpperCenter);
             _tabPanels[index] = tab.gameObject;
             return tab;
@@ -172,7 +172,7 @@ namespace EmberWick.Roguelite.UI
         private RectTransform NewRow(Transform tab, string labelKey)
         {
             RectTransform row = MainMenuUiKit.NewRect("Row", tab);
-            MainMenuUiKit.SetLayoutSize(row.gameObject, 350f, 18f);
+            MainMenuUiKit.SetLayoutSize(row.gameObject, 390f, 18f);
             TextMeshProUGUI label = MainMenuUiKit.NewText(row, "Label", Theme, labelKey, 8f, MainMenuUiKit.TextCol, TextAlignmentOptions.Left);
             label.rectTransform.anchorMin = new Vector2(0f, 0f);
             label.rectTransform.anchorMax = new Vector2(0.44f, 1f);

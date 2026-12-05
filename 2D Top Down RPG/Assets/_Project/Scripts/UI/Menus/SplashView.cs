@@ -10,7 +10,8 @@ namespace EmberWick.Roguelite.UI
 {
     /// <summary>
     /// Splash: pixel studio logo, then the game title with an ember glow. Any key / click / pad button skips it.
-    /// Raises <see cref="Finished"/> and a NavigationRequestEvent{MainMenu} when done.
+    /// Raises <see cref="Finished"/> when done; it does NOT request navigation (that reloaded the MainMenu scene and replayed the
+    /// splash forever). The splash is shown once per application session (<see cref="AlreadyShown"/>).
     /// </summary>
     public sealed class SplashView : MainMenuScreenBase
     {
@@ -26,10 +27,15 @@ namespace EmberWick.Roguelite.UI
         [SerializeField] private float _titleHold = 2.0f;
         [SerializeField] private float _inputGrace = 0.25f;
 
+        private static bool s_shown;
+
         private Sequence _sequence;
         private Tween _pulse;
         private bool _playing;
         private float _playStart;
+
+        /// <summary>True once the splash has been played (or skipped) in this application session.</summary>
+        public static bool AlreadyShown => s_shown;
 
         /// <summary>Raised once when the splash ended or was skipped.</summary>
         public event Action Finished;
@@ -102,6 +108,7 @@ namespace EmberWick.Roguelite.UI
             Show();
             KillTweens();
             ResetVisuals();
+            s_shown = true;
             _playing = true;
             _playStart = Time.unscaledTime;
 
@@ -175,7 +182,6 @@ namespace EmberWick.Roguelite.UI
             KillTweens();
             Hide();
             Finished?.Invoke();
-            EventBus<NavigationRequestEvent>.Raise(new NavigationRequestEvent { Target = GameStateId.MainMenu });
         }
 
         protected override void HandleBack() => Skip();

@@ -1,0 +1,320 @@
+{
+  "sheet_id": "mw_water_deco",
+  "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water_decorations.png",
+  "grid": 16,
+  "size": [
+    96,
+    32
+  ],
+  "palette_notes": "blue stones 4d8ab3/425b9e with 1d235d outline; lily pads 69b57f with 163c2b outline and blue 425b9e under-shadow; pink flowers",
+  "sets": [
+    {
+      "set": "water_rock",
+      "summary": "4 blue stones to drop on water",
+      "complete": true,
+      "missing": [],
+      "present": [
+        "4 stones"
+      ]
+    },
+    {
+      "set": "water_fx",
+      "summary": "ripple streak and glint",
+      "complete": true,
+      "missing": [
+        "not animated (single frames)"
+      ],
+      "present": [
+        "ripple",
+        "glint"
+      ]
+    },
+    {
+      "set": "lily",
+      "summary": "6 lily pads (2 with pink flowers); duplicates art in mw_water_lillies",
+      "complete": true,
+      "missing": [],
+      "present": [
+        "6 pads"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "id": "mw_water_deco.water_rock.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        0
+      ],
+      "set": "water_rock",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "water_rock",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#0,0",
+      "notes": "big flat blue stone with highlight, ~6 px tall; transparent background, designed to sit on water",
+      "verified": true
+    },
+    {
+      "id": "mw_water_deco.water_rock.decal.2",
+      "rect": {
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        0
+      ],
+      "set": "water_rock",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "water_rock",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#3,0",
+      "notes": "low wide stone; transparent background, designed to sit on water",
+      "verified": true
+    },
+    {
+      "id": "mw_water_deco.water_rock.decal.3",
+      "rect": {
+        "x": 64,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        0
+      ],
+      "set": "water_rock",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "water_rock",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#4,0",
+      "notes": "stone with a smaller stone at its lower right; transparent background, designed to sit on water",
+      "verified": true
+    },
+    {
+      "id": "mw_water_deco.water_rock.decal.4",
+      "rect": {
+        "x": 80,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        0
+      ],
+      "set": "water_rock",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "water_rock",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#5,0",
+      "notes": "small round stone; transparent background, designed to sit on water",
+      "verified": true
+    },
+    {
+      "id": "mw_water_deco.water_fx.decal.1",
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        0
+      ],
+      "set": "water_fx",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "water_ripple",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#1,0",
+      "notes": "dark-blue scattered pixel streak (ripple / foam shadow); transparent background, designed to sit on water",
+      "verified": true
+    },
+    {
+      "id": "mw_water_deco.water_fx.decal.2",
+      "rect": {
+        "x": 32,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        0
+      ],
+      "set": "water_fx",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "water_ripple",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#2,0",
+      "notes": "tiny dashes with two cyan sparkle pixels (glint); transparent background, designed to sit on water",
+      "verified": true
+    },
+    {
+      "id": "mw_water_deco.lily.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        1
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#0,1",
+      "notes": "lily pad with pink flower at lower right; transparent background, designed to sit on water; near-duplicate of mw_water_lillies (same art, shadow alpha differs by 3-13 px)",
+      "verified": true
+    },
+    {
+      "id": "mw_water_deco.lily.decal.2",
+      "rect": {
+        "x": 16,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        1
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#1,1",
+      "notes": "lily pad with pink flower plus a second darker pad; transparent background, designed to sit on water; near-duplicate of mw_water_lillies (same art, shadow alpha differs by 3-13 px)",
+      "verified": true
+    },
+    {
+      "id": "mw_water_deco.lily.decal.3",
+      "rect": {
+        "x": 32,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        1
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_pad",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#2,1",
+      "notes": "plain lily pad; transparent background, designed to sit on water; near-duplicate of mw_water_lillies (same art, shadow alpha differs by 3-13 px)",
+      "verified": true
+    },
+    {
+      "id": "mw_water_deco.lily.decal.4",
+      "rect": {
+        "x": 48,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        1
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_pad",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#3,1",
+      "notes": "two overlapping lily pads; transparent background, designed to sit on water; near-duplicate of mw_water_lillies (same art, shadow alpha differs by 3-13 px)",
+      "verified": true
+    },
+    {
+      "id": "mw_water_deco.lily.decal.5",
+      "rect": {
+        "x": 64,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        1
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_pad",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#4,1",
+      "notes": "small lily pad; transparent background, designed to sit on water; near-duplicate of mw_water_lillies (same art, shadow alpha differs by 3-13 px)",
+      "verified": true
+    },
+    {
+      "id": "mw_water_deco.lily.decal.6",
+      "rect": {
+        "x": 80,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        1
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_pad",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_deco_grid.png#5,1",
+      "notes": "small lily pad (placed low-right in the cell); transparent background, designed to sit on water; near-duplicate of mw_water_lillies (same art, shadow alpha differs by 3-13 px)",
+      "verified": true
+    }
+  ]
+}

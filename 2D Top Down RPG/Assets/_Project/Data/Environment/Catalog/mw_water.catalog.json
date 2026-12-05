@@ -1,0 +1,1231 @@
+{
+  "sheet_id": "mw_water",
+  "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+  "grid": 16,
+  "size": [
+    96,
+    64
+  ],
+  "palette_notes": "water 4d8ab3 with 425b9e ripple/shadow; grass shore 509b66 with dark 296640/082b0c outline; north bank dirt 755338; animation = frames water1..water6 (same layout)",
+  "sets": [
+    {
+      "set": "pond",
+      "summary": "3x3 water pond with grass shore (dirt bank on north) + 4 inner-corner pieces that also compose a 2x2 island. 6-frame ripple animation in water1..water6 (fps 4); pond center is static.",
+      "complete": false,
+      "missing": [
+        "diagonal (checker) shoreline pieces corner_diag_nwse / nesw (cells 4,2 / 5,2 are empty)",
+        "no strips / 1-wide channels (no strip_h, strip_v) and no 1-tile pond (single)",
+        "no shore variants for non-north banks (bank only north); shore edges do not chain around bigger or irregular ponds beyond rectangle + convex/concave corners",
+        "no standalone full-water fill other than center (2,1)"
+      ],
+      "present": [
+        "corner_outer x4",
+        "edge x4",
+        "center",
+        "corner_inner x4",
+        "island composite"
+      ],
+      "frames": [
+        "water1.png",
+        "water2.png",
+        "water3.png",
+        "water4.png",
+        "water5.png",
+        "water6.png"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "id": "mw_water.pond.corner_outer_nw",
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        0
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "corner_outer_nw",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "water",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 16,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 16,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 16,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 16,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 16,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 16,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#1,0",
+      "notes": "3x3 pond hole in grass. NW corner of water; dirt bank on the north rim",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.edge_n",
+      "rect": {
+        "x": 32,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        0
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "edge_n",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "water",
+        "SW": "water"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 32,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 32,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 32,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 32,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 32,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 32,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#2,0",
+      "notes": "3x3 pond hole in grass. north shore with brown dirt bank",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.corner_outer_ne",
+      "rect": {
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        0
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "corner_outer_ne",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "water"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 48,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 48,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 48,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 48,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 48,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 48,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#3,0",
+      "notes": "3x3 pond hole in grass. NE corner",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.edge_w",
+      "rect": {
+        "x": 16,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        1
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "edge_w",
+      "corners": {
+        "NW": "grass",
+        "NE": "water",
+        "SE": "water",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 16,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 16,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 16,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 16,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 16,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 16,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#1,1",
+      "notes": "3x3 pond hole in grass. west shore, grass lip",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.center",
+      "rect": {
+        "x": 32,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        1
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "center",
+      "corners": {
+        "NW": "water",
+        "NE": "water",
+        "SE": "water",
+        "SW": "water"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 32,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 32,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 32,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 32,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 32,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 32,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#2,1",
+      "notes": "3x3 pond hole in grass. open water; static in all 6 frames (no ripple pixels change)",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.edge_e",
+      "rect": {
+        "x": 48,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        1
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "edge_e",
+      "corners": {
+        "NW": "water",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "water"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 48,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 48,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 48,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 48,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 48,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 48,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#3,1",
+      "notes": "3x3 pond hole in grass. east shore",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.corner_outer_sw",
+      "rect": {
+        "x": 16,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        2
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "corner_outer_sw",
+      "corners": {
+        "NW": "grass",
+        "NE": "water",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 16,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 16,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 16,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 16,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 16,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 16,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#1,2",
+      "notes": "3x3 pond hole in grass. SW corner",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.edge_s",
+      "rect": {
+        "x": 32,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        2
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "edge_s",
+      "corners": {
+        "NW": "water",
+        "NE": "water",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 32,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 32,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 32,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 32,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 32,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 32,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#2,2",
+      "notes": "3x3 pond hole in grass. south shore",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.corner_outer_se",
+      "rect": {
+        "x": 48,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        2
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "corner_outer_se",
+      "corners": {
+        "NW": "water",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 48,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 48,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 48,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 48,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 48,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 48,
+              "y": 32,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#3,2",
+      "notes": "3x3 pond hole in grass. SE corner",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.corner_inner_se",
+      "rect": {
+        "x": 64,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        0
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "corner_inner_se",
+      "corners": {
+        "NW": "water",
+        "NE": "water",
+        "SE": "grass",
+        "SW": "water"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#4,0",
+      "notes": "island quarter: grass bite at SE (top-left of the 2x2 island). The 4 cells together draw a small grass island with a dirt bank on its south side, so as single concave-shore pieces they carry the island's south bank",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.corner_inner_sw",
+      "rect": {
+        "x": 80,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        0
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "corner_inner_sw",
+      "corners": {
+        "NW": "water",
+        "NE": "water",
+        "SE": "water",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 80,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 80,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 80,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 80,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 80,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 80,
+              "y": 0,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#5,0",
+      "notes": "island quarter: grass bite at SW. The 4 cells together draw a small grass island with a dirt bank on its south side, so as single concave-shore pieces they carry the island's south bank",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.corner_inner_ne",
+      "rect": {
+        "x": 64,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        1
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "corner_inner_ne",
+      "corners": {
+        "NW": "water",
+        "NE": "grass",
+        "SE": "water",
+        "SW": "water"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 64,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 64,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 64,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 64,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 64,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 64,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#4,1",
+      "notes": "island quarter: grass bite at NE, dirt bank + blue shadow below. The 4 cells together draw a small grass island with a dirt bank on its south side, so as single concave-shore pieces they carry the island's south bank",
+      "verified": true
+    },
+    {
+      "id": "mw_water.pond.corner_inner_nw",
+      "rect": {
+        "x": 80,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        1
+      ],
+      "set": "pond",
+      "layer": "water",
+      "role": "corner_inner_nw",
+      "corners": {
+        "NW": "grass",
+        "NE": "water",
+        "SE": "water",
+        "SW": "water"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 80,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 80,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 80,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 80,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 80,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 80,
+              "y": 16,
+              "w": 16,
+              "h": 16
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#5,1",
+      "notes": "island quarter: grass bite at NW, dirt bank + shadow. The 4 cells together draw a small grass island with a dirt bank on its south side, so as single concave-shore pieces they carry the island's south bank",
+      "verified": true
+    },
+    {
+      "id": "mw_water.island.single",
+      "rect": {
+        "x": 64,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "cell": [
+        4,
+        0
+      ],
+      "set": "island",
+      "layer": "water",
+      "role": "single",
+      "corners": {
+        "NW": "water",
+        "NE": "water",
+        "SE": "water",
+        "SW": "water"
+      },
+      "opaque": true,
+      "anim": {
+        "frames": [
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water1.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 32,
+              "h": 32
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water2.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 32,
+              "h": 32
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water3.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 32,
+              "h": 32
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water4.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 32,
+              "h": 32
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water5.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 32,
+              "h": 32
+            }
+          },
+          {
+            "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water6.png",
+            "rect": {
+              "x": 64,
+              "y": 0,
+              "w": 32,
+              "h": 32
+            }
+          }
+        ],
+        "fps": 4
+      },
+      "evidence": "mw_water_grid.png#4,0",
+      "notes": "2x2 composite of the four inner pieces (cells 4,0 5,0 4,1 5,1): free-standing grass island with dirt bank, ~12x18 px, centered on the 4-cell junction",
+      "verified": true
+    }
+  ],
+  "anim_note": "Frames 1..6 are separate files (water1..water6) with identical layout and alpha; every tile's anim lists the same rect in each. Other sheet in the folder, water-sheet.png (480x48), is not cataloged here."
+}

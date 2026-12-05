@@ -36,10 +36,9 @@ namespace EmberWick.Roguelite.EditorTools
         private const float ShadowWidth = 1.05f;
         private const float TreeTrunkRadius = 0.35f;
         private const float TreeTrunkY = 0.65f;
-        private const float PillarBodyHeight = 2f;
-        private const float PillarShortHeight = 1f;
-        private const float PillarOverlap = 0.06f;
-        private const float TorchMountHeight = 0.75f;
+        private const float PillarTorchHeight = 1.3f;
+        private const float PillarShortTorchHeight = 0.7f;
+        private const float FadeAlpha = 0.45f;
 
         private static string PropPrefabPath(string name) => PropPrefabDir + "/" + name + ".prefab";
 
@@ -101,8 +100,70 @@ namespace EmberWick.Roguelite.EditorTools
         {
             var sr = go.AddComponent<SpriteRenderer>();
             sr.sprite = sprite;
+            sr.spriteSortPoint = SpriteSortPoint.Pivot;
             ContentUtil.SetSorting(sr, layer, order);
             return sr;
+        }
+
+        /// <summary>
+        /// Y-sort root of a prop: every part (trunk, canopy, shadow, flame) sorts as ONE unit by the root pivot (the base of the prop).
+        /// Without it each sprite sorted by its own bounds centre, so a 4 tile tree sorted 2 tiles above its base and the player
+        /// walking behind the trunk was drawn on top of it.
+        /// </summary>
+        private static void AddGroup(GameObject go)
+        {
+            var group = go.AddComponent<UnityEngine.Rendering.SortingGroup>();
+            group.sortingLayerName = SortingLayers.Entities;
+            group.sortingOrder = 0;
+        }
+
+        // Fade zones (centre, size) in prop local space: the region behind the prop where the player gets hidden by it.
+        private static bool FadeZoneFor(PropKind kind, out Vector2 center, out Vector2 size)
+        {
+            switch (kind)
+            {
+                case PropKind.TreeA: case PropKind.TreeB: case PropKind.TreeC: case PropKind.TreeD:
+                    center = new Vector2(0f, 2.1f); size = new Vector2(2.8f, 4f); return true;
+                case PropKind.BushTall:
+                    center = new Vector2(0f, 1.5f); size = new Vector2(1.6f, 2.9f); return true;
+                case PropKind.Pillar: case PropKind.PillarTorch:
+                    center = new Vector2(0f, 1.6f); size = new Vector2(1f, 3f); return true;
+                case PropKind.RockL:
+                    center = new Vector2(0f, 0.95f); size = new Vector2(2.6f, 1.9f); return true;
+                case PropKind.RuinWall: case PropKind.Frame:
+                    center = new Vector2(0f, 1.25f); size = new Vector2(3f, 2.5f); return true;
+                case PropKind.RuinWallEnd:
+                    center = new Vector2(0f, 1.25f); size = new Vector2(1f, 2.5f); return true;
+                default:
+                    center = Vector2.zero; size = Vector2.zero; return false;
+            }
+        }
+
+        /// <summary>Adds the see-through trigger (OverheadFade, alpha 0.45) to tall props; shadows and flames never fade.</summary>
+        private static void AddFadeZone(GameObject go, Vector2 center, Vector2 size, SpriteRenderer[] renderers)
+        {
+            if (renderers == null || renderers.Length == 0) return;
+            GameObject zone = NewObject("FadeZone");
+            zone.transform.SetParent(go.transform, false);
+            zone.layer = GameLayers.Interactable;
+            var box = zone.AddComponent<BoxCollider2D>();
+            box.isTrigger = true;
+            box.offset = center;
+            box.size = size;
+            var fade = zone.AddComponent<OverheadFade>();
+            ContentUtil.Set(fade, "_renderer", renderers[0]);
+            var extra = new SpriteRenderer[renderers.Length - 1];
+            for (int i = 1; i < renderers.Length; i++) extra[i - 1] = renderers[i];
+            ContentUtil.Set(fade, "_extraRenderers", extra);
+            ContentUtil.Set(fade, "_fadedAlpha", FadeAlpha);
+        }
+
+        private static SpriteRenderer[] FadeRenderers(GameObject go)
+        {
+            var list = new List<SpriteRenderer>();
+            foreach (SpriteRenderer sr in go.GetComponentsInChildren<SpriteRenderer>(true))
+                if (sr.gameObject.name != "Shadow" && sr.gameObject.name != "Flame") list.Add(sr);
+            return list.ToArray();
         }
 
         /// <summary>Fake contact shadow: the same sprite mirrored below the pivot, squashed and black at low alpha.</summary>
@@ -135,22 +196,14 @@ namespace EmberWick.Roguelite.EditorTools
 
         private static void MakeTree(PropKind kind, string name, string spriteName)
         {
+            // The tree sprites already carry a baked ground shadow, so no extra Shadow child here.
             GameObject go = NewObject(name);
             go.layer = GameLayers.Walls;
-            SpriteRenderer sr = AddRenderer(go, PropSprite(spriteName));
+            AddGroup(go);
+            AddRenderer(go, PropSprite(spriteName));
             var trunk = go.AddComponent<CircleCollider2D>();
             trunk.radius = TreeTrunkRadius;
             trunk.offset = new Vector2(0f, TreeTrunkY);
-
-            GameObject canopy = NewObject("Canopy");
-            canopy.transform.SetParent(go.transform, false);
-            canopy.layer = GameLayers.Interactable;
-            var box = canopy.AddComponent<BoxCollider2D>();
-            box.isTrigger = true;
-            box.offset = new Vector2(0f, 2.6f);
-            box.size = new Vector2(2.6f, 2.4f);
-            var fade = canopy.AddComponent<OverheadFade>();
-            ContentUtil.Set(fade, "_renderer", sr);
             Save(kind, go, name);
         }
 
@@ -160,7 +213,7 @@ namespace EmberWick.Roguelite.EditorTools
             go.layer = col == Col.None ? GameLayers.Default : GameLayers.Walls;
             Sprite sprite = PropSprite(spriteName);
             if (flat) AddRenderer(go, sprite, SortingLayers.GroundDetail, 4);
-            else AddRenderer(go, sprite);
+            else { AddGroup(go); AddRenderer(go, sprite); }
             AddCollider(go, col, size, centerY);
             if (!flat) AddShadow(go, sprite, shadow);
             Save(kind, go, name);
@@ -170,6 +223,7 @@ namespace EmberWick.Roguelite.EditorTools
         {
             GameObject go = NewObject(name);
             go.layer = GameLayers.Walls;
+            AddGroup(go);
             for (int i = 0; i < parts.Length; i++)
             {
                 GameObject part = NewObject("Part_" + i);
@@ -183,25 +237,21 @@ namespace EmberWick.Roguelite.EditorTools
             Save(kind, go, name);
         }
 
-        /// <summary>Ruin pillar: stone body with a cap on top; the torch variant carries an animated flame (the light is placed by the exit).</summary>
+        /// <summary>Ruin pillar: ONE composed stone sprite (cap and body in a single, outline-complete slab); the torch variant carries an animated flame.</summary>
         private static void MakePillar(PropKind kind, string name, bool shortBody, bool torch)
         {
             GameObject go = NewObject(name);
             go.layer = GameLayers.Walls;
-            float bodyHeight = shortBody ? PillarShortHeight : PillarBodyHeight;
-            Sprite body = PropSprite(shortBody ? "prop_pillar_body_s" : "prop_pillar_body");
+            AddGroup(go);
+            Sprite body = PropSprite(shortBody ? "prop_pillar_s" : "prop_pillar");
             AddRenderer(go, body);
             AddShadow(go, body, 0.2f);
-            GameObject cap = NewObject("Cap");
-            cap.transform.SetParent(go.transform, false);
-            cap.transform.localPosition = new Vector3(0f, bodyHeight - PillarOverlap, 0f);
-            AddRenderer(cap, PropSprite("prop_pillar_cap"));
             AddCollider(go, Col.Box, new Vector2(0.9f, 0.6f), 0.3f);
             if (torch)
             {
                 GameObject flame = NewObject("Flame");
                 flame.transform.SetParent(go.transform, false);
-                flame.transform.localPosition = new Vector3(0f, TorchMountHeight, 0f);
+                flame.transform.localPosition = new Vector3(0f, shortBody ? PillarShortTorchHeight : PillarTorchHeight, 0f);
                 var list = new List<Sprite>();
                 for (int i = 0; i < 6; i++) list.Add(PropSprite("prop_torch_" + i.ToString("00")));
                 SpriteRenderer sr = AddRenderer(flame, list.Count > 0 ? list[0] : null, SortingLayers.Entities, 1);
@@ -217,6 +267,7 @@ namespace EmberWick.Roguelite.EditorTools
         {
             GameObject go = NewObject("Chest");
             go.layer = GameLayers.Walls;
+            AddGroup(go);
             var list = new List<Sprite>();
             for (int i = 0; i < 5; i++) list.Add(PropSprite("prop_chest_" + i.ToString("00")));
             SpriteRenderer sr = AddRenderer(go, list.Count > 0 ? list[0] : null);
@@ -234,6 +285,7 @@ namespace EmberWick.Roguelite.EditorTools
         {
             GameObject go = NewObject(name);
             go.layer = kind == PropKind.CampFire ? GameLayers.Walls : GameLayers.Default;
+            AddGroup(go);
             var list = new List<Sprite>();
             for (int i = 0; i < frames; i++) list.Add(PropSprite(frameBase + "_" + i.ToString("00")));
             SpriteRenderer sr = AddRenderer(go, list.Count > 0 ? list[0] : null);
@@ -269,6 +321,7 @@ namespace EmberWick.Roguelite.EditorTools
 
         private static void Save(PropKind kind, GameObject go, string name)
         {
+            if (FadeZoneFor(kind, out Vector2 zoneCenter, out Vector2 zoneSize)) AddFadeZone(go, zoneCenter, zoneSize, FadeRenderers(go));
             GameObject prefab = PrefabUtility.SaveAsPrefabAsset(go, PropPrefabPath(name));
             Object.DestroyImmediate(go);
             if (prefab == null) { Fail("Could not save prop prefab " + name); return; }

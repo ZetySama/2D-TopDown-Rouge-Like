@@ -5,18 +5,29 @@ using UnityEngine;
 namespace EmberWick.Roguelite.Gameplay
 {
     /// <summary>
-    /// Fades a prop's SpriteRenderer (tree canopy) while the player stands inside the trigger behind it.
-    /// Put on a child with a trigger collider on a layer the Player collides with (Interactable), never on Walls
-    /// (enemy projectiles break on any Walls-layer collider).
+    /// Fades a prop (tree, tall bush, pillar, big rock, gate) to a see-through alpha while the player stands inside the trigger
+    /// behind it. Put on a child with a trigger collider on a layer the Player collides with (Interactable), never on Walls
+    /// (enemy projectiles break on any Walls-layer collider). Fades the main renderer plus any extra renderers of multi-part props.
     /// </summary>
     public sealed class OverheadFade : MonoBehaviour
     {
         [SerializeField] private SpriteRenderer _renderer;
+        [Tooltip("Additional renderers that fade together with the main one (multi-part props).")]
+        [SerializeField] private SpriteRenderer[] _extraRenderers;
         [SerializeField, Range(0f, 1f)] private float _fadedAlpha = 0.45f;
         [SerializeField, Min(0f)] private float _duration = 0.2f;
 
         private Tween _tween;
         private int _inside;
+        private float _alpha = 1f;
+        private DG.Tweening.Core.DOGetter<float> _getAlpha;
+        private DG.Tweening.Core.DOSetter<float> _setAlpha;
+
+        private void Awake()
+        {
+            _getAlpha = GetAlpha;
+            _setAlpha = SetAlpha;
+        }
 
         private void OnDisable()
         {
@@ -42,17 +53,26 @@ namespace EmberWick.Roguelite.Gameplay
 
         private void FadeTo(float alpha)
         {
-            if (_renderer == null) return;
             _tween?.Kill();
-            _tween = _renderer.DOFade(alpha, _duration).SetLink(gameObject);
+            _tween = DOTween.To(_getAlpha, _setAlpha, alpha, _duration).SetLink(gameObject);
         }
+
+        private float GetAlpha() => _alpha;
 
         private void SetAlpha(float alpha)
         {
-            if (_renderer == null) return;
-            Color c = _renderer.color;
+            _alpha = alpha;
+            Apply(_renderer, alpha);
+            if (_extraRenderers == null) return;
+            for (int i = 0; i < _extraRenderers.Length; i++) Apply(_extraRenderers[i], alpha);
+        }
+
+        private static void Apply(SpriteRenderer sr, float alpha)
+        {
+            if (sr == null) return;
+            Color c = sr.color;
             c.a = alpha;
-            _renderer.color = c;
+            sr.color = c;
         }
     }
 }

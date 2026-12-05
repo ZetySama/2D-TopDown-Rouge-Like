@@ -46,6 +46,11 @@ namespace EmberWick.Roguelite.EditorTools
         private const string GuardName = "SceneGuard";
         private const int TransitionSortOrder = 1000;
         private const float TriggerRadius = 1.3f;
+        // Dungeon gate trigger: the whole opening (gate width) plus one tile in front and the inner passage (~2.5 tiles deep + margin).
+        private const float GateTriggerWidth = 3.4f;
+        private const float GateTriggerDepth = 4.6f;
+        private const float GateTriggerOffsetY = -0.4f; // covers the opening plus the threshold tile in front of it
+        private const float GatePromptOffsetY = 0.4f;
         private const float MarkerScale = 1.5f;
 
         private static int _errors;
@@ -191,8 +196,11 @@ namespace EmberWick.Roguelite.EditorTools
             RoomController controller = room.GetComponentInChildren<RoomController>(true);
             if (controller != null) controller.enabled = false;
             else Debug.LogWarning(LogTag + "No RoomController found on " + RoomStartPath);
+            OpenHubGate(room);
+            ApplyForestLight(scene);
 
             var hud = InstantiateUi(scene, HubHudPrefabPath, "HubHud");
+            BoonUiBuilder.AddPromptTo(hud); // "[E] Zindana İn" / altar / NPC bubbles (HubInteractable raises InteractPromptEvent)
             var altar = InstantiateUi(scene, AltarPrefabPath, "AltarScreen");
             var presenters = new GameObject("HubPresenters");
             SceneManager.MoveGameObjectToScene(presenters, scene);
@@ -204,6 +212,7 @@ namespace EmberWick.Roguelite.EditorTools
             Set(altarPresenter, "_view", altar != null ? altar.GetComponent<AltarScreenView>() : null);
 
             BuildInteractables(scene, altarPresenter);
+            MenuUiBuilder.AssignHubNpcPortrait(); // Külbaba dialogue portrait (open scene = Hub)
             MenuUiBuilder.AddTo(scene);
             EnsureGuard(scene);
             EditorSceneManager.MarkSceneDirty(scene);
@@ -231,8 +240,11 @@ namespace EmberWick.Roguelite.EditorTools
             UnityEventTools.AddVoidPersistentListener(EventOf(altar), altarPresenter.Open);
             EditorUtility.SetDirty(altar);
 
-            // Run gate
-            HubInteractable gate = NewInteractable(root.transform, "RunGate", MarkerPos(scene, "RunGateSpot", new Vector3(0.5f, 5.5f, 0f)), Color.white, null, "[E] Zindana İn");
+            // Run gate: the north castle gate of the hub room. The trigger covers the whole opening and its inner passage.
+            Vector3 gatePos = FindHubGateMouth(scene, MarkerPos(scene, "RunGateSpot", new Vector3(0.5f, 9f, 0f)));
+            HubInteractable gate = NewInteractable(root.transform, "RunGate", gatePos, Color.white, null, "[E] Zindana İn",
+                new Vector2(GateTriggerWidth, GateTriggerDepth), new Vector2(0f, GateTriggerOffsetY));
+            Set(gate, "_promptOffset", new Vector3(0f, GatePromptOffsetY, 0f));
             var runGate = gate.gameObject.AddComponent<HubRunGate>();
             UnityEventTools.AddVoidPersistentListener(EventOf(gate), runGate.StartRun);
             EditorUtility.SetDirty(gate);
@@ -257,7 +269,46 @@ namespace EmberWick.Roguelite.EditorTools
             EditorUtility.SetDirty(npc);
         }
 
-        private static HubInteractable NewInteractable(Transform parent, string name, Vector3 position, Color tint, Sprite pixel, string prompt)
+        /// <summary>The north DoorSocket of the hub room becomes a permanently open archway (no thorns, no blocker, no pedestal).</summary>
+        private static void OpenHubGate(GameObject room)
+        {
+            foreach (DoorSocket socket in room.GetComponentsInChildren<DoorSocket>(true))
+            {
+                if (!socket.name.Contains("North") || socket.Door == null) continue;
+                // Serialized write records a prefab override; DoorView.Awake applies the open archway at runtime.
+                var so = new SerializedObject(socket.Door);
+                SerializedProperty open = so.FindProperty("_alwaysOpen");
+                if (open == null) { Fail("DoorView has no _alwaysOpen field."); return; }
+                open.boolValue = true;
+                so.ApplyModifiedPropertiesWithoutUndo();
+                return;
+            }
+            Debug.LogWarning(LogTag + "North DoorSocket not found in the hub room; the run gate keeps the marker position.");
+        }
+
+        private static Vector3 FindHubGateMouth(Scene scene, Vector3 fallback)
+        {
+            foreach (GameObject root in scene.GetRootGameObjects())
+                foreach (DoorSocket socket in root.GetComponentsInChildren<DoorSocket>(true))
+                    if (socket.name.Contains("North")) return socket.transform.position;
+            return fallback;
+        }
+
+        /// <summary>Hub uses the forest biome light (art direction: slightly dim, 0.75) like the Run scene.</summary>
+        private static void ApplyForestLight(Scene scene)
+        {
+            foreach (GameObject root in scene.GetRootGameObjects())
+                foreach (UnityEngine.Rendering.Universal.Light2D light in root.GetComponentsInChildren<UnityEngine.Rendering.Universal.Light2D>(true))
+                {
+                    if (light.lightType != UnityEngine.Rendering.Universal.Light2D.LightType.Global) continue;
+                    light.color = ForestRoomsBuilder.ForestGlobalLightColor;
+                    light.intensity = ForestRoomsBuilder.ForestGlobalLightIntensity;
+                    EditorUtility.SetDirty(light);
+                }
+        }
+
+        private static HubInteractable NewInteractable(Transform parent, string name, Vector3 position, Color tint, Sprite pixel, string prompt,
+            Vector2 boxSize = default, Vector2 boxOffset = default)
         {
             var go = new GameObject(name) { layer = GameLayers.Interactable };
             go.transform.SetParent(parent, false);
@@ -274,9 +325,19 @@ namespace EmberWick.Roguelite.EditorTools
                 sr.sortingLayerName = SortingLayers.Entities;
             }
 
-            var trigger = go.AddComponent<CircleCollider2D>();
-            trigger.isTrigger = true;
-            trigger.radius = TriggerRadius;
+            if (boxSize != Vector2.zero)
+            {
+                var box = go.AddComponent<BoxCollider2D>();
+                box.isTrigger = true;
+                box.size = boxSize;
+                box.offset = boxOffset;
+            }
+            else
+            {
+                var trigger = go.AddComponent<CircleCollider2D>();
+                trigger.isTrigger = true;
+                trigger.radius = TriggerRadius;
+            }
 
             var interactable = go.AddComponent<HubInteractable>();
             Set(interactable, "_promptText", prompt);
@@ -397,6 +458,7 @@ namespace EmberWick.Roguelite.EditorTools
                     break;
                 case bool b: p.boolValue = b; break;
                 case string s: p.stringValue = s; break;
+                case Vector3 v3: p.vector3Value = v3; break;
                 default: Fail(target.GetType().Name + "." + field + ": unsupported value type."); return;
             }
             so.ApplyModifiedPropertiesWithoutUndo();

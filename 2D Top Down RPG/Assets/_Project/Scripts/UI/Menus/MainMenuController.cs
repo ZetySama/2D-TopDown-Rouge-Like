@@ -49,7 +49,7 @@ namespace EmberWick.Roguelite.UI
         private void Start()
         {
             if (Services.TryGet(out ISettingsService settings)) SettingsApplier.ApplyAll(settings);
-            if (_playSplash && _splash != null) _splash.Play();
+            if (_playSplash && _splash != null && !SplashView.AlreadyShown) _splash.Play();
             else ShowMenu();
         }
 

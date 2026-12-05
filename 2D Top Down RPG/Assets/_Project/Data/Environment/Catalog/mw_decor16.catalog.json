@@ -1,0 +1,587 @@
+{
+  "sheet_id": "mw_decor16",
+  "sheet": "Assets/ThirdParty/MysticWoods/tilesets/decor_16x16.png",
+  "grid": 16,
+  "size": [
+    64,
+    80
+  ],
+  "palette_notes": "grass bg 509b66 BAKED into every opaque cell; light leaf 69b57f, dark leaf 296640; stones 677598/414b66; flowers white e1ddd6 / orange d99945; mushrooms",
+  "sets": [
+    {
+      "set": "decor16",
+      "summary": "16 decorations baked on grass + 4 transparent dirt blotch overlays",
+      "complete": true,
+      "missing": [
+        "all grass-based decor is opaque (baked bg): no transparent version of tufts/rocks/flowers/mushrooms",
+        "no stumps, logs, bushes (only tufts)",
+        "blotches are not outlined (flat brown) and have no grass-on-dirt variant"
+      ],
+      "present": [
+        "4 grass tufts",
+        "4 rocks",
+        "4 flowers",
+        "4 mushrooms",
+        "4 dirt blotches (overlay)"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "id": "mw_decor16.grass_tuft.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        0
+      ],
+      "set": "grass_tuft",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "grass_tuft",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#0,0",
+      "notes": "two sprigs of leaves. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.grass_tuft.decal.2",
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        0
+      ],
+      "set": "grass_tuft",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "grass_tuft",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#1,0",
+      "notes": "three leaf sprigs. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.grass_tuft.decal.3",
+      "rect": {
+        "x": 32,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        0
+      ],
+      "set": "grass_tuft",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "grass_tuft",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#2,0",
+      "notes": "leaf sprigs, vertical. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.grass_tuft.decal.4",
+      "rect": {
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        0
+      ],
+      "set": "grass_tuft",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "grass_tuft",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#3,0",
+      "notes": "leaf sprigs around a dark-green bush blob. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.rock_decor.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        1
+      ],
+      "set": "rock_decor",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "rock_decor",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#0,1",
+      "notes": "grey-blue boulder with leaf sprigs. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.rock_decor.decal.2",
+      "rect": {
+        "x": 16,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        1
+      ],
+      "set": "rock_decor",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "rock_decor",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#1,1",
+      "notes": "boulder with dark bush at lower-left and sprigs. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.rock_decor.decal.3",
+      "rect": {
+        "x": 32,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        1
+      ],
+      "set": "rock_decor",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "rock_decor",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#2,1",
+      "notes": "large boulder (about 7 px tall). Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.rock_decor.decal.4",
+      "rect": {
+        "x": 48,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        1
+      ],
+      "set": "rock_decor",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "rock_decor",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#3,1",
+      "notes": "small stone with dark bush patch and sprigs. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.flower.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        2
+      ],
+      "set": "flower",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#0,2",
+      "notes": "two white/orange flowers (one small) with leaves. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.flower.decal.2",
+      "rect": {
+        "x": 16,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        2
+      ],
+      "set": "flower",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#1,2",
+      "notes": "three white/orange flowers with leaves. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.flower.decal.3",
+      "rect": {
+        "x": 32,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        2
+      ],
+      "set": "flower",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#2,2",
+      "notes": "single white/orange flower. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.flower.decal.4",
+      "rect": {
+        "x": 48,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        2
+      ],
+      "set": "flower",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#3,2",
+      "notes": "two tiny white/orange flowers with leaves. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.mushroom.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        3
+      ],
+      "set": "mushroom",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "mushroom",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#0,3",
+      "notes": "pale beige-pink cap mushroom with a small brown mushroom. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.mushroom.decal.2",
+      "rect": {
+        "x": 16,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        3
+      ],
+      "set": "mushroom",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "mushroom",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#1,3",
+      "notes": "red cap mushroom with a small grey stone. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.mushroom.decal.3",
+      "rect": {
+        "x": 32,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        3
+      ],
+      "set": "mushroom",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "mushroom",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#2,3",
+      "notes": "blue cap mushroom. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.mushroom.decal.4",
+      "rect": {
+        "x": 48,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        3
+      ],
+      "set": "mushroom",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "mushroom",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#3,3",
+      "notes": "orange cap mushroom. Opaque cell with grass 509b66 baked in: only usable as a replacement for a plain grass ground tile, never as an overlay (would show a green square).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.dirt_blotch.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        4
+      ],
+      "set": "dirt_blotch",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "dirt_blotch",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#0,4",
+      "notes": "flat dark-dirt (#755338) blobs on transparent bg; overlay decal (cliff-face brown, darker than ground dirt 9d7658).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.dirt_blotch.decal.2",
+      "rect": {
+        "x": 16,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        4
+      ],
+      "set": "dirt_blotch",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "dirt_blotch",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#1,4",
+      "notes": "flat dark-dirt (#755338) blobs on transparent bg; overlay decal (cliff-face brown, darker than ground dirt 9d7658).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.dirt_blotch.decal.3",
+      "rect": {
+        "x": 32,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        4
+      ],
+      "set": "dirt_blotch",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "dirt_blotch",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#2,4",
+      "notes": "flat dark-dirt (#755338) blobs on transparent bg; overlay decal (cliff-face brown, darker than ground dirt 9d7658).",
+      "verified": true
+    },
+    {
+      "id": "mw_decor16.dirt_blotch.decal.4",
+      "rect": {
+        "x": 48,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        4
+      ],
+      "set": "dirt_blotch",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "dirt_blotch",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor16_grid.png#3,4",
+      "notes": "flat dark-dirt (#755338) blobs on transparent bg; overlay decal (cliff-face brown, darker than ground dirt 9d7658).",
+      "verified": true
+    }
+  ]
+}

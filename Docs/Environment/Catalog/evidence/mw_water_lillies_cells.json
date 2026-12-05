@@ -1,0 +1,156 @@
+{
+ "sheet": "2D Top Down RPG/Assets/ThirdParty/MysticWoods/tilesets/water_lillies.png",
+ "size": [
+  96,
+  16
+ ],
+ "grid": 16,
+ "cols": 6,
+ "rows": 1,
+ "cells": [
+  {
+   "col": 0,
+   "row": 0,
+   "x": 0,
+   "y": 0,
+   "coverage": 0.3,
+   "edges": {
+    "N": 0.0,
+    "E": 0.0,
+    "S": 0.0,
+    "W": 0.0
+   },
+   "mean_rgb": [
+    101,
+    116,
+    115
+   ],
+   "top_colors": [
+    "#69b57f",
+    "#163c2b",
+    "#425b9e"
+   ],
+   "hash": "03bbdbac7f66"
+  },
+  {
+   "col": 1,
+   "row": 0,
+   "x": 16,
+   "y": 0,
+   "coverage": 0.33,
+   "edges": {
+    "N": 0.0,
+    "E": 0.0,
+    "S": 0.0,
+    "W": 0.0
+   },
+   "mean_rgb": [
+    86,
+    119,
+    101
+   ],
+   "top_colors": [
+    "#69b57f",
+    "#163c2b",
+    "#425b9e"
+   ],
+   "hash": "2516c940920f"
+  },
+  {
+   "col": 2,
+   "row": 0,
+   "x": 32,
+   "y": 0,
+   "coverage": 0.27,
+   "edges": {
+    "N": 0.0,
+    "E": 0.0,
+    "S": 0.0,
+    "W": 0.0
+   },
+   "mean_rgb": [
+    71,
+    126,
+    105
+   ],
+   "top_colors": [
+    "#69b57f",
+    "#163c2b",
+    "#425b9e"
+   ],
+   "hash": "893a034c8803"
+  },
+  {
+   "col": 3,
+   "row": 0,
+   "x": 48,
+   "y": 0,
+   "coverage": 0.21,
+   "edges": {
+    "N": 0.0,
+    "E": 0.0,
+    "S": 0.0,
+    "W": 0.0
+   },
+   "mean_rgb": [
+    64,
+    115,
+    100
+   ],
+   "top_colors": [
+    "#163c2b",
+    "#69b57f",
+    "#425b9e"
+   ],
+   "hash": "681472ae9de2"
+  },
+  {
+   "col": 4,
+   "row": 0,
+   "x": 64,
+   "y": 0,
+   "coverage": 0.17,
+   "edges": {
+    "N": 0.0,
+    "E": 0.0,
+    "S": 0.0,
+    "W": 0.0
+   },
+   "mean_rgb": [
+    65,
+    118,
+    98
+   ],
+   "top_colors": [
+    "#69b57f",
+    "#163c2b",
+    "#425b9e"
+   ],
+   "hash": "4fd9e05901f3"
+  },
+  {
+   "col": 5,
+   "row": 0,
+   "x": 80,
+   "y": 0,
+   "coverage": 0.17,
+   "edges": {
+    "N": 0.0,
+    "E": 0.0,
+    "S": 0.0,
+    "W": 0.0
+   },
+   "mean_rgb": [
+    65,
+    118,
+    98
+   ],
+   "top_colors": [
+    "#69b57f",
+    "#163c2b",
+    "#425b9e"
+   ],
+   "hash": "52c5244edbf2"
+  }
+ ]
+}

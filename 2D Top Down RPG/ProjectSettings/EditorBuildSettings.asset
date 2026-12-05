@@ -13,10 +13,10 @@ EditorBuildSettings:
     guid: 31ab078520d28224aa7a4f3ed68ed54b
   - enabled: 1
     path: Assets/_Project/Scenes/Hub.unity
-    guid: fded65429ba9feb4fbd0f6f51c667281
+    guid: 629d5c2e664168e439af724df6ab9aa9
   - enabled: 1
     path: Assets/_Project/Scenes/Run.unity
-    guid: 3570c646d2165d348a02496e0bd14595
+    guid: d44504aa8c520784aa629dbdaac2676f
   - enabled: 1
     path: Assets/_Project/Scenes/Test_Combat.unity
     guid: 93e1ae456ece85746a226c055cbf960b

@@ -1,0 +1,494 @@
+{
+  "sheet_id": "mw_decor8",
+  "sheet": "Assets/ThirdParty/MysticWoods/tilesets/decor_8x8.png",
+  "grid": 8,
+  "size": [
+    32,
+    32
+  ],
+  "palette_notes": "8px grid; grass bg 509b66 or dirt bg 9d7658 baked into every cell; stones 677598/242a3d; flowers white e1ddd6 + orange d77728",
+  "sets": [
+    {
+      "set": "decor8",
+      "summary": "16 sprites on an 8px grid: stones, tufts, flowers on grass; dirt spots on dirt. Smaller than a 16px ground tile: 4 of them fit in one 16x16 cell.",
+      "complete": true,
+      "missing": [
+        "all opaque with baked bg (4 stones, 4 tufts, 4 flowers on grass; 4 spots on dirt)",
+        "no transparent overlay version",
+        "8px cells do not match the 16px Tilemap grid (need a sub-grid or a composed 16x16 ground variant)"
+      ],
+      "present": [
+        "4 stones",
+        "4 tufts",
+        "4 flowers",
+        "4 dirt spots"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "id": "mw_decor8.rock_decor.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        0,
+        0
+      ],
+      "set": "rock_decor",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "rock_decor",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#0,0",
+      "notes": "medium stone with highlights, ~6 px. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.rock_decor.decal.2",
+      "rect": {
+        "x": 8,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        1,
+        0
+      ],
+      "set": "rock_decor",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "rock_decor",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#1,0",
+      "notes": "small tall stone. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.rock_decor.decal.3",
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        2,
+        0
+      ],
+      "set": "rock_decor",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "rock_decor",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#2,0",
+      "notes": "wide stone. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.rock_decor.decal.4",
+      "rect": {
+        "x": 24,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        3,
+        0
+      ],
+      "set": "rock_decor",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "rock_decor",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#3,0",
+      "notes": "stone with side shadow. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.grass_tuft.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 8,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        0,
+        1
+      ],
+      "set": "grass_tuft",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "grass_tuft",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#0,1",
+      "notes": "light leaf blades. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.grass_tuft.decal.2",
+      "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        1,
+        1
+      ],
+      "set": "grass_tuft",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "grass_tuft",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#1,1",
+      "notes": "light leaf blades. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.grass_tuft.decal.3",
+      "rect": {
+        "x": 16,
+        "y": 8,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        2,
+        1
+      ],
+      "set": "grass_tuft",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "grass_tuft",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#2,1",
+      "notes": "leaf blades. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.grass_tuft.decal.4",
+      "rect": {
+        "x": 24,
+        "y": 8,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        3,
+        1
+      ],
+      "set": "grass_tuft",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "grass_tuft",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#3,1",
+      "notes": "leaf blades. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.flower.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        0,
+        2
+      ],
+      "set": "flower",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#0,2",
+      "notes": "single white/orange flower with leaves. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.flower.decal.2",
+      "rect": {
+        "x": 8,
+        "y": 16,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        1,
+        2
+      ],
+      "set": "flower",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#1,2",
+      "notes": "two small flowers. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.flower.decal.3",
+      "rect": {
+        "x": 16,
+        "y": 16,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        2,
+        2
+      ],
+      "set": "flower",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#2,2",
+      "notes": "large flower filling the whole 8x8 cell. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.flower.decal.4",
+      "rect": {
+        "x": 24,
+        "y": 16,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        3,
+        2
+      ],
+      "set": "flower",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#3,2",
+      "notes": "flower with leaf base. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.dirt_spot.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 24,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        0,
+        3
+      ],
+      "set": "dirt_spot",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "dirt",
+        "NE": "dirt",
+        "SE": "dirt",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "variant_group": "dirt_spot",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#0,3",
+      "notes": "dark spots on dirt. 8x8 sprite, dirt background baked in (opaque): replacement for a plain dirt ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.dirt_spot.decal.2",
+      "rect": {
+        "x": 8,
+        "y": 24,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        1,
+        3
+      ],
+      "set": "dirt_spot",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "dirt",
+        "NE": "dirt",
+        "SE": "dirt",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "variant_group": "dirt_spot",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#1,3",
+      "notes": "dark cross-shaped spot on dirt. 8x8 sprite, dirt background baked in (opaque): replacement for a plain dirt ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.dirt_spot.decal.3",
+      "rect": {
+        "x": 16,
+        "y": 24,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        2,
+        3
+      ],
+      "set": "dirt_spot",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "dirt",
+        "NE": "dirt",
+        "SE": "dirt",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "variant_group": "dirt_spot",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#2,3",
+      "notes": "dark spots on dirt. 8x8 sprite, dirt background baked in (opaque): replacement for a plain dirt ground tile, not an overlay.",
+      "verified": true
+    },
+    {
+      "id": "mw_decor8.dirt_spot.decal.4",
+      "rect": {
+        "x": 24,
+        "y": 24,
+        "w": 8,
+        "h": 8
+      },
+      "cell": [
+        3,
+        3
+      ],
+      "set": "dirt_spot",
+      "layer": "decal",
+      "role": "decal",
+      "corners": {
+        "NW": "dirt",
+        "NE": "dirt",
+        "SE": "dirt",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "variant_group": "dirt_spot",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_decor8_grid.png#3,3",
+      "notes": "dark spots on dirt. 8x8 sprite, dirt background baked in (opaque): replacement for a plain dirt ground tile, not an overlay.",
+      "verified": true
+    }
+  ]
+}

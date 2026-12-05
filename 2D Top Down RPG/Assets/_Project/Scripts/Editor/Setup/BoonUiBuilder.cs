@@ -417,6 +417,13 @@ namespace EmberWick.Roguelite.EditorTools
             BindArray(view, "_slots", slots);
         }
 
+        /// <summary>Adds the world-anchored "[E] ..." interact bubble to a scene HUD canvas (Hub) if it has none.</summary>
+        public static void AddPromptTo(GameObject hudRoot)
+        {
+            if (hudRoot == null || hudRoot.GetComponentInChildren<InteractPromptView>(true) != null) return;
+            BuildPrompt(hudRoot.transform, AssetDatabase.LoadAssetAtPath<Sprite>(PanelDarkPath), AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(FontPath));
+        }
+
         private static void BuildPrompt(Transform hudRoot, Sprite panelDark, TMP_FontAsset font)
         {
             var go = new GameObject("InteractPrompt", typeof(RectTransform), typeof(CanvasGroup), typeof(InteractPromptView));
@@ -503,8 +510,7 @@ namespace EmberWick.Roguelite.EditorTools
             t.color = color;
             t.alignment = align;
             t.raycastTarget = false;
-            t.textWrappingMode = wrap ? TextWrappingModes.Normal : TextWrappingModes.NoWrap;
-            t.overflowMode = TextOverflowModes.Overflow;
+            UiTextFit.Apply(t, !wrap);
             return t;
         }
 

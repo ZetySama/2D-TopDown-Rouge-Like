@@ -5,13 +5,16 @@ using UnityEngine.UI;
 
 namespace EmberWick.Roguelite.UI
 {
-    /// <summary>Dash charge pips driven by <see cref="PlayerDashChargesChangedEvent"/>. Pips are pre-created in the prefab.</summary>
+    /// <summary>
+    /// Dash charge pips (feather icon sprites) driven by <see cref="PlayerDashChargesChangedEvent"/>. Pips are pre-created in the prefab.
+    /// Full = bright white, empty = dark and shrunk.
+    /// </summary>
     public sealed class DashChargesView : MonoBehaviour
     {
         [SerializeField] private Image[] _pips;
-        [SerializeField] private Color _fullColor = new Color(1f, 0.48f, 0.12f, 1f);
-        [SerializeField] private Color _emptyColor = new Color(0.17f, 0.14f, 0.22f, 0.6f);
-        [SerializeField] private Color _flashColor = new Color(0.95f, 0.91f, 0.84f, 1f);
+        [SerializeField] private Color _fullColor = Color.white;
+        [SerializeField] private Color _emptyColor = new Color(0.22f, 0.2f, 0.28f, 0.75f);
+        [SerializeField] private Color _flashColor = new Color(1f, 0.82f, 0.5f, 1f);
         [SerializeField] private float _emptyScale = 0.6f;
         [SerializeField] private float _spendDuration = 0.15f;
         [SerializeField] private float _refillPunch = 0.4f;

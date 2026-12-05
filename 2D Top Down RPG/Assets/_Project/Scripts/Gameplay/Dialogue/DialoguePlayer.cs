@@ -7,7 +7,8 @@ namespace EmberWick.Roguelite.Gameplay
     /// <summary>
     /// Plays a DialogueDefinition line by line: raises DialogueLineEvent for the UI, plays the voice clip on its own
     /// AudioSource (assign the mixer group in the inspector), and raises DialogueClosedEvent at the end.
-    /// Runs on unscaled time so slow-mo / hitstop does not stall it. CinematicSkipRequestedEvent ends it early when skippable.
+    /// Runs on unscaled time so slow-mo / hitstop does not stall it. CinematicSkipRequestedEvent ends it early when skippable;
+    /// DialogueAdvanceRequestedEvent (key press on a fully shown line) jumps to the next line without waiting for the hold timer.
     /// </summary>
     public sealed class DialoguePlayer : MonoBehaviour
     {
@@ -29,11 +30,16 @@ namespace EmberWick.Roguelite.Gameplay
         /// <summary>Raised when a line starts (music ducking, portrait animation). Argument: line index.</summary>
         public event Action<DialogueDefinition, int> LineStarted;
 
-        private void OnEnable() => EventBus<CinematicSkipRequestedEvent>.Subscribe(OnSkipRequested);
+        private void OnEnable()
+        {
+            EventBus<CinematicSkipRequestedEvent>.Subscribe(OnSkipRequested);
+            EventBus<DialogueAdvanceRequestedEvent>.Subscribe(OnAdvanceRequested);
+        }
 
         private void OnDisable()
         {
             EventBus<CinematicSkipRequestedEvent>.Unsubscribe(OnSkipRequested);
+            EventBus<DialogueAdvanceRequestedEvent>.Unsubscribe(OnAdvanceRequested);
             if (_playing) Finish(false);
         }
 
@@ -93,6 +99,11 @@ namespace EmberWick.Roguelite.Gameplay
                 Hold = duration
             });
             LineStarted?.Invoke(_current, _lineIndex);
+        }
+
+        private void OnAdvanceRequested(DialogueAdvanceRequestedEvent evt)
+        {
+            if (_playing) NextLine();
         }
 
         private void OnSkipRequested(CinematicSkipRequestedEvent evt)

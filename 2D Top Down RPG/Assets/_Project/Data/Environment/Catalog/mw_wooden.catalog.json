@@ -1,0 +1,49 @@
+{
+  "sheet_id": "mw_wooden",
+  "sheet": "Assets/ThirdParty/MysticWoods/tilesets/floors/wooden.png",
+  "grid": 16,
+  "size": [
+    16,
+    16
+  ],
+  "palette_notes": "brown #755338 with dark #503625 plank lines, fully opaque",
+  "sets": [
+    {
+      "set": "wood_floor",
+      "summary": "single seamless wood plank tile",
+      "complete": false,
+      "missing": [
+        "edges/corners/borders, variants, vertical-plank orientation"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "id": "mw_wooden.wood_floor.center",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        0
+      ],
+      "set": "wood_floor",
+      "layer": "ground",
+      "role": "center",
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_wooden_grid.png#0,0",
+      "notes": "single 16x16 opaque wood plank tile, 2 colors only. Left/right edges match when repeated (0 mismatching px); top/bottom has 1 mismatching px, so it tiles. Horizontal plank lines.",
+      "verified": true,
+      "corners": {
+        "NW": "wood",
+        "NE": "wood",
+        "SE": "wood",
+        "SW": "wood"
+      }
+    }
+  ]
+}

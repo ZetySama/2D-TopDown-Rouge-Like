@@ -1,0 +1,194 @@
+{
+  "sheet_id": "mw_flooring",
+  "sheet": "Assets/ThirdParty/MysticWoods/tilesets/floors/flooring.png",
+  "grid": 16,
+  "size": [
+    80,
+    48
+  ],
+  "palette_notes": "same red carpet palette as mw_carpet (#9e2e46 / #bc4952 / #711c3c), baked green (#509b66) edge pixels in hole",
+  "sets": [
+    {
+      "set": "rug_red_big",
+      "summary": "single 3x3 red rug",
+      "complete": false,
+      "missing": [
+        "tile edges/corners"
+      ]
+    },
+    {
+      "set": "carpet_notch",
+      "summary": "2x2 cell block: plain fill with one octagon hole made of 4 inner-corner quarters",
+      "complete": false,
+      "missing": [
+        "diagonal pieces",
+        "edges/outer corners",
+        "this sheet holds NO wood flooring despite its name: it is the carpet again"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "id": "mw_flooring.rug_red_big.single",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "w": 42,
+        "h": 42
+      },
+      "cell": [
+        0,
+        0
+      ],
+      "set": "rug_red_big",
+      "layer": "ground_overlay",
+      "role": "single",
+      "corners": {
+        "NW": "carpet",
+        "NE": "carpet",
+        "SE": "carpet",
+        "SW": "carpet"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_flooring_grid.png#0,0",
+      "notes": "complete 42x42 red rug (bbox x3..44,y3..44) in cells (0..2,0..2); slightly different art than mw_carpet rug_red_big (not identical pixels). Not a 9-slice.",
+      "verified": true
+    },
+    {
+      "id": "mw_flooring.carpet_fill.center",
+      "rect": {
+        "x": 8,
+        "y": 7,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        0
+      ],
+      "set": "carpet_fill",
+      "layer": "ground_overlay",
+      "role": "center",
+      "corners": {
+        "NW": "carpet",
+        "NE": "carpet",
+        "SE": "carpet",
+        "SW": "carpet"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_flooring_grid.png#0,0",
+      "notes": "off-grid flat crop of rug interior (x8,y7), single color #9e2e46 verified.",
+      "verified": true
+    },
+    {
+      "id": "mw_flooring.carpet_notch.corner_inner_se",
+      "rect": {
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        0
+      ],
+      "set": "carpet_notch",
+      "layer": "ground_overlay",
+      "role": "corner_inner_se",
+      "corners": {
+        "NW": "carpet",
+        "NE": "carpet",
+        "SE": "void",
+        "SW": "carpet"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_flooring_grid.png#3,0",
+      "notes": "fill with quarter of a transparent octagon hole (center at 64,16, 8x8) at the SE corner; 4 tiles form a complete hole. About 9 opaque green pixels baked at the hole rim (grass peeking through), so the hole is meant to be seen over grass.",
+      "verified": true
+    },
+    {
+      "id": "mw_flooring.carpet_notch.corner_inner_sw",
+      "rect": {
+        "x": 64,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        0
+      ],
+      "set": "carpet_notch",
+      "layer": "ground_overlay",
+      "role": "corner_inner_sw",
+      "corners": {
+        "NW": "carpet",
+        "NE": "carpet",
+        "SE": "carpet",
+        "SW": "void"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_flooring_grid.png#4,0",
+      "notes": "fill with quarter of a transparent octagon hole (center at 64,16, 8x8) at the SW corner; 4 tiles form a complete hole. About 9 opaque green pixels baked at the hole rim (grass peeking through), so the hole is meant to be seen over grass.",
+      "verified": true
+    },
+    {
+      "id": "mw_flooring.carpet_notch.corner_inner_ne",
+      "rect": {
+        "x": 48,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        1
+      ],
+      "set": "carpet_notch",
+      "layer": "ground_overlay",
+      "role": "corner_inner_ne",
+      "corners": {
+        "NW": "carpet",
+        "NE": "void",
+        "SE": "carpet",
+        "SW": "carpet"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_flooring_grid.png#3,1",
+      "notes": "fill with quarter of a transparent octagon hole (center at 64,16, 8x8) at the NE corner; 4 tiles form a complete hole. About 9 opaque green pixels baked at the hole rim (grass peeking through), so the hole is meant to be seen over grass.",
+      "verified": true
+    },
+    {
+      "id": "mw_flooring.carpet_notch.corner_inner_nw",
+      "rect": {
+        "x": 64,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        1
+      ],
+      "set": "carpet_notch",
+      "layer": "ground_overlay",
+      "role": "corner_inner_nw",
+      "corners": {
+        "NW": "void",
+        "NE": "carpet",
+        "SE": "carpet",
+        "SW": "carpet"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_flooring_grid.png#4,1",
+      "notes": "fill with quarter of a transparent octagon hole (center at 64,16, 8x8) at the NW corner; 4 tiles form a complete hole. About 9 opaque green pixels baked at the hole rim (grass peeking through), so the hole is meant to be seen over grass.",
+      "verified": true
+    }
+  ]
+}

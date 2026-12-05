@@ -12,6 +12,7 @@ namespace EmberWick.Roguelite.EditorTools
     {
         private const string PrefabPath = "Assets/_Project/Prefabs/UI/HUD.prefab";
         private const string PixelPath = "Assets/_Project/Art/VFX/vfx_pixel_1x1.png";
+        private const string DashIconPath = "Assets/_Project/Art/UI/Icons/ui_dash_charge.png";
         private const string FontPath = "Assets/_Project/Art/Fonts/BoldPixelsTR SDF.asset";
 
         private static readonly Vector2 ReferenceResolution = new Vector2(480f, 270f);
@@ -20,8 +21,8 @@ namespace EmberWick.Roguelite.EditorTools
         private static readonly Vector2 BarSize = new Vector2(100f, 10f);
         private const float FramePad = 1f;
         private const int PipCount = 3;
-        private const float PipSize = 8f;
-        private const float PipSpacing = 3f;
+        private const float PipSize = 14f;
+        private const float PipSpacing = 2f;
         private const float PipTopGap = 4f;
         private const float ValueFontSize = 8f;
         private const float BannerFontSize = 40f;
@@ -33,7 +34,6 @@ namespace EmberWick.Roguelite.EditorTools
         private static readonly Color Damage = Hex("#E23C3C");
         private static readonly Color Chip = Hex("#F6F063");
         private static readonly Color Heal = Hex("#4CD97B");
-        private static readonly Color Ember = Hex("#FF7A1F");
 
         [MenuItem("Tools/Setup/Build HUD Prefab")]
         public static void Build()
@@ -41,6 +41,8 @@ namespace EmberWick.Roguelite.EditorTools
             Sprite pixel = AssetDatabase.LoadAssetAtPath<Sprite>(PixelPath);
             if (pixel == null) Debug.LogWarning("[HudBuilder] Missing sprite " + PixelPath + "; Images will be flat white.");
             TMP_FontAsset font = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(FontPath);
+            var dashIcon = AssetDatabase.LoadAssetAtPath<Sprite>(DashIconPath);
+            if (dashIcon == null) Debug.LogWarning("[HudBuilder] Missing dash icon " + DashIconPath + "; pips will be flat squares.");
 
             var root = new GameObject("HUD", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler),
                 typeof(CanvasGroup), typeof(HudRoot));
@@ -84,7 +86,8 @@ namespace EmberWick.Roguelite.EditorTools
                         new Vector2(i * (PipSize + PipSpacing), 0f));
                     p.pivot = new Vector2(0.5f, 0.5f);
                     p.anchoredPosition += new Vector2(PipSize * 0.5f, -PipSize * 0.5f);
-                    pips[i] = AddImage(p.gameObject, pixel, Ember);
+                    pips[i] = AddImage(p.gameObject, dashIcon != null ? dashIcon : pixel, Color.white);
+                    pips[i].preserveAspect = true;
                 }
                 var dashView = dash.gameObject.AddComponent<DashChargesView>();
 
@@ -168,7 +171,7 @@ namespace EmberWick.Roguelite.EditorTools
             t.color = color;
             t.alignment = align;
             t.raycastTarget = false;
-            t.textWrappingMode = TextWrappingModes.NoWrap;
+            UiTextFit.Apply(t, true);
             return t;
         }
 

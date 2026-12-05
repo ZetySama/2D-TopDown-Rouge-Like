@@ -1,0 +1,1873 @@
+{
+  "sheet_id": "mw_plains",
+  "sheet": "Assets/ThirdParty/MysticWoods/tilesets/plains.png",
+  "grid": 16,
+  "size": [
+    96,
+    192
+  ],
+  "palette_notes": "Mystic Woods: mid-saturation greens (grass 509b66), dirt 9d7658, plateau top 53a03b with near-black 171c31 outline, cliff face 755338, blue-grey rock 677598/414b66/242a3d; all 1px dark outlines",
+  "sets": [
+    {
+      "set": "dirt_patch",
+      "summary": "3x3 dirt patch in grass + 4 inner corners + 2 diagonal (checker) pieces + vertical/horizontal strips + single. Full 16-case Wang corner set (grass/dirt) with grass.png as the all-grass case.",
+      "complete": true,
+      "missing": [
+        "no all-dirt variants (only 1 center)",
+        "edges have 1 art each: repeats show minor seams (12-15/16 px match on self-edge)"
+      ],
+      "present": [
+        "corner_outer x4",
+        "edge x4",
+        "center",
+        "corner_inner x4",
+        "corner_diag x2",
+        "strip_v x3",
+        "strip_h x3",
+        "single"
+      ]
+    },
+    {
+      "set": "plateau",
+      "summary": "raised grass plateau (transparent outside, overlay) with a 1-tile cliff face in the bottom row; rows 4-5 top surface, row 6 fringe+face; plus low 1-tile-tall strips (row 7), 1-wide vertical strip, single mound, and 6 inner/diag pieces whose semantics are unverified.",
+      "complete": false,
+      "missing": [
+        "no west/east cliff side faces below the rim (end pieces only round off)",
+        "no stairs/ramp",
+        "no verified inner (concave) corner with face",
+        "face is exactly 1 tile; no 2-tile-high cliff",
+        "no face under a diagonal/concave case"
+      ],
+      "present": [
+        "corner_outer_nw/ne (top)",
+        "edge_n/w/e",
+        "center",
+        "face_end_w/face/face_end_e",
+        "strip_h x3 (low plateau)",
+        "strip_v x3",
+        "single",
+        "corner_inner x4 (unverified)",
+        "corner_diag x2 (unverified)"
+      ]
+    },
+    {
+      "set": "rock_patch",
+      "summary": "4x3 blue-grey boulder patch on grass + 4 inner corners + 2 diagonal pieces + horizontal strip + single. Wang-complete (grass/rock) but boulder art is positional.",
+      "complete": true,
+      "missing": [
+        "no vertical strips (strip_v_*)",
+        "edge/center pieces come in positional pairs, not interchangeable variants (visible repetition when patches are larger than 4x3)",
+        "ragged border hugs the cell border on W column"
+      ],
+      "present": [
+        "corner_outer x4",
+        "edge_n x2, edge_s x2, edge_w, edge_e",
+        "center x2",
+        "corner_inner x4",
+        "corner_diag x2",
+        "strip_h x3",
+        "single"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "id": "mw_plains.dirt_patch.corner_outer_nw",
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        0
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "corner_outer_nw",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "dirt",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,0",
+      "notes": "3x3 dirt hole in grass; outline of grass on dirt side",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.edge_n",
+      "rect": {
+        "x": 32,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        0
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "edge_n",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "dirt",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,0",
+      "notes": "3x3 dirt hole in grass; outline of grass on dirt side",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.corner_outer_ne",
+      "rect": {
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        0
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "corner_outer_ne",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,0",
+      "notes": "3x3 dirt hole in grass; outline of grass on dirt side",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.edge_w",
+      "rect": {
+        "x": 16,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        1
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "edge_w",
+      "corners": {
+        "NW": "grass",
+        "NE": "dirt",
+        "SE": "dirt",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,1",
+      "notes": "3x3 dirt hole in grass; outline of grass on dirt side",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.center",
+      "rect": {
+        "x": 32,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        1
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "center",
+      "corners": {
+        "NW": "dirt",
+        "NE": "dirt",
+        "SE": "dirt",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,1",
+      "notes": "3x3 dirt hole in grass; outline of grass on dirt side",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.edge_e",
+      "rect": {
+        "x": 48,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        1
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "edge_e",
+      "corners": {
+        "NW": "dirt",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,1",
+      "notes": "3x3 dirt hole in grass; outline of grass on dirt side",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.corner_outer_sw",
+      "rect": {
+        "x": 16,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        2
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "corner_outer_sw",
+      "corners": {
+        "NW": "grass",
+        "NE": "dirt",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,2",
+      "notes": "3x3 dirt hole in grass; outline of grass on dirt side",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.edge_s",
+      "rect": {
+        "x": 32,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        2
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "edge_s",
+      "corners": {
+        "NW": "dirt",
+        "NE": "dirt",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,2",
+      "notes": "3x3 dirt hole in grass; outline of grass on dirt side",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.corner_outer_se",
+      "rect": {
+        "x": 48,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        2
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "corner_outer_se",
+      "corners": {
+        "NW": "dirt",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,2",
+      "notes": "3x3 dirt hole in grass; outline of grass on dirt side",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.corner_inner_se",
+      "rect": {
+        "x": 64,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        0
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "corner_inner_se",
+      "corners": {
+        "NW": "dirt",
+        "NE": "dirt",
+        "SE": "grass",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#4,0",
+      "notes": "grass bite at SE (top-left quadrant of a 4-cell grass blob)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.corner_inner_sw",
+      "rect": {
+        "x": 80,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        0
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "corner_inner_sw",
+      "corners": {
+        "NW": "dirt",
+        "NE": "dirt",
+        "SE": "dirt",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#5,0",
+      "notes": "grass bite at SW",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.corner_inner_ne",
+      "rect": {
+        "x": 64,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        1
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "corner_inner_ne",
+      "corners": {
+        "NW": "dirt",
+        "NE": "grass",
+        "SE": "dirt",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#4,1",
+      "notes": "grass bite at NE",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.corner_inner_nw",
+      "rect": {
+        "x": 80,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        1
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "corner_inner_nw",
+      "corners": {
+        "NW": "grass",
+        "NE": "dirt",
+        "SE": "dirt",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#5,1",
+      "notes": "grass bite at NW",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.corner_diag_nwse",
+      "rect": {
+        "x": 64,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        2
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "corner_diag_nwse",
+      "corners": {
+        "NW": "grass",
+        "NE": "dirt",
+        "SE": "grass",
+        "SW": "dirt"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#4,2",
+      "notes": "checker case: grass bites at NW and SE (2 diagonal corners); small bites",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.corner_diag_nesw",
+      "rect": {
+        "x": 80,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        2
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "corner_diag_nesw",
+      "corners": {
+        "NW": "dirt",
+        "NE": "grass",
+        "SE": "dirt",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#5,2",
+      "notes": "checker case: grass bites at NE and SW; small bites",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.strip_v_n",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        0
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "strip_v_n",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,0",
+      "notes": "1-wide dirt strip, rounded top end; dirt body only in middle columns, all 4 corner pixels grass; corner model cannot express strips (dirt not at corners)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.strip_v_c",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        1
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "strip_v_c",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,1",
+      "notes": "1-wide vertical strip body; corner model cannot express strips (dirt not at corners)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.strip_v_s",
+      "rect": {
+        "x": 0,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        2
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "strip_v_s",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,2",
+      "notes": "1-wide vertical strip, rounded bottom end; corner model cannot express strips (dirt not at corners)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.strip_h_w",
+      "rect": {
+        "x": 16,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        3
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "strip_h_w",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,3",
+      "notes": "1-tall horizontal strip, west end; corner model cannot express strips (dirt not at corners)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.strip_h_c",
+      "rect": {
+        "x": 32,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        3
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "strip_h_c",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,3",
+      "notes": "1-tall horizontal strip body; corner model cannot express strips (dirt not at corners)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.strip_h_e",
+      "rect": {
+        "x": 48,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        3
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "strip_h_e",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,3",
+      "notes": "1-tall horizontal strip, east end; corner model cannot express strips (dirt not at corners)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.dirt_patch.single",
+      "rect": {
+        "x": 0,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        3
+      ],
+      "set": "dirt_patch",
+      "layer": "ground",
+      "role": "single",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,3",
+      "notes": "small 1-tile dirt island (rounded dot); corner model cannot express strips (dirt not at corners)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.corner_outer_nw",
+      "rect": {
+        "x": 16,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        4
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "corner_outer_nw",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "plateau",
+        "SW": "void"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,4",
+      "notes": "top-left rounded corner of raised grass; transparent outside; dark outline",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.edge_n",
+      "rect": {
+        "x": 32,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        4
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "edge_n",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "plateau",
+        "SW": "plateau"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,4",
+      "notes": "north rim, 1px outline over transparent",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.corner_outer_ne",
+      "rect": {
+        "x": 48,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        4
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "corner_outer_ne",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "void",
+        "SW": "plateau"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,4",
+      "notes": "top-right rounded corner",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.edge_w",
+      "rect": {
+        "x": 16,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        5
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "edge_w",
+      "corners": {
+        "NW": "void",
+        "NE": "plateau",
+        "SE": "plateau",
+        "SW": "void"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,5",
+      "notes": "west rim, small brown dirt specks poke in at lower-left (cliff color)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.center",
+      "rect": {
+        "x": 32,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        5
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "center",
+      "corners": {
+        "NW": "plateau",
+        "NE": "plateau",
+        "SE": "plateau",
+        "SW": "plateau"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,5",
+      "notes": "plain plateau grass, no detail",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.edge_e",
+      "rect": {
+        "x": 48,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        5
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "edge_e",
+      "corners": {
+        "NW": "plateau",
+        "NE": "void",
+        "SE": "void",
+        "SW": "plateau"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,5",
+      "notes": "east rim, brown dirt specks at lower-right [pixel-corner check 3/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.face_end_w",
+      "rect": {
+        "x": 16,
+        "y": 96,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        6
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "face_end_w",
+      "corners": {
+        "NW": "void",
+        "NE": "plateau",
+        "SE": "cliff",
+        "SW": "void"
+      },
+      "stack": {
+        "above": "edge_w|center",
+        "below": null
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,6",
+      "notes": "bottom row: grass fringe on top ~5px then 1-tile brown cliff face; west end, rounded; this row also acts as the S edge of the top surface",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.face",
+      "rect": {
+        "x": 32,
+        "y": 96,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        6
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "face",
+      "corners": {
+        "NW": "plateau",
+        "NE": "plateau",
+        "SE": "cliff",
+        "SW": "cliff"
+      },
+      "stack": {
+        "above": "center|edge_n",
+        "below": null
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,6",
+      "notes": "bottom row: ragged grass fringe over 1-tile brown cliff face with baked dark bottom outline [pixel-corner check 3/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.face_end_e",
+      "rect": {
+        "x": 48,
+        "y": 96,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        6
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "face_end_e",
+      "corners": {
+        "NW": "plateau",
+        "NE": "cliff",
+        "SE": "void",
+        "SW": "cliff"
+      },
+      "stack": {
+        "above": "edge_e|corner_outer_ne",
+        "below": null
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,6",
+      "notes": "bottom row east end; brown rim climbs up the right side from ~y5",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.strip_h_w",
+      "rect": {
+        "x": 16,
+        "y": 112,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        7
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "strip_h_w",
+      "corners": {
+        "NW": "void",
+        "NE": "plateau",
+        "SE": "cliff",
+        "SW": "void"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,7",
+      "notes": "low plateau 1 tile tall (green fringe + brown face in one cell), west end; independent from rows 4-6",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.strip_h_c",
+      "rect": {
+        "x": 32,
+        "y": 112,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        7
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "strip_h_c",
+      "corners": {
+        "NW": "plateau",
+        "NE": "plateau",
+        "SE": "cliff",
+        "SW": "cliff"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,7",
+      "notes": "low plateau strip body, 1 tile tall [pixel-corner check 3/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.strip_h_e",
+      "rect": {
+        "x": 48,
+        "y": 112,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        7
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "strip_h_e",
+      "corners": {
+        "NW": "plateau",
+        "NE": "void",
+        "SE": "void",
+        "SW": "cliff"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,7",
+      "notes": "low plateau strip east end",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.strip_v_n",
+      "rect": {
+        "x": 0,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        4
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "strip_v_n",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "void",
+        "SW": "void"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,4",
+      "notes": "1-wide raised strip, rounded top cap; body only in middle columns (corner pixels transparent)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.strip_v_c",
+      "rect": {
+        "x": 0,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        5
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "strip_v_c",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "void",
+        "SW": "void"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,5",
+      "notes": "1-wide strip middle; narrows to a waist at bottom, brown specks both sides; meant to sit between strip_v_n and strip_v_s [pixel-corner check 3/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.strip_v_s",
+      "rect": {
+        "x": 0,
+        "y": 96,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        6
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "strip_v_s",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "void",
+        "SW": "void"
+      },
+      "stack": {
+        "above": "strip_v_c",
+        "below": null
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,6",
+      "notes": "1-wide strip bottom: grass fringe over brown face, rounded bottom [pixel-corner check 3/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.single",
+      "rect": {
+        "x": 0,
+        "y": 112,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        7
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "single",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "void",
+        "SW": "void"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,7",
+      "notes": "tiny 1x1 mound: little green tuft on brown stub",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.plateau.corner_inner_se",
+      "rect": {
+        "x": 64,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        4
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "corner_inner_se",
+      "corners": {
+        "NW": "plateau",
+        "NE": "plateau",
+        "SE": "void",
+        "SW": "plateau"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#4,4",
+      "notes": "bite at SE: dark-outlined brown bump with a transparent hole at the 4-cell junction. Interpreted as concave-corner pieces by analogy with the dirt block (same 2x3 layout) but the art looks like a pit/stub, NOT a clean concave plateau corner: needs a composition test [pixel-corner check 3/4]",
+      "verified": false
+    },
+    {
+      "id": "mw_plains.plateau.corner_inner_sw",
+      "rect": {
+        "x": 80,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        4
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "corner_inner_sw",
+      "corners": {
+        "NW": "plateau",
+        "NE": "plateau",
+        "SE": "plateau",
+        "SW": "void"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#5,4",
+      "notes": "bite at SW (same bump, other quarter). Interpreted as concave-corner pieces by analogy with the dirt block (same 2x3 layout) but the art looks like a pit/stub, NOT a clean concave plateau corner: needs a composition test [pixel-corner check 3/4]",
+      "verified": false
+    },
+    {
+      "id": "mw_plains.plateau.corner_inner_ne",
+      "rect": {
+        "x": 64,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        5
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "corner_inner_ne",
+      "corners": {
+        "NW": "plateau",
+        "NE": "void",
+        "SE": "plateau",
+        "SW": "plateau"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#4,5",
+      "notes": "bite at NE. Interpreted as concave-corner pieces by analogy with the dirt block (same 2x3 layout) but the art looks like a pit/stub, NOT a clean concave plateau corner: needs a composition test [pixel-corner check 3/4]",
+      "verified": false
+    },
+    {
+      "id": "mw_plains.plateau.corner_inner_nw",
+      "rect": {
+        "x": 80,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        5
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "corner_inner_nw",
+      "corners": {
+        "NW": "void",
+        "NE": "plateau",
+        "SE": "plateau",
+        "SW": "plateau"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#5,5",
+      "notes": "bite at NW. Interpreted as concave-corner pieces by analogy with the dirt block (same 2x3 layout) but the art looks like a pit/stub, NOT a clean concave plateau corner: needs a composition test",
+      "verified": false
+    },
+    {
+      "id": "mw_plains.plateau.corner_diag_nwse",
+      "rect": {
+        "x": 64,
+        "y": 96,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        6
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "corner_diag_nwse",
+      "corners": {
+        "NW": "void",
+        "NE": "plateau",
+        "SE": "void",
+        "SW": "plateau"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#4,6",
+      "notes": "checker: bites at NW and SE (bump bottom is cut by the empty cell below). Interpreted as concave-corner pieces by analogy with the dirt block (same 2x3 layout) but the art looks like a pit/stub, NOT a clean concave plateau corner: needs a composition test [pixel-corner check 3/4]",
+      "verified": false
+    },
+    {
+      "id": "mw_plains.plateau.corner_diag_nesw",
+      "rect": {
+        "x": 80,
+        "y": 96,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        6
+      ],
+      "set": "plateau",
+      "layer": "elevation",
+      "role": "corner_diag_nesw",
+      "corners": {
+        "NW": "plateau",
+        "NE": "void",
+        "SE": "plateau",
+        "SW": "void"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#5,6",
+      "notes": "checker: bites at NE and SW. Interpreted as concave-corner pieces by analogy with the dirt block (same 2x3 layout) but the art looks like a pit/stub, NOT a clean concave plateau corner: needs a composition test [pixel-corner check 2/4]",
+      "verified": false
+    },
+    {
+      "id": "mw_plains.rock_patch.corner_outer_nw",
+      "rect": {
+        "x": 0,
+        "y": 128,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        8
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "corner_outer_nw",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "rock",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,8",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). [pixel-corner check 3/4] SW pixel block reads rock (W boundary ~1px inside border); other 3 corners match.",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.edge_n.1",
+      "rect": {
+        "x": 16,
+        "y": 128,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        8
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "edge_n",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "rock",
+        "SW": "rock"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,8",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). ",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.edge_n.2",
+      "rect": {
+        "x": 32,
+        "y": 128,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        8
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "edge_n",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "rock",
+        "SW": "rock"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,8",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). second N edge piece (boulder pair continues)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.corner_outer_ne",
+      "rect": {
+        "x": 48,
+        "y": 128,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        8
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "corner_outer_ne",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "rock"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,8",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). [pixel-corner check 3/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.edge_w",
+      "rect": {
+        "x": 0,
+        "y": 144,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        9
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "edge_w",
+      "corners": {
+        "NW": "grass",
+        "NE": "rock",
+        "SE": "rock",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,9",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). [pixel-corner check 1/4] W column: rock outline touches the cell border for ~4px at NW/SW so Wang corner terrain is ambiguous; seam against the grass tile on the left will show a 4px rock stub.",
+      "verified": false
+    },
+    {
+      "id": "mw_plains.rock_patch.center.1",
+      "rect": {
+        "x": 16,
+        "y": 144,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        9
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "center",
+      "corners": {
+        "NW": "rock",
+        "NE": "rock",
+        "SE": "rock",
+        "SW": "rock"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,9",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). ",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.center.2",
+      "rect": {
+        "x": 32,
+        "y": 144,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        9
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "center",
+      "corners": {
+        "NW": "rock",
+        "NE": "rock",
+        "SE": "rock",
+        "SW": "rock"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,9",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). second center piece",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.edge_e",
+      "rect": {
+        "x": 48,
+        "y": 144,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        9
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "edge_e",
+      "corners": {
+        "NW": "rock",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "rock"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,9",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). [pixel-corner check 3/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.corner_outer_sw",
+      "rect": {
+        "x": 0,
+        "y": 160,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        10
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "corner_outer_sw",
+      "corners": {
+        "NW": "grass",
+        "NE": "rock",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,10",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). [pixel-corner check 2/4] W column: rock outline touches the cell border for ~4px at NW/SW so Wang corner terrain is ambiguous; seam against the grass tile on the left will show a 4px rock stub.",
+      "verified": false
+    },
+    {
+      "id": "mw_plains.rock_patch.edge_s.1",
+      "rect": {
+        "x": 16,
+        "y": 160,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        10
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "edge_s",
+      "corners": {
+        "NW": "rock",
+        "NE": "rock",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,10",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). ",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.edge_s.2",
+      "rect": {
+        "x": 32,
+        "y": 160,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        10
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "edge_s",
+      "corners": {
+        "NW": "rock",
+        "NE": "rock",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,10",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). second S edge piece",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.corner_outer_se",
+      "rect": {
+        "x": 48,
+        "y": 160,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        10
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "corner_outer_se",
+      "corners": {
+        "NW": "rock",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,10",
+      "notes": "4x3 boulder patch on grass (positional pieces, NOT free variants: boulders span neighbours). ",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.corner_inner_se",
+      "rect": {
+        "x": 64,
+        "y": 128,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        8
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "corner_inner_se",
+      "corners": {
+        "NW": "rock",
+        "NE": "rock",
+        "SE": "grass",
+        "SW": "rock"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#4,8",
+      "notes": "rock fill with tiny grass bite at SE (4x4 corner block is rock-majority because the bite is only 1-5 px; bite pixels located with a grass-pixel bbox) [pixel-corner check 3/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.corner_inner_sw",
+      "rect": {
+        "x": 80,
+        "y": 128,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        8
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "corner_inner_sw",
+      "corners": {
+        "NW": "rock",
+        "NE": "rock",
+        "SE": "rock",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#5,8",
+      "notes": "rock fill with tiny grass bite at SW (4x4 corner block is rock-majority because the bite is only 1-5 px; bite pixels located with a grass-pixel bbox) [pixel-corner check 3/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.corner_inner_ne",
+      "rect": {
+        "x": 64,
+        "y": 144,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        9
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "corner_inner_ne",
+      "corners": {
+        "NW": "rock",
+        "NE": "grass",
+        "SE": "rock",
+        "SW": "rock"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#4,9",
+      "notes": "rock fill with grass bite at NE (4x4 corner block is rock-majority because the bite is only 1-5 px; bite pixels located with a grass-pixel bbox)",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.corner_inner_nw",
+      "rect": {
+        "x": 80,
+        "y": 144,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        9
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "corner_inner_nw",
+      "corners": {
+        "NW": "grass",
+        "NE": "rock",
+        "SE": "rock",
+        "SW": "rock"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#5,9",
+      "notes": "rock fill with 1px grass bite at NW (almost invisible) (4x4 corner block is rock-majority because the bite is only 1-5 px; bite pixels located with a grass-pixel bbox) [pixel-corner check 3/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.corner_diag_nwse",
+      "rect": {
+        "x": 64,
+        "y": 160,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        10
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "corner_diag_nwse",
+      "corners": {
+        "NW": "grass",
+        "NE": "rock",
+        "SE": "grass",
+        "SW": "rock"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#4,10",
+      "notes": "rock fill with checker: bites at NW and SE (4x4 corner block is rock-majority because the bite is only 1-5 px; bite pixels located with a grass-pixel bbox) [pixel-corner check 2/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.corner_diag_nesw",
+      "rect": {
+        "x": 80,
+        "y": 160,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        10
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "corner_diag_nesw",
+      "corners": {
+        "NW": "rock",
+        "NE": "grass",
+        "SE": "rock",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#5,10",
+      "notes": "rock fill with checker: bites at NE and SW (4x4 corner block is rock-majority because the bite is only 1-5 px; bite pixels located with a grass-pixel bbox) [pixel-corner check 3/4]",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.strip_h_w",
+      "rect": {
+        "x": 16,
+        "y": 176,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        11
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "strip_h_w",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#1,11",
+      "notes": "1-tall rock strip west end; rock body only in middle",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.strip_h_c",
+      "rect": {
+        "x": 32,
+        "y": 176,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        11
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "strip_h_c",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#2,11",
+      "notes": "strip body; rock body only in middle",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.strip_h_e",
+      "rect": {
+        "x": 48,
+        "y": 176,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        11
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "strip_h_e",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#3,11",
+      "notes": "strip east end; rock body only in middle",
+      "verified": true
+    },
+    {
+      "id": "mw_plains.rock_patch.single",
+      "rect": {
+        "x": 0,
+        "y": 176,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        11
+      ],
+      "set": "rock_patch",
+      "layer": "ground",
+      "role": "single",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_plains_grid.png#0,11",
+      "notes": "single boulder island; rock body only in middle",
+      "verified": true
+    }
+  ]
+}

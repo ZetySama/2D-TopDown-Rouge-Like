@@ -1,0 +1,164 @@
+{
+  "sheet_id": "mw_water_lillies",
+  "sheet": "Assets/ThirdParty/MysticWoods/tilesets/water_lillies.png",
+  "grid": 16,
+  "size": [
+    96,
+    16
+  ],
+  "palette_notes": "lily pads 69b57f / 163c2b outline / 425b9e underside shadow; pink flowers",
+  "sets": [
+    {
+      "set": "lily",
+      "summary": "6 lily pad sprites on transparent bg",
+      "complete": true,
+      "missing": [
+        "no animation",
+        "no water tile attached (draw over water layer)"
+      ],
+      "present": [
+        "6 pads"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "id": "mw_water_lillies.lily.decal.1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        0
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_lillies_grid.png#0,0",
+      "notes": "pad with pink flower lower right; near-duplicate of mw_water_deco row 1 (same shapes, different shadow alpha); transparent bg",
+      "verified": true
+    },
+    {
+      "id": "mw_water_lillies.lily.decal.2",
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        0
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_flower",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_lillies_grid.png#1,0",
+      "notes": "pad with pink flower and a second darker pad; near-duplicate of mw_water_deco row 1 (same shapes, different shadow alpha); transparent bg",
+      "verified": true
+    },
+    {
+      "id": "mw_water_lillies.lily.decal.3",
+      "rect": {
+        "x": 32,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        0
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_pad",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_lillies_grid.png#2,0",
+      "notes": "plain pad; near-duplicate of mw_water_deco row 1 (same shapes, different shadow alpha); transparent bg",
+      "verified": true
+    },
+    {
+      "id": "mw_water_lillies.lily.decal.4",
+      "rect": {
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        0
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_pad",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_lillies_grid.png#3,0",
+      "notes": "two overlapping pads; near-duplicate of mw_water_deco row 1 (same shapes, different shadow alpha); transparent bg",
+      "verified": true
+    },
+    {
+      "id": "mw_water_lillies.lily.decal.5",
+      "rect": {
+        "x": 64,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        4,
+        0
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_pad_small",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_lillies_grid.png#4,0",
+      "notes": "small pad; near-duplicate of mw_water_deco row 1 (same shapes, different shadow alpha); transparent bg",
+      "verified": true
+    },
+    {
+      "id": "mw_water_lillies.lily.decal.6",
+      "rect": {
+        "x": 80,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        5,
+        0
+      ],
+      "set": "lily",
+      "layer": "decal",
+      "role": "decal",
+      "opaque": false,
+      "variant_group": "lily_pad_small",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_water_lillies_grid.png#5,0",
+      "notes": "small pad, low-right in the cell; near-duplicate of mw_water_deco row 1 (same shapes, different shadow alpha); transparent bg",
+      "verified": true
+    }
+  ]
+}

@@ -38,6 +38,8 @@ namespace EmberWick.Roguelite.UI
 
             TextMeshProUGUI body = MainMenuUiKit.NewText(mask, "Body", Theme, "credits.body", 9f, MainMenuUiKit.TextCol, TextAlignmentOptions.Top);
             body.textWrappingMode = TextWrappingModes.Normal;
+            body.enableAutoSizing = false; // scrolling block: keeps its size, the viewport clips it
+            body.overflowMode = TextOverflowModes.Overflow;
             _scrollText = body.rectTransform;
             _scrollText.anchorMin = new Vector2(0f, 1f);
             _scrollText.anchorMax = new Vector2(1f, 1f);

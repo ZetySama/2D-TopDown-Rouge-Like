@@ -17,6 +17,16 @@ namespace EmberWick.Roguelite.EditorTools
         private const float NoiseScale = 0.31f;
         private const float EdgeShadeNear = 0.84f;
         private const float EdgeShadeFar = 0.93f;
+        private const float WallShadeNear = 0.92f;   // cliff face / lip
+        private const float WallShadeFar = 0.3f;     // deep plateau: the outside of the room is dark and closed
+        private const float GapShadeFront = 0.7f;    // gate interior floor: darker towards the back
+        private const float GapShadeBack = 0.4f;
+        private const int AmbientPools = 2;
+        private const float AmbientPoolRadius = 6.5f;
+        private const float AmbientPoolIntensity = 0.32f;
+        private const float AmbientPoolMinGap = 5f;
+        private static readonly Color CoolPool = new Color(0.5f, 0.7f, 1f, 1f);
+        private static readonly Color WarmPool = new Color(1f, 0.7f, 0.4f, 1f);
 
         private static TileBase _tileGrass, _tileWall, _tilePath, _tileWater, _tileDecor, _tileSolid, _tileCarpet, _tileFordRock;
         private static TelegraphView _ring;
@@ -112,7 +122,8 @@ namespace EmberWick.Roguelite.EditorTools
                 Vector3Int c = cells[i];
                 float n = Mathf.PerlinNoise(c.x * NoiseScale + offset, c.y * NoiseScale - offset);
                 float v = 0.9f + 0.1f * n;
-                if (!p.Floor.Get(c.x, c.y)) v *= 0.8f;
+                if (p.GapDepth.TryGetValue(new Vector2Int(c.x, c.y), out int gapDepth)) v *= GapShade(gapDepth);
+                else if (!p.Floor.Get(c.x, c.y)) v *= 0.8f;
                 else
                 {
                     int sd = p.SolidD(c.x, c.y);
@@ -120,6 +131,50 @@ namespace EmberWick.Roguelite.EditorTools
                 }
                 ground.SetTileFlags(c, TileFlags.None);
                 ground.SetColor(c, new Color(v * tint.r, v * tint.g, v * tint.b, 1f));
+            }
+        }
+
+        /// <summary>Brightness of a gate interior cell: depth 1 (mouth) .. Thickness (back wall).</summary>
+        private static float GapShade(int depth)
+        {
+            return Mathf.Lerp(GapShadeFront, GapShadeBack, (depth - 1) / (float)Mathf.Max(1, RoomPlan.Thickness - 1));
+        }
+
+        /// <summary>Plateau darkening: cliff face stays readable, everything behind it fades to a closed, dark forest floor.</summary>
+        private static void ShadeWalls(Tilemap walls, RoomPlan p, List<Vector3Int> cells)
+        {
+            for (int i = 0; i < cells.Count; i++)
+            {
+                Vector3Int c = cells[i];
+                float t = Mathf.Clamp01((p.FloorD(c.x, c.y) - 2) / 5f);
+                float v = Mathf.Lerp(WallShadeNear, WallShadeFar, t);
+                walls.SetTileFlags(c, TileFlags.None);
+                walls.SetColor(c, new Color(v * 0.94f, v, v * 1.04f, 1f));
+            }
+        }
+
+        /// <summary>Faint cool and warm light pools in the darkest, farthest corners so the room has light and shade, not a flat wash.</summary>
+        private static void AddAmbientPools(Transform parent, RoomPlan p)
+        {
+            RoomSpec s = p.Spec;
+            var taken = new List<Vector2>();
+            for (int i = 0; i < s.Lights.Length; i++) taken.Add(s.Lights[i].Pos);
+            for (int n = 0; n < AmbientPools; n++)
+            {
+                Vector2 best = Vector2.zero;
+                float bestScore = -1f;
+                for (int y = s.MinY; y <= s.MaxY; y++)
+                    for (int x = s.MinX; x <= s.MaxX; x++)
+                    {
+                        if (!p.Walk(x, y) || p.SolidD(x, y) < 2) continue;
+                        var cell = new Vector2(x + FloorCellCenter, y + FloorCellCenter);
+                        float score = float.MaxValue;
+                        for (int k = 0; k < taken.Count; k++) score = Mathf.Min(score, Vector2.Distance(cell, taken[k]));
+                        if (score > bestScore) { bestScore = score; best = cell; }
+                    }
+                if (bestScore < AmbientPoolMinGap) break;
+                taken.Add(best);
+                AddLight(parent, "Pool_" + (n + 1).ToString("00"), new Vector3(best.x, best.y, 0f), n % 2 == 0 ? CoolPool : WarmPool, AmbientPoolRadius, AmbientPoolIntensity, false);
             }
         }
 
@@ -195,6 +250,14 @@ namespace EmberWick.Roguelite.EditorTools
             FillEach(detail, detailCells, detailTiles);
             FillEach(decor, decorCells, decorTiles);
             ShadeGround(ground, p, groundCells, seed);
+            ShadeWalls(walls, p, wallCells);
+            foreach (KeyValuePair<Vector2Int, int> gap in p.GapDepth)
+            {
+                var gc = new Vector3Int(gap.Key.x, gap.Key.y, 0);
+                float v = GapShade(gap.Value);
+                detail.SetTileFlags(gc, TileFlags.None);
+                detail.SetColor(gc, new Color(v, v, v, 1f));
+            }
             foreach (Tilemap tm in new[] { ground, detail, water, walls, decor, overhead }) tm.RefreshAllTiles();
 
             Transform props = Child(root.transform, "Props", Vector3.zero);
@@ -206,6 +269,8 @@ namespace EmberWick.Roguelite.EditorTools
                 LightSpec l = s.Lights[i];
                 AddLight(lights, "Light_" + (i + 1).ToString("00"), new Vector3(l.Pos.x, l.Pos.y, 0f), l.Color, l.Radius, l.Intensity, l.Flicker);
             }
+
+            AddAmbientPools(lights, p);
 
             Transform markers = Child(root.transform, "Markers", Vector3.zero);
             for (int i = 0; i < s.Markers.Length; i++) Child(markers, s.Markers[i].Name, new Vector3(s.Markers[i].Pos.x, s.Markers[i].Pos.y, 0f));
@@ -255,11 +320,12 @@ namespace EmberWick.Roguelite.EditorTools
             var inst = (GameObject)PrefabUtility.InstantiatePrefab(prefab, parent);
             inst.transform.position = new Vector3(placement.Pos.x, placement.Pos.y, 0f);
             if (placement.Flip) inst.transform.localScale = new Vector3(-1f, 1f, 1f);
-            if (tint == Color.white) return;
+            Color color = tint * placement.Tone;
+            if (color == Color.white) return;
             foreach (SpriteRenderer sr in inst.GetComponentsInChildren<SpriteRenderer>(true))
             {
                 if (sr.gameObject.name == "Shadow" || sr.gameObject.name == "Flame") continue;
-                sr.color = tint;
+                sr.color = color;
             }
         }
 

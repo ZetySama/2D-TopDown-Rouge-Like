@@ -40,9 +40,13 @@ namespace EmberWick.Roguelite.EditorTools
         private const float EliteTelegraphTime = 1.2f;
         private const string BiomeId = "curukorman";
 
-        // Art direction 6: slightly dim, warm global light (0.75-0.85); the torches and campfires carry the mood.
-        private static readonly Color BiomeLight = new Color(1f, 0.9f, 0.74f, 1f);
-        private const float BiomeLightIntensity = 0.8f;
+        // Art direction 6: dim, warm global light (0.75); the torches, campfires and the cool/warm light pools carry the mood.
+        private static readonly Color BiomeLight = new Color(1f, 0.9f, 0.76f, 1f);
+        private const float BiomeLightIntensity = 0.75f;
+
+        /// <summary>Global light of the forest biome (used by the Hub scene builder too).</summary>
+        internal static Color ForestGlobalLightColor => BiomeLight;
+        internal static float ForestGlobalLightIntensity => BiomeLightIntensity;
 
         private static Scene _scene;
         private static int _errors;

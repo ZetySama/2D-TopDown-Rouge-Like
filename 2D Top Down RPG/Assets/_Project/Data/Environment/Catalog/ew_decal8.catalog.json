@@ -1,0 +1,308 @@
+{
+ "sheet_id": "ew_decal8",
+ "sheet": "Assets/_Project/Art/Environment/Forest/Decals/decal8_forest.png",
+ "grid": 8,
+ "size": [
+  32,
+  24
+ ],
+ "palette_notes": "MysticWoods palette, derived (keyed) from mw_decor8",
+ "sets": [
+  {
+   "set": "decal_overlay",
+   "summary": "12 transparent decals derived from mw_decor8",
+   "complete": true,
+   "missing": []
+  }
+ ],
+ "tiles": [
+  {
+   "id": "ew_decal8.rock_decor.decal.1",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    0,
+    0
+   ],
+   "set": "rock_decor",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "rock_decor",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#0,0",
+   "notes": "Transparent copy of mw_decor8.rock_decor.decal.1: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. medium stone with highlights, ~6 px. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  },
+  {
+   "id": "ew_decal8.rock_decor.decal.2",
+   "rect": {
+    "x": 8,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    1,
+    0
+   ],
+   "set": "rock_decor",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "rock_decor",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#1,0",
+   "notes": "Transparent copy of mw_decor8.rock_decor.decal.2: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. small tall stone. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  },
+  {
+   "id": "ew_decal8.rock_decor.decal.3",
+   "rect": {
+    "x": 16,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    2,
+    0
+   ],
+   "set": "rock_decor",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "rock_decor",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#2,0",
+   "notes": "Transparent copy of mw_decor8.rock_decor.decal.3: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. wide stone. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  },
+  {
+   "id": "ew_decal8.rock_decor.decal.4",
+   "rect": {
+    "x": 24,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    3,
+    0
+   ],
+   "set": "rock_decor",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "rock_decor",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#3,0",
+   "notes": "Transparent copy of mw_decor8.rock_decor.decal.4: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. stone with side shadow. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  },
+  {
+   "id": "ew_decal8.grass_tuft.decal.1",
+   "rect": {
+    "x": 0,
+    "y": 8,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    0,
+    1
+   ],
+   "set": "grass_tuft",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "grass_tuft",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#0,1",
+   "notes": "Transparent copy of mw_decor8.grass_tuft.decal.1: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. light leaf blades. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  },
+  {
+   "id": "ew_decal8.grass_tuft.decal.2",
+   "rect": {
+    "x": 8,
+    "y": 8,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    1,
+    1
+   ],
+   "set": "grass_tuft",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "grass_tuft",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#1,1",
+   "notes": "Transparent copy of mw_decor8.grass_tuft.decal.2: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. light leaf blades. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  },
+  {
+   "id": "ew_decal8.grass_tuft.decal.3",
+   "rect": {
+    "x": 16,
+    "y": 8,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    2,
+    1
+   ],
+   "set": "grass_tuft",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "grass_tuft",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#2,1",
+   "notes": "Transparent copy of mw_decor8.grass_tuft.decal.3: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. leaf blades. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  },
+  {
+   "id": "ew_decal8.grass_tuft.decal.4",
+   "rect": {
+    "x": 24,
+    "y": 8,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    3,
+    1
+   ],
+   "set": "grass_tuft",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "grass_tuft",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#3,1",
+   "notes": "Transparent copy of mw_decor8.grass_tuft.decal.4: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. leaf blades. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  },
+  {
+   "id": "ew_decal8.flower.decal.1",
+   "rect": {
+    "x": 0,
+    "y": 16,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    0,
+    2
+   ],
+   "set": "flower",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "flower",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#0,2",
+   "notes": "Transparent copy of mw_decor8.flower.decal.1: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. single white/orange flower with leaves. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  },
+  {
+   "id": "ew_decal8.flower.decal.2",
+   "rect": {
+    "x": 8,
+    "y": 16,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    1,
+    2
+   ],
+   "set": "flower",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "flower",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#1,2",
+   "notes": "Transparent copy of mw_decor8.flower.decal.2: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. two small flowers. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  },
+  {
+   "id": "ew_decal8.flower.decal.3",
+   "rect": {
+    "x": 16,
+    "y": 16,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    2,
+    2
+   ],
+   "set": "flower",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "flower",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#2,2",
+   "notes": "Transparent copy of mw_decor8.flower.decal.3: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. large flower filling the whole 8x8 cell. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  },
+  {
+   "id": "ew_decal8.flower.decal.4",
+   "rect": {
+    "x": 24,
+    "y": 16,
+    "w": 8,
+    "h": 8
+   },
+   "cell": [
+    3,
+    2
+   ],
+   "set": "flower",
+   "layer": "decal",
+   "role": "decal",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "flower",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/ew_decal8_grid.png#3,2",
+   "notes": "Transparent copy of mw_decor8.flower.decal.4: baked grass #509b66 keyed out (chief, 2026-12-05). Overlay on any ground. Rocks keep a dark-green contact rim. flower with leaf base. 8x8 sprite, grass background baked in (opaque): replacement for a plain grass ground tile, not an overlay.",
+   "verified": true
+  }
+ ]
+}

@@ -436,3 +436,28 @@ Durum: tümü ⬜. Maliyet toplamı ≈ 6–8.
 
 ## Grumhal (2026-12-05)
 PixelLab obje `86d10d37-d76e-49f5-9a94-c13656212478` (create_map_object 128×128, 1 üretim) + v3 4 karelik idle / attack (ezme) / roar (→ telegraph) / death (4 üretim). Ham: `ArtSource/PixelLab/grumhal/`. `Tools/Setup/Build Grumhal Boss` bu kareleri otomatik kullanır (yoksa geçici Golem'e düşer). Ölüm animasyonu zayıf olduğu için sonuna kodla çökme + solma kareleri eklenir.
+
+## Çevre tileset boşlukları (Faz 1 kataloğundan, 2026-12-05)
+Kaynak: `Docs/Environment/Catalog/CONSTRAINTS.md` ve `RELATIONS.md`. Üretim: PixelLab `create_topdown_tileset` (Faz 2), stil: MysticWoods (koyu 1 px outline, orta doygunluk, 16 px, top-down 3/4).
+
+| # | İstek | Neden (kısıt) | Öncelik |
+|---|---|---|---|
+| E1 | Orman uçurumu 2–3 tile yüksek: güney yüzü + doğu/batı yan yüzleri + dış/iç köşeler + **merdiven** | C4: kademe okunmuyor, platolara çıkılamıyor | 🔴 |
+| E2 | Çim varyantları (3–4) + koyu çim ve çim↔koyu çim geçişi | C2: tek düz çim | 🔴 |
+| E3 | Taş zemin iç köşeleri (rim'li) + 2–3 çatlak/yosun dolgu varyantı | C6: L-şekilli meydan yok, tekrar | 🟠 |
+| E4 | Taş duvar: doğu/batı/kuzey yüzleri, kapı açıklığı, dış/iç köşe, 3 tile yüksek yüz, 2. orta sütun varyantı | C8: duvar yalnızca güneye bakıyor | 🟠 |
+| E5 | Zincirlenebilir su kıyısı (nehir/kanal, düz kıyı parçaları) | C5: büyük göl ve nehir yok | 🟡 |
+| E6 | ~~Şeffaf decal seti~~ ✅ 2026-12-05: `_Project/Art/Environment/Forest/Decals/decal16_forest.png`, `decal8_forest.png` (MysticWoods decor'dan renk anahtarı, üretim harcanmadı) | C10 | — |
+
+### PixelLab üretim kuyruğu (bakiye 2026-12-05: 0 üretim, $0, trial; `pro` mod trial'da yok)
+Hak yenilenince sırayla (her biri standard, 16 px, 1 üretim). Her çıktı: `ew-tileset-analysis` → katalog → stil kontrolü (MysticWoods ile yan yana render) → onay.
+
+| Sıra | İstek | create_topdown_tileset parametreleri |
+|---|---|---|
+| 1 | E2 çim ↔ koyu çim | lower "dark forest grass, shaded, short blades", upper "mid green meadow grass, small tufts" (grass üstte), transition_size 0, raggedness 0.45, shading "basic shading", detail "medium detail" |
+| 2 | E2 çim ↔ çiçekli çim | lower "mid green meadow grass", upper "grass with scattered tiny white and orange flowers", transition_size 0 |
+| 3 | E1 orman uçurumu | lower "dark forest floor grass", upper "raised grassy plateau top", transition_size 0.75 (25 tile, 2+ tile yüz), transition_description "brown earthen cliff face with roots and stones", side_wall_thickness 0.1, upper_walkable true, lower_walkable true |
+| 4 | E3 taş zemin ↔ çim | lower "mid green meadow grass", upper "worn slate stone floor tiles, ruins", transition_size 0 (Wang: iç köşeler dahil) |
+| 5 | E1 merdiven | `create_map_object` "stone stairs carved into an earthen cliff, top-down 3/4, 3 tiles wide, 2 tiles tall" (tileset değil) |
+
+Not: zincirleme için 1'in çim base tile id'si 2–4'te `lower/upper_base_tile_id` olarak verilir. Standard mod çimi birebir değil yakın çizer; birebir uyum için tüm setlerde tek bir çim tile'ı kullanılır.

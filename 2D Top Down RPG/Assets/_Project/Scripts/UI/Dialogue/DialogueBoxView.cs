@@ -8,16 +8,23 @@ using UnityEngine.UI;
 namespace EmberWick.Roguelite.UI
 {
     /// <summary>
-    /// Bottom-centre dialogue box: left portrait, coloured speaker name, typewriter body text (TMP
-    /// <c>maxVisibleCharacters</c>, so rich text tags are skipped) with a hover blip every second glyph.
-    /// Submit/click completes the line; Esc/gamepad East raises <see cref="CinematicSkipRequestedEvent"/>.
+    /// Bottom-centre dialogue box: left portrait frame, coloured speaker name on its own line, typewriter body text below
+    /// (TMP <c>maxVisibleCharacters</c>, so rich text tags are skipped) with a hover blip every second glyph.
+    /// Any key / click / pad button (except Esc / East) completes a running typewriter, or raises
+    /// <see cref="DialogueAdvanceRequestedEvent"/> when the line is complete. Esc / gamepad East raises
+    /// <see cref="CinematicSkipRequestedEvent"/> at any moment (ends the whole conversation).
     /// Gameplay owns advancing: it sends the next <see cref="DialogueLineEvent"/> or <see cref="DialogueClosedEvent"/>.
+    /// Lines flagged <see cref="DialogueLineEvent.LocksInput"/> disable gameplay input while the box is open.
     /// </summary>
     public sealed class DialogueBoxView : MonoBehaviour
     {
         [SerializeField] private CanvasGroup _group;
         [SerializeField] private RectTransform _panel;
         [SerializeField] private Image _portrait;
+        [SerializeField] private GameObject _portraitFrame;
+        [SerializeField] private RectTransform _textRoot;
+        [SerializeField] private float _textLeftWithPortrait = 64f;
+        [SerializeField] private float _textLeftNoPortrait = 12f;
         [SerializeField] private TMP_Text _speaker;
         [SerializeField] private TMP_Text _body;
         [SerializeField] private TMP_Text _skipHint;
@@ -34,6 +41,9 @@ namespace EmberWick.Roguelite.UI
         private float _elapsed;
         private int _total;
         private int _visible;
+        private int _lineFrame = -1;
+        private bool _inputLocked;
+        private IInputService _input;
 
         public bool IsOpen => _open;
         public bool IsTyping => _typing;
@@ -61,6 +71,7 @@ namespace EmberWick.Roguelite.UI
             _fade = _slide = null;
             _open = false;
             _typing = false;
+            SetInputLocked(false);
         }
 
         private void OnLine(DialogueLineEvent evt)
@@ -70,8 +81,17 @@ namespace EmberWick.Roguelite.UI
             _speaker.SetText(evt.Speaker ?? string.Empty);
             _speaker.color = evt.SpeakerColor.a > 0f ? evt.SpeakerColor : UiColors.Ember;
             bool hasPortrait = evt.Portrait != null;
-            _portrait.gameObject.SetActive(hasPortrait);
+            GameObject frame = _portraitFrame != null ? _portraitFrame : _portrait.gameObject;
+            frame.SetActive(hasPortrait);
             if (hasPortrait) _portrait.sprite = evt.Portrait;
+            if (_textRoot != null)
+            {
+                Vector2 min = _textRoot.offsetMin;
+                min.x = hasPortrait ? _textLeftWithPortrait : _textLeftNoPortrait;
+                _textRoot.offsetMin = min;
+            }
+            _lineFrame = Time.frameCount;
+            if (evt.LocksInput) SetInputLocked(true);
 
             _body.SetText(evt.Text ?? string.Empty);
             _body.maxVisibleCharacters = 0;
@@ -89,7 +109,16 @@ namespace EmberWick.Roguelite.UI
             if (!_open) return;
             _open = false;
             _typing = false;
+            SetInputLocked(false);
             Fade(false);
+        }
+
+        private void SetInputLocked(bool locked)
+        {
+            if (_inputLocked == locked) return;
+            if (_input == null && !Services.TryGet(out _input)) return;
+            _inputLocked = locked;
+            _input.SetGameplayEnabled(!locked);
         }
 
         private void Fade(bool show)
@@ -121,8 +150,12 @@ namespace EmberWick.Roguelite.UI
                 }
             }
 
-            if (SubmitPressed()) CompleteLine();
-            if (SkipPressed()) EventBus<CinematicSkipRequestedEvent>.Raise(new CinematicSkipRequestedEvent());
+            switch (DialogueInputLogic.Resolve(AnyPressed(), SkipPressed(), _typing, Time.frameCount == _lineFrame))
+            {
+                case DialogueInputAction.CompleteLine: CompleteLine(); break;
+                case DialogueInputAction.Advance: EventBus<DialogueAdvanceRequestedEvent>.Raise(new DialogueAdvanceRequestedEvent()); break;
+                case DialogueInputAction.Skip: EventBus<CinematicSkipRequestedEvent>.Raise(new CinematicSkipRequestedEvent()); break;
+            }
         }
 
         /// <summary>Completes the typewriter instantly (no-op when already complete).</summary>
@@ -141,14 +174,15 @@ namespace EmberWick.Roguelite.UI
             if (Services.TryGet<IAudioService>(out var audio)) audio.PlaySfx(SfxId.UiHover);
         }
 
-        private static bool SubmitPressed()
+        /// <summary>Any key / mouse button / pad face button except the skip inputs (Esc, East).</summary>
+        private static bool AnyPressed()
         {
             Keyboard kb = Keyboard.current;
-            if (kb != null && (kb.spaceKey.wasPressedThisFrame || kb.enterKey.wasPressedThisFrame || kb.eKey.wasPressedThisFrame)) return true;
+            if (kb != null && kb.anyKey.wasPressedThisFrame && !kb.escapeKey.wasPressedThisFrame) return true;
             Mouse mouse = Mouse.current;
-            if (mouse != null && mouse.leftButton.wasPressedThisFrame) return true;
+            if (mouse != null && (mouse.leftButton.wasPressedThisFrame || mouse.rightButton.wasPressedThisFrame || mouse.middleButton.wasPressedThisFrame)) return true;
             Gamepad pad = Gamepad.current;
-            return pad != null && pad.buttonSouth.wasPressedThisFrame;
+            return pad != null && (pad.buttonSouth.wasPressedThisFrame || pad.buttonWest.wasPressedThisFrame || pad.buttonNorth.wasPressedThisFrame);
         }
 
         private static bool SkipPressed()

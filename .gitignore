@@ -109,3 +109,7 @@ ArtSource/**/*.zip
 # Kişisel editör ayarları
 .vscode/
 **/.vscode/
+
+# Unity MCP test screenshots (agent verification output)
+/2D Top Down RPG/Assets/Screenshots/
+/2D Top Down RPG/Assets/Screenshots.meta

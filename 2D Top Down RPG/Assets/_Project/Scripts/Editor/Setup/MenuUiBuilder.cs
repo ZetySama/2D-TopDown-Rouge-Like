@@ -22,7 +22,15 @@ namespace EmberWick.Roguelite.EditorTools
         private const string PixelPath = "Assets/_Project/Art/VFX/vfx_pixel_1x1.png";
         private const string FontPath = "Assets/_Project/Art/Fonts/BoldPixelsTR SDF.asset";
         private const string PanelDarkPath = "Assets/_Project/Art/UI/Panels/ui_panel_dark.png";
+        private const string KulbabaPortraitPath = "Assets/_Project/Art/Characters/Npc/portrait_kulbaba.png";
         private const float ReferencePpu = 100f;
+        private static readonly Vector2 DialoguePanelSize = new Vector2(400f, 78f);
+        private const float DialoguePad = 8f;
+        private const float DialoguePortraitFrame = 48f;
+        private const float DialoguePortraitInset = 4f;
+        private const float DialogueTextLeftWithPortrait = DialoguePad + DialoguePortraitFrame + 8f;
+        private const float DialogueSpeakerHeight = 12f;
+        private const float DialogueBodyLineSpacing = 45f;
 
         private const int BossSortingOrder = 40;
         private const int PauseSortingOrder = 60;
@@ -191,6 +199,8 @@ namespace EmberWick.Roguelite.EditorTools
                 var lrt = (RectTransform)lg.transform;
                 lrt.SetParent(lettersRt, false);
                 letters[i] = AddText(lrt, a.Font, 28f, TextCol, TextAlignmentOptions.Center);
+                letters[i].enableAutoSizing = false; // layout-driven single glyphs: never shrink
+                letters[i].overflowMode = TextOverflowModes.Overflow;
             }
 
             var titleGo = new GameObject("Title", typeof(RectTransform), typeof(CanvasGroup));
@@ -217,21 +227,72 @@ namespace EmberWick.Roguelite.EditorTools
             rt.SetParent(parent, false);
             StretchFull(rt);
 
-            RectTransform panel = BottomRect("Panel", rt, new Vector2(380f, 64f), new Vector2(0f, 10f));
+            RectTransform panel = BottomRect("Panel", rt, DialoguePanelSize, new Vector2(0f, 10f));
             Img(panel, a.Panel, Color.white, true);
 
-            RectTransform portraitRt = Anchored("Portrait", panel, new Vector2(0f, 0.5f), new Vector2(48f, 48f), new Vector2(30f, 0f));
+            // Portrait: 9-slice frame + inner image (20 px portrait shown at 2x inside the 48 px frame).
+            RectTransform frameRt = Edge("PortraitFrame", panel, new Vector2(0f, 0.5f), new Vector2(0f, 0.5f), new Vector2(0f, 0.5f),
+                new Vector2(DialoguePad, -DialoguePortraitFrame * 0.5f), new Vector2(DialoguePad + DialoguePortraitFrame, DialoguePortraitFrame * 0.5f));
+            Img(frameRt, a.Panel, Color.white, true);
+            RectTransform portraitRt = Stretch("Portrait", frameRt, DialoguePortraitInset);
             Image portrait = Img(portraitRt, null, Color.white, false);
             portrait.preserveAspect = true;
 
-            TMP_Text speaker = AddText(Anchored("Speaker", panel, new Vector2(0f, 1f), new Vector2(240f, 10f), new Vector2(58f + 120f, -9f)), a.Font, 8f, Ember, TextAlignmentOptions.Left);
-            TMP_Text body = AddText(Anchored("Body", panel, new Vector2(0f, 1f), new Vector2(300f, 38f), new Vector2(58f + 150f, -29f)), a.Font, 8f, TextCol, TextAlignmentOptions.TopLeft);
+            // Text column: speaker name on its own line, body underneath, skip hint bottom-right. Left edge is moved by the view
+            // (with / without portrait).
+            RectTransform textRoot = Edge("Text", panel, Vector2.zero, Vector2.one, new Vector2(0f, 0.5f),
+                new Vector2(DialogueTextLeftWithPortrait, 0f), new Vector2(-DialoguePad, 0f));
+            TMP_Text speaker = AddText(Edge("Speaker", textRoot, new Vector2(0f, 1f), Vector2.one, new Vector2(0.5f, 1f),
+                new Vector2(0f, -DialogueSpeakerHeight - 6f), new Vector2(0f, -6f)), a.Font, 9f, Ember, TextAlignmentOptions.Left);
+            TMP_Text body = AddText(Edge("Body", textRoot, Vector2.zero, Vector2.one, new Vector2(0.5f, 0.5f),
+                new Vector2(0f, 14f), new Vector2(0f, -(DialogueSpeakerHeight + 8f))), a.Font, 8f, TextCol, TextAlignmentOptions.TopLeft);
             body.textWrappingMode = TextWrappingModes.Normal;
             body.richText = true;
-            TMP_Text hint = AddText(Anchored("SkipHint", panel, new Vector2(1f, 0f), new Vector2(80f, 8f), new Vector2(-44f, 8f)), a.Font, 6f, new Color(TextCol.r, TextCol.g, TextCol.b, 0.6f), TextAlignmentOptions.Right);
+            body.lineSpacing = DialogueBodyLineSpacing; // the pixel font's own line height lets wrapped lines touch
+            TMP_Text hint = AddText(Edge("SkipHint", panel, new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(1f, 0f),
+                new Vector2(-DialoguePad - 90f, 3f), new Vector2(-DialoguePad, 13f)), a.Font, 6f, new Color(TextCol.r, TextCol.g, TextCol.b, 0.6f), TextAlignmentOptions.Right);
 
             Bind(go.GetComponent<DialogueBoxView>(), ("_group", group), ("_panel", panel), ("_portrait", portrait),
+                ("_portraitFrame", frameRt.gameObject), ("_textRoot", textRoot),
                 ("_speaker", speaker), ("_body", body), ("_skipHint", hint));
+        }
+
+        /// <summary>Rect with explicit anchors, pivot and offsets (offsetMin / offsetMax relative to the anchors).</summary>
+        private static RectTransform Edge(string name, Transform parent, Vector2 anchorMin, Vector2 anchorMax, Vector2 pivot, Vector2 offsetMin, Vector2 offsetMax)
+        {
+            var go = new GameObject(name, typeof(RectTransform));
+            var rt = (RectTransform)go.transform;
+            rt.SetParent(parent, false);
+            rt.anchorMin = anchorMin;
+            rt.anchorMax = anchorMax;
+            rt.pivot = pivot;
+            rt.offsetMin = offsetMin;
+            rt.offsetMax = offsetMax;
+            return rt;
+        }
+
+        /// <summary>Assigns the Kulbaba portrait sprite to every HubNpcDialogue in the open scene (Hub). Idempotent.</summary>
+        [MenuItem("Tools/Setup/Assign Hub NPC Portrait")]
+        public static void AssignHubNpcPortrait()
+        {
+            var portrait = AssetDatabase.LoadAssetAtPath<Sprite>(KulbabaPortraitPath);
+            if (portrait == null) { Debug.LogWarning("[MenuUiBuilder] Missing portrait " + KulbabaPortraitPath); return; }
+            int count = 0;
+            foreach (GameObject root in SceneManager.GetActiveScene().GetRootGameObjects())
+            {
+                foreach (var npc in root.GetComponentsInChildren<EmberWick.Roguelite.Gameplay.HubNpcDialogue>(true))
+                {
+                    var so = new SerializedObject(npc);
+                    SerializedProperty p = so.FindProperty("_portrait");
+                    if (p == null) continue;
+                    p.objectReferenceValue = portrait;
+                    so.ApplyModifiedPropertiesWithoutUndo();
+                    EditorUtility.SetDirty(npc);
+                    count++;
+                }
+            }
+            if (count > 0) EditorSceneManager.MarkSceneDirty(SceneManager.GetActiveScene());
+            Debug.Log("[MenuUiBuilder] Portrait assigned to " + count + " HubNpcDialogue component(s).");
         }
 
         // ---- Pause menu ------------------------------------------------------------------
@@ -452,8 +513,7 @@ namespace EmberWick.Roguelite.EditorTools
             t.color = color;
             t.alignment = align;
             t.raycastTarget = false;
-            t.textWrappingMode = TextWrappingModes.NoWrap;
-            t.overflowMode = TextOverflowModes.Overflow;
+            UiTextFit.Apply(t, true);
             return t;
         }
 

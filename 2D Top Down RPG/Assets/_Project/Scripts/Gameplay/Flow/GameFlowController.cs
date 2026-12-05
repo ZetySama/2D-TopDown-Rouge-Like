@@ -156,7 +156,10 @@ namespace EmberWick.Roguelite.Gameplay
             if (IsLoading) return;
             switch (target)
             {
-                case GameStateId.MainMenu: LoadScene(SceneNames.MainMenu, GameStateId.MainMenu, true); break;
+                case GameStateId.MainMenu:
+                    if (_loader.Current == SceneNames.MainMenu) _machine.ChangeState(GameStateId.MainMenu);
+                    else LoadScene(SceneNames.MainMenu, GameStateId.MainMenu, true);
+                    break;
                 case GameStateId.SlotSelect:
                     if (_loader.Current == SceneNames.MainMenu) _machine.ChangeState(GameStateId.SlotSelect);
                     else LoadScene(SceneNames.MainMenu, GameStateId.SlotSelect, true);

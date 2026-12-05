@@ -19,6 +19,8 @@ namespace EmberWick.Roguelite.Gameplay
         private float _chromaticElapsed = float.MaxValue;
         private bool _lowHealth;
         private float _lastVignette = -1f;
+        private float _baseVignette;
+        private Color _baseVignetteColor = Color.black;
         private float _lastChromatic = -1f;
 
         public bool IsLowHealth => _lowHealth;
@@ -30,7 +32,10 @@ namespace EmberWick.Roguelite.Gameplay
             if (!profile.TryGet(out _vignette)) _vignette = profile.Add<Vignette>(true);
             if (!profile.TryGet(out _chromatic)) _chromatic = profile.Add<ChromaticAberration>(true);
             _vignette.active = true;
-            _vignette.color.Override(_settings.VignetteColor);
+            // Keep the scene's ambient edge darkening (Volume_Forest) as the floor; feedback only goes above it.
+            _baseVignette = _vignette.intensity.overrideState ? _vignette.intensity.value : 0f;
+            _baseVignetteColor = _vignette.color.overrideState ? _vignette.color.value : Color.black;
+            _vignette.color.Override(_baseVignetteColor);
             _vignette.intensity.overrideState = true;
             _chromatic.active = true;
             _chromatic.intensity.overrideState = true;
@@ -72,7 +77,13 @@ namespace EmberWick.Roguelite.Gameplay
 
         private void Apply(float vignette, float chromatic)
         {
-            if (!Mathf.Approximately(vignette, _lastVignette)) { _vignette.intensity.value = vignette; _lastVignette = vignette; }
+            float applied = Mathf.Max(_baseVignette, vignette);
+            if (!Mathf.Approximately(applied, _lastVignette))
+            {
+                _vignette.intensity.value = applied;
+                _vignette.color.value = vignette > _baseVignette ? _settings.VignetteColor : _baseVignetteColor;
+                _lastVignette = applied;
+            }
             if (!Mathf.Approximately(chromatic, _lastChromatic)) { _chromatic.intensity.value = chromatic; _lastChromatic = chromatic; }
         }
     }

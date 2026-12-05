@@ -48,7 +48,7 @@ MonoBehaviour:
     CombatGoldWeight: 25
     CombatHealWeight: 15
     CombatEmberWeight: 10
-  _globalLightColor: {r: 1, g: 0.9, b: 0.74, a: 1}
-  _globalLightIntensity: 0.8
+  _globalLightColor: {r: 1, g: 0.9, b: 0.76, a: 1}
+  _globalLightIntensity: 0.75
   _music: 3
   _bossMusic: 5

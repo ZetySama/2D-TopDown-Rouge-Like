@@ -1,0 +1,798 @@
+{
+  "sheet_id": "mw_walls",
+  "sheet": "Assets/ThirdParty/MysticWoods/tilesets/walls/walls.png",
+  "grid": 16,
+  "size": [
+    128,
+    128
+  ],
+  "palette_notes": "black 1px outline, 3 stone blues (#677598 light, #414b66 mid, #242a3d dark, #8f9ab0 highlight); transparent background",
+  "sets": [
+    {
+      "set": "wall_cap_ring",
+      "summary": "wall cap ring seen from above: 3x3 cells, N/S bars 7px, W/E walls 9px, transparent hole (cap_center is EMPTY, not cataloged)",
+      "complete": false,
+      "missing": [
+        "hole-corner inner pieces for NW/NE/SE (only SW has a chamfer, baked into cap_corner_outer_sw)",
+        "T-junction / cross pieces",
+        "doorway / gap end caps",
+        "bars and walls are NOT 16px thick (7/9px): ring cannot be tiled into larger rooms without a fixed 30x25px hole"
+      ]
+    },
+    {
+      "set": "wall_cap_strip_v",
+      "summary": "1-tile-wide vertical wall cap strip (cap top + body), x0..15",
+      "complete": false,
+      "missing": [
+        "true closed south end (bottom row has no outline)",
+        "horizontal join to ring (outlines both sides)"
+      ]
+    },
+    {
+      "set": "wall_face",
+      "summary": "cap row + 2-tile-tall dark brick face, ends + 1 middle column (x16..63, y57..95)",
+      "complete": false,
+      "missing": [
+        "more than 1 distinct middle column (only one middle repeats)",
+        "outer corner faces (face turning at corner)",
+        "doorway / opening in face",
+        "face for E/W/S-facing walls",
+        "face taller than 2 tiles",
+        "T/inner corner where a side wall meets the face"
+      ]
+    },
+    {
+      "set": "wall_face_1wide",
+      "summary": "cap + 2-high face for a 1-wide pillar, x0..15",
+      "complete": true,
+      "missing": []
+    },
+    {
+      "set": "wall_column",
+      "summary": "18px wide 2-stone column: light cap block + dark body",
+      "complete": true,
+      "missing": [
+        "not 16-aligned (x71..88)"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "id": "mw_walls.wall_cap_ring.cap_corner_outer_nw",
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        0
+      ],
+      "set": "wall_cap_ring",
+      "layer": "wall",
+      "role": "cap_corner_outer_nw",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "opaque": false,
+      "variant_group": "mw_walls.cap_end_nw",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#1,0",
+      "notes": "top bar start with rounded NW outer corner; only local rows 9-15 opaque. ring 48x39px at x16..63,y9..47: top/bottom bars are 7px tall (y9-15, y41-47), side walls 9px wide (x16-24, x55-63), hole x25..54 y16..40 is transparent. Cap art starts at local y9 of the cell (top 9 rows of cell row 0 are empty).",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_cap_ring.cap_edge_n",
+      "rect": {
+        "x": 32,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        0
+      ],
+      "set": "wall_cap_ring",
+      "layer": "wall",
+      "role": "cap_edge_n",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "opaque": false,
+      "variant_group": "mw_walls.cap_bar_h",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#2,0",
+      "notes": "top bar, opaque only local rows 9-15 (7px); bumpy black outline on top, no bottom outline. Pixel-identical to (2,2) and (2,3).",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_cap_ring.cap_corner_outer_ne",
+      "rect": {
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        0
+      ],
+      "set": "wall_cap_ring",
+      "layer": "wall",
+      "role": "cap_corner_outer_ne",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "opaque": false,
+      "variant_group": "mw_walls.cap_end_ne",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#3,0",
+      "notes": "top bar end with rounded NE outer corner; right side continues into (3,1).",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_cap_ring.cap_edge_w",
+      "rect": {
+        "x": 16,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        1
+      ],
+      "set": "wall_cap_ring",
+      "layer": "wall",
+      "role": "cap_edge_w",
+      "corners": {
+        "NW": "wall",
+        "NE": "void",
+        "SE": "void",
+        "SW": "wall"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#1,1",
+      "notes": "left wall of ring: only x16..24 (9px) opaque, rest of cell transparent (hole side). Outline on left x16, light inner edge.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_cap_ring.cap_edge_e",
+      "rect": {
+        "x": 48,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        1
+      ],
+      "set": "wall_cap_ring",
+      "layer": "wall",
+      "role": "cap_edge_e",
+      "corners": {
+        "NW": "void",
+        "NE": "wall",
+        "SE": "wall",
+        "SW": "void"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#3,1",
+      "notes": "right wall of ring: only x55..63 (9px) opaque, rest transparent.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_cap_ring.cap_corner_outer_sw",
+      "rect": {
+        "x": 16,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        2
+      ],
+      "set": "wall_cap_ring",
+      "layer": "wall",
+      "role": "cap_corner_outer_sw",
+      "corners": {
+        "NW": "wall",
+        "NE": "void",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#1,2",
+      "notes": "left wall + bottom bar. The hole's SW corner is a 3px diagonal chamfer (y38-41), i.e. this tile ALSO carries an inner (concave) corner. Only SW has the chamfer; SE is square. Corner terrains are pixel-measured at the cell corner: cap bars fill only the lower 7px of their cell so N/S bars are indistinguishable by corners alone, use role.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_cap_ring.cap_edge_s",
+      "rect": {
+        "x": 32,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        2
+      ],
+      "set": "wall_cap_ring",
+      "layer": "wall",
+      "role": "cap_edge_s",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "opaque": false,
+      "variant_group": "mw_walls.cap_bar_h",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#2,2",
+      "notes": "bottom bar, same art as cap_edge_n (duplicate): bumpy outline faces the hole (north); south side has NO outline so it continues into the face below.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_cap_ring.cap_corner_outer_se",
+      "rect": {
+        "x": 48,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        2
+      ],
+      "set": "wall_cap_ring",
+      "layer": "wall",
+      "role": "cap_corner_outer_se",
+      "corners": {
+        "NW": "void",
+        "NE": "wall",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#3,2",
+      "notes": "right wall + bottom bar, square (non-chamfered) hole corner at its NW; rounded outer SE.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_cap_strip_v.cap_strip_v_n",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        0
+      ],
+      "set": "wall_cap_strip_v",
+      "layer": "wall",
+      "role": "cap_strip_v_n",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "opaque": false,
+      "variant_group": "mw_walls.cap_single_top",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#0,0",
+      "notes": "1-tile-wide vertical wall seen from above: x0..15 with black outline at x0 and x15. Cap top end: local rows 9-15 opaque, top rounded.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_cap_strip_v.cap_strip_v_c",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        1
+      ],
+      "set": "wall_cap_strip_v",
+      "layer": "wall",
+      "role": "cap_strip_v_c",
+      "corners": {
+        "NW": "wall",
+        "NE": "wall",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#0,1",
+      "notes": "fully opaque body, outlines on W and E edges.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_cap_strip_v.cap_strip_v_s",
+      "rect": {
+        "x": 0,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        2
+      ],
+      "set": "wall_cap_strip_v",
+      "layer": "wall",
+      "role": "cap_strip_v_s",
+      "corners": {
+        "NW": "wall",
+        "NE": "wall",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#0,2",
+      "notes": "fully opaque body; bottom row y47 is light highlight, no bottom outline, so it continues into a face below (not a closed end). Differs slightly from (0,1) (not interchangeable 1:1).",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face.cap_corner_outer_nw",
+      "rect": {
+        "x": 16,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        3
+      ],
+      "set": "wall_face",
+      "layer": "wall",
+      "role": "cap_corner_outer_nw",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "stack": {
+        "above": null,
+        "below": "face_end_w"
+      },
+      "opaque": false,
+      "variant_group": "mw_walls.cap_end_nw",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#1,3",
+      "notes": "cap row over the face: opaque local rows 9-15 (y57-63), left end rounded. Same art as ring cap_corner_outer_nw (1,0).",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face.cap_edge_n",
+      "rect": {
+        "x": 32,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        3
+      ],
+      "set": "wall_face",
+      "layer": "wall",
+      "role": "cap_edge_n",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "stack": {
+        "above": null,
+        "below": "face_upper"
+      },
+      "opaque": false,
+      "variant_group": "mw_walls.cap_bar_h",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#2,3",
+      "notes": "cap bar above face, same art as (2,0).",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face.cap_corner_outer_ne",
+      "rect": {
+        "x": 48,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        3
+      ],
+      "set": "wall_face",
+      "layer": "wall",
+      "role": "cap_corner_outer_ne",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "stack": {
+        "above": null,
+        "below": "face_end_e"
+      },
+      "opaque": false,
+      "variant_group": "mw_walls.cap_end_ne",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#3,3",
+      "notes": "cap row, right end rounded.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face.face_end_w.1",
+      "rect": {
+        "x": 16,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        4
+      ],
+      "set": "wall_face",
+      "layer": "wall",
+      "role": "face_end_w",
+      "corners": {
+        "NW": "wall",
+        "NE": "wall",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "stack": {
+        "above": "cap_corner_outer_nw",
+        "below": "face_end_w"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#1,4",
+      "notes": "UPPER face row (n=1). Dark brick face, black outline on W edge x16 (closed end). Top row y64 is cap-light colored and continues from the cap.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face.face_end_w.2",
+      "rect": {
+        "x": 16,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        1,
+        5
+      ],
+      "set": "wall_face",
+      "layer": "wall",
+      "role": "face_end_w",
+      "corners": {
+        "NW": "wall",
+        "NE": "wall",
+        "SE": "wall",
+        "SW": "void"
+      },
+      "stack": {
+        "above": "face_end_w",
+        "below": null
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#1,5",
+      "notes": "LOWER face row (n=2). Black outline W edge; bottom outline y95 (row 95 outline only on x17..).",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face.face_upper",
+      "rect": {
+        "x": 32,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        4
+      ],
+      "set": "wall_face",
+      "layer": "wall",
+      "role": "face_upper",
+      "corners": {
+        "NW": "wall",
+        "NE": "wall",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "stack": {
+        "above": "cap_edge_n",
+        "below": "face_lower"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#2,4",
+      "notes": "middle face, upper row. Brick mortar does not wrap perfectly horizontally (edge columns x32 vs x47 differ in 12/32 rows); repeating is acceptable but a visible repetition every 16px, seam not verified in-engine.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face.face_lower",
+      "rect": {
+        "x": 32,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        2,
+        5
+      ],
+      "set": "wall_face",
+      "layer": "wall",
+      "role": "face_lower",
+      "corners": {
+        "NW": "wall",
+        "NE": "wall",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "stack": {
+        "above": "face_upper",
+        "below": null
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#2,5",
+      "notes": "middle face, lower row, bottom outline y95. Face is fixed 2 tiles (32px) tall; no repeatable extra row.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face.face_end_e.1",
+      "rect": {
+        "x": 48,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        4
+      ],
+      "set": "wall_face",
+      "layer": "wall",
+      "role": "face_end_e",
+      "corners": {
+        "NW": "wall",
+        "NE": "wall",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "stack": {
+        "above": "cap_corner_outer_ne",
+        "below": "face_end_e"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#3,4",
+      "notes": "UPPER face row (n=1), black outline E edge x63.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face.face_end_e.2",
+      "rect": {
+        "x": 48,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        3,
+        5
+      ],
+      "set": "wall_face",
+      "layer": "wall",
+      "role": "face_end_e",
+      "corners": {
+        "NW": "wall",
+        "NE": "wall",
+        "SE": "void",
+        "SW": "wall"
+      },
+      "stack": {
+        "above": "face_end_e",
+        "below": null
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#3,5",
+      "notes": "LOWER face row (n=2).",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face_1wide.cap_single",
+      "rect": {
+        "x": 0,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        3
+      ],
+      "set": "wall_face_1wide",
+      "layer": "wall",
+      "role": "cap_single",
+      "corners": {
+        "NW": "void",
+        "NE": "void",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "stack": {
+        "above": null,
+        "below": "face_upper"
+      },
+      "opaque": false,
+      "variant_group": "mw_walls.cap_single_top",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#0,3",
+      "notes": "cap row for 1-wide pillar/wall: x0..15, outlines W/E, rounded top, local rows 9-15.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face_1wide.face_upper",
+      "rect": {
+        "x": 0,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        4
+      ],
+      "set": "wall_face_1wide",
+      "layer": "wall",
+      "role": "face_upper",
+      "corners": {
+        "NW": "wall",
+        "NE": "wall",
+        "SE": "wall",
+        "SW": "wall"
+      },
+      "stack": {
+        "above": "cap_single",
+        "below": "face_lower"
+      },
+      "opaque": true,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#0,4",
+      "notes": "1-wide face, outline on BOTH W and E sides (isolated wall stub / pillar). Not seamlessly joinable sideways.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_face_1wide.face_lower",
+      "rect": {
+        "x": 0,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        5
+      ],
+      "set": "wall_face_1wide",
+      "layer": "wall",
+      "role": "face_lower",
+      "corners": {
+        "NW": "wall",
+        "NE": "wall",
+        "SE": "void",
+        "SW": "void"
+      },
+      "stack": {
+        "above": "face_upper",
+        "below": null
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#0,5",
+      "notes": "1-wide face lower row, bottom outline y95.",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_column.column_cap",
+      "rect": {
+        "x": 64,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "cell": [
+        4,
+        0
+      ],
+      "set": "wall_column",
+      "layer": "wall",
+      "role": "column_cap",
+      "stack": {
+        "above": null,
+        "below": "column_body"
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#4,0",
+      "notes": "2x2-cell rect; actual art x71..88 (18 wide) y9..31: cap (y9-15, bumpy top) + light stone body y16-31 with a black center divider at x79-80 (two 9px halves). 7px empty margin left and right inside the 32px rect: NOT 16-aligned; place as a sprite centered on a 2-cell block. Bottom y31 has no outline (continues into column_body).",
+      "verified": true
+    },
+    {
+      "id": "mw_walls.wall_column.column_body",
+      "rect": {
+        "x": 64,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      },
+      "cell": [
+        4,
+        4
+      ],
+      "set": "wall_column",
+      "layer": "wall",
+      "role": "column_body",
+      "stack": {
+        "above": "column_cap",
+        "below": null
+      },
+      "opaque": false,
+      "anim": null,
+      "evidence": "mw_walls_grid.png#4,4",
+      "notes": "2x2-cell rect; art x71..88 y64..95 dark brick body (same dark palette as face), outlines W/E, bottom outline y95, top row y64 light (continues from column_cap).",
+      "verified": true
+    }
+  ]
+}

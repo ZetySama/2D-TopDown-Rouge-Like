@@ -47,7 +47,9 @@ namespace EmberWick.Roguelite.EditorTools
         public PropKind Kind;
         public Vector2 Pos;
         public bool Flip;
-        public PropPlacement(PropKind kind, float x, float y, bool flip = false) { Kind = kind; Pos = new Vector2(x, y); Flip = flip; }
+        public Color Tone;   // multiplied into the sprite colour (plateau darkening, +-5% variation); white when unset
+        public PropPlacement(PropKind kind, float x, float y, bool flip = false) : this(kind, x, y, flip, Color.white) { }
+        public PropPlacement(PropKind kind, float x, float y, bool flip, Color tone) { Kind = kind; Pos = new Vector2(x, y); Flip = flip; Tone = tone; }
     }
 
     /// <summary>Path polyline: starts at a door front (Door >= 0) or at Via[0]; ends at End.</summary>
@@ -141,6 +143,7 @@ namespace EmberWick.Roguelite.EditorTools
         public readonly List<Vector2> EnemySpawns = new List<Vector2>();
         public readonly List<PropPlacement> Props = new List<PropPlacement>();
         public readonly List<Vector3Int> Decor = new List<Vector3Int>();
+        public readonly Dictionary<Vector2Int, int> GapDepth = new Dictionary<Vector2Int, int>(); // gap cell -> 1..Thickness from the mouth
         public int[] FloorDist; // chebyshev distance of every fill cell to the floor (0 on floor), capped
         public int[] SolidDist; // chebyshev distance of every fill cell to a non-walkable cell, capped
         public bool Failed;
@@ -207,6 +210,8 @@ namespace EmberWick.Roguelite.EditorTools
                     if (s.Shape(x, y)) p.Floor.Set(x, y, true);
             Erode(p, s, seed);
             for (int i = 0; i < s.Holes.Length; i++) CutRect(p, s.Holes[i]);
+            RemoveSpikes(p);
+            FixDiagonals(p);
             RemoveSpikes(p);
             for (int i = 0; i < s.Doors.Length; i++) FlattenDoor(p, s.Doors[i]);
             for (int i = 0; i < s.Doors.Length; i++) AddDoor(p, s.Doors[i]);
@@ -327,6 +332,30 @@ namespace EmberWick.Roguelite.EditorTools
             }
         }
 
+        /// <summary>
+        /// Floor cells that only touch diagonally (a checkerboard 2x2) make the cliff rule tile pick broken corner pieces: fill the
+        /// neighbour with more floor around it so every edge is a clean 4-connected line.
+        /// </summary>
+        private static void FixDiagonals(RoomPlan p)
+        {
+            RoomSpec s = p.Spec;
+            for (int pass = 0; pass < 3; pass++)
+            {
+                var fill = new List<Vector2Int>();
+                for (int y = s.MinY; y < s.MaxY; y++)
+                    for (int x = s.MinX; x < s.MaxX; x++)
+                    {
+                        bool a = p.Floor.Get(x, y), b = p.Floor.Get(x + 1, y), c = p.Floor.Get(x, y + 1), d = p.Floor.Get(x + 1, y + 1);
+                        if (a && d && !b && !c)
+                            fill.Add(Neighbours4(p.Floor, x + 1, y) >= Neighbours4(p.Floor, x, y + 1) ? new Vector2Int(x + 1, y) : new Vector2Int(x, y + 1));
+                        else if (b && c && !a && !d)
+                            fill.Add(Neighbours4(p.Floor, x, y) >= Neighbours4(p.Floor, x + 1, y + 1) ? new Vector2Int(x, y) : new Vector2Int(x + 1, y + 1));
+                    }
+                if (fill.Count == 0) return;
+                for (int i = 0; i < fill.Count; i++) p.Floor.Set(fill[i].x, fill[i].y, true);
+            }
+        }
+
         private static void CutRect(RoomPlan p, RectInt r)
         {
             for (int y = r.yMin; y < r.yMax; y++)
@@ -397,7 +426,7 @@ namespace EmberWick.Roguelite.EditorTools
                 int y0 = TopOfColumn(p, a), y1 = TopOfColumn(p, a + 1), y2 = TopOfColumn(p, a + 2);
                 if (y0 == int.MinValue || y0 != y1 || y1 != y2) { FailPlan(p, "north opening at column " + a + " is not on a flat edge"); return; }
                 for (int dy = 1; dy <= t; dy++)
-                    for (int k = 0; k < DoorWidth; k++) { p.Gap.Set(a + k, y0 + dy, true); p.Path.Set(a + k, y0 + dy, true); }
+                    for (int k = 0; k < DoorWidth; k++) { p.Gap.Set(a + k, y0 + dy, true); p.Path.Set(a + k, y0 + dy, true); p.GapDepth[new Vector2Int(a + k, y0 + dy)] = dy; }
                 info.Socket = new Vector2(centre, y0 + 1f);
                 info.Front = new Vector2(centre, y0 + FloorCellCenter);
                 info.Inward = Vector2.down;
@@ -410,7 +439,7 @@ namespace EmberWick.Roguelite.EditorTools
                 for (int dx = 1; dx <= t; dx++)
                 {
                     int x = east ? x0 + dx : x0 - dx;
-                    for (int k = 0; k < DoorWidth; k++) { p.Gap.Set(x, a + k, true); p.Path.Set(x, a + k, true); }
+                    for (int k = 0; k < DoorWidth; k++) { p.Gap.Set(x, a + k, true); p.Path.Set(x, a + k, true); p.GapDepth[new Vector2Int(x, a + k)] = dx; }
                 }
                 info.Socket = new Vector2(east ? x0 + 1f : x0, centre);
                 info.Front = new Vector2(x0 + FloorCellCenter, centre);
@@ -737,7 +766,54 @@ namespace EmberWick.Roguelite.EditorTools
             }
         }
 
-        /// <summary>Tree line on the raised border: big trees two or more cells back, bushes and rocks right at the cliff lip.</summary>
+        private const float PlateauTreeSpacing = 1.75f;
+        private const float PlateauSmallSpacing = 1.1f;
+        private const float PlateauDensity = 1.4f;
+        private const float PlateauJitter = 0.6f;
+        private const float GateClearAlong = 5.6f;
+        private const float GateClearDepthFront = 6.6f;
+        private const float GateClearDepthSide = 4.6f;
+        private const float PlateauToneNear = 0.9f;
+        private const float PlateauToneFar = 0.4f;
+        private const float ToneJitter = 0.1f;   // +-5% brightness variation
+
+        /// <summary>True when <paramref name="pos"/> lies in front of / behind a gate (towers, lintel and the opening must stay free of props).</summary>
+        private static bool NearGate(RoomPlan p, Vector2 pos)
+        {
+            for (int k = 0; k < p.Doors.Count; k++)
+            {
+                DoorInfo d = p.Doors[k];
+                Vector2 outward = -d.Inward;
+                Vector2 rel = pos - d.Socket;
+                float depth = Vector2.Dot(rel, outward);
+                float along = Mathf.Abs(Vector2.Dot(rel, new Vector2(-outward.y, outward.x)));
+                float maxDepth = d.Side == DoorSide.North ? GateClearDepthFront : GateClearDepthSide;
+                if (along <= GateClearAlong && depth >= -1f && depth <= maxDepth) return true;
+            }
+            return false;
+        }
+
+        /// <summary>Plateau colour: dark and slightly cool away from the cliff, +-5% deterministic variation, occasional cool/warm hue family.</summary>
+        private static Color PlateauTone(int x, int y, int depth)
+        {
+            float t = Mathf.Clamp01((depth - 1) / 6f);
+            float v = Mathf.Lerp(PlateauToneNear, PlateauToneFar, t) * (1f + (Hash01(x, y, 4242) - 0.5f) * ToneJitter);
+            float hue = Hash01(x, y, 777);
+            Color family = hue < 0.22f ? new Color(0.78f, 0.95f, 0.95f) : hue < 0.3f ? new Color(1f, 0.94f, 0.8f) : Color.white;
+            return new Color(v * family.r, v * family.g, v * family.b, 1f);
+        }
+
+        private static PropKind PlateauSmall(System.Random rng, int depth)
+        {
+            int roll = rng.Next(100);
+            if (depth == 1) return roll < 45 ? PropKind.Bush : roll < 80 ? PropKind.BushTall : roll < 92 ? PropKind.RockS : PropKind.RockM;
+            return roll < 35 ? PropKind.BushTall : roll < 65 ? PropKind.Bush : roll < 78 ? PropKind.RockM : roll < 88 ? PropKind.StumpA : roll < 94 ? PropKind.LogMoss : PropKind.RockL;
+        }
+
+        /// <summary>
+        /// Closed, dark forest on the raised border: dense trees of four kinds from two cells back (colour darkens with depth, no repeated
+        /// tint), a second pass of bushes, rocks and stumps fills the gaps and lines the cliff lip. Nothing stands in front of or behind the gates.
+        /// </summary>
         private static void PlacePlateau(RoomPlan p, RoomSpec s, System.Random rng)
         {
             var cells = new List<Vector2Int>();
@@ -746,36 +822,57 @@ namespace EmberWick.Roguelite.EditorTools
                 {
                     if (p.Floor.Get(x, y) || p.Gap.Get(x, y)) continue;
                     int d = p.FloorD(x, y);
-                    if (d >= 1 && d <= 6) cells.Add(new Vector2Int(x, y));
+                    if (d >= 1 && d <= RoomPlan.FillMargin) cells.Add(new Vector2Int(x, y));
                 }
             Shuffle(cells, rng);
             var placed = new List<Vector2>();
-            int trees = 0, edge = 0, edgeMax = s.PlateauTrees / 3;
-            for (int i = 0; i < cells.Count; i++)
+            int cap = Mathf.RoundToInt(s.PlateauTrees * PlateauDensity), trees = 0;
+            for (int i = 0; i < cells.Count && trees < cap; i++)
             {
                 Vector2Int c = cells[i];
-                var pos = new Vector2(c.x + FloorCellCenter, c.y + 0.3f);
-                bool nearGap = false;
-                for (int k = 0; k < p.Doors.Count; k++) if (Vector2.Distance(p.Doors[k].Socket, pos) < 5f) nearGap = true;
-                if (nearGap) continue;
-                bool ok = true;
-                for (int k = 0; k < placed.Count; k++) if (Vector2.Distance(placed[k], pos) < 2.3f) { ok = false; break; }
-                if (!ok) continue;
                 int d = p.FloorD(c.x, c.y);
-                if (d >= 2 && trees < s.PlateauTrees)
-                {
-                    placed.Add(pos);
-                    p.Props.Add(new PropPlacement(RandomTree(rng), pos.x, pos.y, rng.Next(2) == 0));
-                    trees++;
-                }
-                else if (d == 1 && edge < edgeMax)
-                {
-                    placed.Add(pos);
-                    int roll = rng.Next(5);
-                    p.Props.Add(new PropPlacement(roll == 0 ? PropKind.RockS : roll == 1 ? PropKind.BushTall : PropKind.Bush, pos.x, pos.y, rng.Next(2) == 0));
-                    edge++;
-                }
+                if (d < 2) continue;
+                var pos = new Vector2(c.x + FloorCellCenter + ((float)rng.NextDouble() - 0.5f) * PlateauJitter, c.y + 0.3f);
+                if (NearGate(p, pos) || CanopyOverFloor(p, pos, TreeCanopyRows) || TooClose(placed, pos, PlateauTreeSpacing)) continue;
+                placed.Add(pos);
+                p.Props.Add(new PropPlacement(RandomTree(rng), pos.x, pos.y, rng.Next(2) == 0, PlateauTone(c.x, c.y, d)));
+                trees++;
             }
+
+            int small = 0, smallCap = cap;
+            for (int i = 0; i < cells.Count && small < smallCap; i++)
+            {
+                Vector2Int c = cells[i];
+                int d = p.FloorD(c.x, c.y);
+                double chance = d == 1 ? 0.6 : 0.3;
+                if (rng.NextDouble() > chance) continue;
+                var pos = new Vector2(c.x + FloorCellCenter + ((float)rng.NextDouble() - 0.5f) * PlateauJitter, c.y + 0.25f);
+                if (NearGate(p, pos) || TooClose(placed, pos, PlateauSmallSpacing)) continue;
+                placed.Add(pos);
+                PropKind kind = PlateauSmall(rng, d);
+                if (kind == PropKind.BushTall && CanopyOverFloor(p, pos, TallBushRows)) kind = PropKind.Bush;
+                p.Props.Add(new PropPlacement(kind, pos.x, pos.y, rng.Next(2) == 0, PlateauTone(c.x, c.y, d)));
+                small++;
+            }
+        }
+
+        private const int TreeCanopyRows = 3;
+        private const int TallBushRows = 2;
+
+        /// <summary>True when the sprite rising from <paramref name="pos"/> (rows above its base) would be drawn over walkable floor.</summary>
+        private static bool CanopyOverFloor(RoomPlan p, Vector2 pos, int rows)
+        {
+            int cx = Mathf.FloorToInt(pos.x), cy = Mathf.FloorToInt(pos.y);
+            for (int dy = 1; dy <= rows; dy++)
+                for (int dx = -1; dx <= 1; dx++)
+                    if (p.Floor.Get(cx + dx, cy + dy)) return true;
+            return false;
+        }
+
+        private static bool TooClose(List<Vector2> placed, Vector2 pos, float min)
+        {
+            for (int k = 0; k < placed.Count; k++) if (Vector2.Distance(placed[k], pos) < min) return true;
+            return false;
         }
 
         private static void PlaceDecor(RoomPlan p, RoomSpec s, System.Random rng)

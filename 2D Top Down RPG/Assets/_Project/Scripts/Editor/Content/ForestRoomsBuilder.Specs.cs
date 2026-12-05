@@ -43,7 +43,7 @@ namespace EmberWick.Roguelite.EditorTools
 
         // ------------------------------------------------------------------ Start: camp / hub
 
-        /// <summary>Sakin kamp: campfire clearing with log seats, two NPC spots, the power altar and a ramp between two cliff buttresses to the north gate.</summary>
+        /// <summary>Sakin kamp (Hub): campfire clearing with log seats, two NPC spots, the power altar and a ramp between two cliff buttresses up to the north castle gate = dungeon entrance.</summary>
         private static RoomSpec BuildStart()
         {
             var s = new RoomSpec
@@ -72,7 +72,7 @@ namespace EmberWick.Roguelite.EditorTools
                 Markers = new[]
                 {
                     M("CampFireSpot", 0.5f, 0f), M("NpcSpot_A", -3.8f, -1.8f), M("NpcSpot_B", 4.8f, -1.8f),
-                    M("AltarSpot", -6.5f, 1.4f), M("RunGateSpot", 0.5f, 5.5f)
+                    M("AltarSpot", -6.5f, 1.4f), M("RunGateSpot", 0.5f, 9f) // mouth of the north castle gate (FlowScenesBuilder prefers the DoorSocket)
                 }
             };
             return s;

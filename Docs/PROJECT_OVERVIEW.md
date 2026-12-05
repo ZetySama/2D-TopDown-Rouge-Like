@@ -32,3 +32,16 @@ flowchart LR
 | [GDD.md](GDD.md) | Yaşayan tasarım dokümanı, denge tabloları |
 | [ASSET_REQUESTS.md](ASSET_REQUESTS.md) | Görsel asset listesi, PixelLab prompt'ları, bütçe |
 | [MANUAL_STEPS.md](MANUAL_STEPS.md) | Bahadır'ın elle yapacakları (asgari) |
+
+## Revizyon 2026-12-05 ("Rouglike revize.pdf", 9 madde)
+| # | Sorun | Çözüm |
+|---|---|---|
+| 1 | Karakter ağaç/çalı önünde çiziliyor | Prop'larda SortingGroup + pivot sort; ağaç tepeleri `OverheadFade` ile yarı saydam |
+| 2 | Çıkışlar kara boşluk | Kuzey çıkış kale kapısı (`gate_front`), yan çıkışlar taş kule + karartılmış orman geçidi |
+| 3 | Sütun başlığı gövdeden kopuk | Tek parça `prop_pillar` / `prop_pillar_s` |
+| 4 | HP altında turuncu kare | Dash şarjı tüy ikonu (`ui_dash_charge.png`) |
+| 5 | Splash döngüsü | Splash navigasyon istemiyor, oturumda bir kez; tek tuşla geçer |
+| 6 | Buton metni taşması | `UiTextFit` (autosize + ellipsis); seçim büyütmesi ≤ 6 px (`MainMenuButtonFx`); slider tutamağı satır yüksekliğinde |
+| 7 | Hub "Zindana İn" girişi | Kale kapısı; trigger açıklık + eşik (3.4×4.6); Hub HUD'a `InteractPromptView`; balon metne göre genişler |
+| 8 | Dünya/ambiyans zayıf | Plato karartma, ışık havuzları, vignette korunur, ateş böceği, ambiyans sesi |
+| 9 | Külbaba diyaloğu | Solda portre, isim ayrı satır, satır aralığı 45, konuşurken hareket kilidi, Esc her an kapatır, diğer tuşlar ilerletir |

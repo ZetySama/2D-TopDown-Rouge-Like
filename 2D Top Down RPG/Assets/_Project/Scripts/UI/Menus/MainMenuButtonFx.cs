@@ -11,6 +11,8 @@ namespace EmberWick.Roguelite.UI
     {
         [SerializeField] private float _selectedScale = 1.06f;
         [SerializeField] private float _duration = 0.12f;
+        [Tooltip("Wide rows (save slots) grow at most this many pixels so they never clip against their scroll viewport.")]
+        [SerializeField] private float _maxGrowPixels = 6f;
 
         /// <summary>Frame until which hover sfx are muted (programmatic initial selection).</summary>
         private static int _muteUntilFrame = -1;
@@ -50,7 +52,7 @@ namespace EmberWick.Roguelite.UI
         public void OnSelect(BaseEventData eventData)
         {
             if (!IsInteractable()) return;
-            ScaleTo(_selectedScale);
+            ScaleTo(SelectedFactor());
             if (Time.frameCount > _muteUntilFrame) MainMenuUiKit.PlaySfx(SfxId.UiHover);
         }
 
@@ -70,6 +72,13 @@ namespace EmberWick.Roguelite.UI
         }
 
         private bool IsInteractable() => _selectable == null || _selectable.IsInteractable();
+
+        private float SelectedFactor()
+        {
+            var rt = transform as RectTransform;
+            float width = rt != null ? rt.rect.width : 0f;
+            return width > 0f ? Mathf.Min(_selectedScale, 1f + _maxGrowPixels / width) : _selectedScale;
+        }
 
         private void ScaleTo(float factor)
         {

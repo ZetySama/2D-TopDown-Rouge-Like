@@ -40,6 +40,14 @@ namespace EmberWick.Roguelite.Gameplay
         [SerializeField, Range(0f, 1f)] private float _minWidthScale = 0.55f;
         [SerializeField] private ParticleSystem _dust;
 
+        [Header("Gate art")]
+        [Tooltip("Renderer of the composed gate (two towers + lintel built from MysticWoods stone).")]
+        [SerializeField] private SpriteRenderer _gateRenderer;
+        [Tooltip("Optional single gate sprite (e.g. a PixelLab castle gate). When set it replaces the composed gate art (GateArt).")]
+        [SerializeField] private Sprite _gateSprite;
+        [Tooltip("Hub dungeon entrance: no thorns, no blocker, no pedestal; the gate is just an open archway.")]
+        [SerializeField] private bool _alwaysOpen;
+
         [Header("Architecture")]
         [Tooltip("Rune pedestal under the floating icon; hidden for sealed exits.")]
         [SerializeField] private GameObject _pedestal;
@@ -77,8 +85,38 @@ namespace EmberWick.Roguelite.Gameplay
         private void Awake()
         {
             CacheBases();
+            ApplyGateSprite();
+            if (_alwaysOpen)
+            {
+                ApplyAlwaysOpen();
+                return;
+            }
             SetArchitecture(false);
             ApplyOpenness(0f);
+        }
+
+        /// <summary>Makes this exit a permanently open archway (hub dungeon entrance). Safe to call in Edit Mode.</summary>
+        public void SetAlwaysOpen()
+        {
+            _alwaysOpen = true;
+            ApplyAlwaysOpen();
+        }
+
+        private void ApplyGateSprite()
+        {
+            if (_gateRenderer != null && _gateSprite != null) _gateRenderer.sprite = _gateSprite;
+        }
+
+        private void ApplyAlwaysOpen()
+        {
+            CacheBases();
+            _locked = false;
+            if (_blocker != null) _blocker.enabled = false;
+            if (_trigger != null) _trigger.enabled = false;
+            if (_pedestal != null) _pedestal.SetActive(false);
+            if (_exitLight != null) _exitLight.enabled = true;
+            if (_iconRenderer != null) _iconRenderer.enabled = false;
+            ApplyBarrier(0f);
         }
 
         private void OnEnable()

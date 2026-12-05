@@ -27,7 +27,7 @@ namespace EmberWick.Roguelite.UI
 
         [SerializeField] private int _maxRows = 10;
         [SerializeField] private int _iconsPerRow = 5;
-        [SerializeField] private Vector2 _rowSize = new Vector2(330f, 30f);
+        [SerializeField] private Vector2 _rowSize = new Vector2(400f, 34f);
         [SerializeField] private List<WeaponIcon> _weaponIcons = new List<WeaponIcon>();
 
         [SerializeField] private SlotRowView[] _rows = new SlotRowView[0];
@@ -110,15 +110,15 @@ namespace EmberWick.Roguelite.UI
             _modalRoot = modal.gameObject;
 
             // Action panel
-            RectTransform action = BuildPanel(modal, "ActionPanel", new Vector2(150f, 128f));
+            RectTransform action = BuildPanel(modal, "ActionPanel", new Vector2(176f, 136f));
             _actionPanel = action.gameObject;
             _actionTitle = MainMenuUiKit.NewText(action, "Title", Theme, null, 10f, MainMenuUiKit.Ember, TextAlignmentOptions.Center);
             _actionTitle.rectTransform.sizeDelta = new Vector2(0f, 14f);
-            MainMenuUiKit.SetLayoutSize(_actionTitle.gameObject, 120f, 14f);
-            _actionContinue = MainMenuUiKit.NewButton(action, "Continue", Theme, "slot.continue", new Vector2(120f, 18f));
-            _actionRename = MainMenuUiKit.NewButton(action, "Rename", Theme, "slot.rename", new Vector2(120f, 18f));
-            _actionDelete = MainMenuUiKit.NewButton(action, "Delete", Theme, "slot.delete", new Vector2(120f, 18f));
-            _actionClose = MainMenuUiKit.NewButton(action, "Close", Theme, "menu.back", new Vector2(120f, 18f));
+            MainMenuUiKit.SetLayoutSize(_actionTitle.gameObject, 150f, 14f);
+            _actionContinue = MainMenuUiKit.NewButton(action, "Continue", Theme, "slot.continue", new Vector2(150f, 18f));
+            _actionRename = MainMenuUiKit.NewButton(action, "Rename", Theme, "slot.rename", new Vector2(150f, 18f));
+            _actionDelete = MainMenuUiKit.NewButton(action, "Delete", Theme, "slot.delete", new Vector2(150f, 18f));
+            _actionClose = MainMenuUiKit.NewButton(action, "Close", Theme, "menu.back", new Vector2(150f, 18f));
 
             // Name panel
             RectTransform name = BuildPanel(modal, "NamePanel", new Vector2(190f, 104f));

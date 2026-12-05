@@ -21,7 +21,10 @@
 | **Işık** | Her odada 2–4 sıcak ışık kaynağı (meşale, mangal, kamp ateşi) + karanlık köşeler. Global ışık biraz kısık (0.75–0.85), ışık havuzları ruh hâlini taşır. Boss odası daha dramatik. |
 | **Renk** | Oda başına sınırlı palet: koyu orman yeşili, kahverengi uçurum, gri harabe taşı, sıcak turuncu ışık. Doygunluk biraz düşük, kontrast oyuncu/düşman lehine. |
 
-## 3. Çıkışlar (kapı yerine)
+## 3. Çıkışlar
+
+> Revizyon (2026-12-05, Bahadır): ana çıkış ve Hub'daki "Zindana İn" girişi **kale kapısı** kompozisyonudur (iki kule + lento + içe doğru kararan geçit). Yapıştırılmış tekil kapı sprite'ı yine yasak; kapı mimarinin parçası olarak kurulur. PixelLab kale kapısı sprite'ı gelince `DoorView._gateSprite` ile değiştirilir. Etkileşim alanı kapı açıklığının tamamı.
+
 - **Çıkış = mimari açıklık:** ağaç hattında/uçurumda 3 tile genişliğinde boşluk + oraya giden toprak patika + iki yanında **harabe taş sütunları** (MysticWoods walls.png parçalarından) ve sütunlarda meşale.
 - **Ödül önizlemesi:** boşluğun önünde, yerden 1 tile yukarıda süzülen ödül ikonu (Icons paketinden 32 px ikon, yumuşak parıltı + yavaş yukarı-aşağı salınım) — ikon bir **rün taşı kaidesi** üzerinde.
 - **Kilit:** savaş sırasında boşluğu **diken/kök bariyeri** kapatır (çalılar/sarmaşık yerden büyür — MysticWoods çalı sprite'larının yoğun kümesi + yeşil-mor partikül; ileride PixelLab "thorny root barrier" objesi). Oda temizlenince bariyer sönerek geri çekilir (scale + alpha + toz partikülü + SFX).

@@ -40,5 +40,27 @@ namespace EmberWick.Roguelite.Tests.UI
             Assert.IsFalse(TypewriterMath.ShouldBlip(2, 2, 2));
             Assert.IsFalse(TypewriterMath.ShouldBlip(0, 5, 0));
         }
+
+        [Test]
+        public void Input_EscSkipsAtAnyStage()
+        {
+            Assert.AreEqual(DialogueInputAction.Skip, DialogueInputLogic.Resolve(false, true, true, true));
+            Assert.AreEqual(DialogueInputAction.Skip, DialogueInputLogic.Resolve(true, true, false, false));
+        }
+
+        [Test]
+        public void Input_AnyKeyCompletesTypingThenAdvances()
+        {
+            Assert.AreEqual(DialogueInputAction.CompleteLine, DialogueInputLogic.Resolve(true, false, true, false));
+            Assert.AreEqual(DialogueInputAction.Advance, DialogueInputLogic.Resolve(true, false, false, false));
+            Assert.AreEqual(DialogueInputAction.None, DialogueInputLogic.Resolve(false, false, false, false));
+        }
+
+        [Test]
+        public void Input_PressOnTheFrameALineAppearedIsIgnored()
+        {
+            Assert.AreEqual(DialogueInputAction.None, DialogueInputLogic.Resolve(true, false, true, true));
+            Assert.AreEqual(DialogueInputAction.None, DialogueInputLogic.Resolve(true, false, false, true));
+        }
     }
 }

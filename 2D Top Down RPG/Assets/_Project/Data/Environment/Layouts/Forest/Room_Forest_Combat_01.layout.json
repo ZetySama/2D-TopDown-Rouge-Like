@@ -1,0 +1,768 @@
+{
+ "version": 1,
+ "room": "Room_Forest_Combat_01",
+ "biome": "forest",
+ "origin": [
+  -19,
+  -12
+ ],
+ "size": [
+  39,
+  25
+ ],
+ "terrainRows": [
+  "ggggggggggggggggggdddgggggggggggggggggg",
+  "ggggggggggggggggggdddgggggggggggggggggg",
+  "ggggggggggggggggggdddgggggggggggggggggg",
+  "gggggggggggggggggddddgggggggggggggggggg",
+  "gggggggggggggggggddddgggggggggggggggggg",
+  "gggggggggggggggggddddgggggggggggggggggg",
+  "ggggggggggggggggggddddggggggggggggggggg",
+  "ggggggggggggggggggddddggggggggggggggggg",
+  "ggggggggggggggggggddddggggggggggggggggg",
+  "ggggggggggggggggdddddddgggggggggggggggg",
+  "gggggddddgggggdddddddddddgggggggggggggg",
+  "ddddddddddddgdddddddddddddggggddddddddd",
+  "ddddddddddddddddddddddddddddddddddddddd",
+  "ddddddggddddddddddddddddddddddddddddddd",
+  "ggggggggggggdddddddddddddddddddgggggggg",
+  "ggggggggggggdddddddddddddddgggggggggggg",
+  "gggggggggggggdddddddddddddgggwwwggggggg",
+  "gggggggggggggggdddddddddggggwwwwwgggggg",
+  "gggggggggggggggggdddddggggggwwwwwgggggg",
+  "ggggggggggggggggggdddgggggggwwwwwgggggg",
+  "ggggggggggggggggggdddgggggggggggggggggg",
+  "ggggggggggggggggggggggggggggggggggggggg",
+  "ggggggggggggggggggggggggggggggggggggggg",
+  "ggggggggggggggggggggggggggggggggggggggg",
+  "ggggggggggggggggggggggggggggggggggggggg"
+ ],
+ "overlayRows": [
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  "......sssssss..........................",
+  "......sssssss..........................",
+  "......sssssss..........................",
+  "......sssssss..........................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  "......................................."
+ ],
+ "elevationRows": [
+  "ppppppppp.....................ppppppppp",
+  "ppppppppp.....................ppppppppp",
+  "ppppppppp.....................ppppppppp",
+  ".......................................",
+  "pppp...............................pppp",
+  "pppp...............................pppp",
+  "pppp...............................pppp",
+  "pppp...............................pppp",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  ".......................................",
+  "pppp...............................pppp",
+  "pppp...............................pppp",
+  "pppp...............................pppp",
+  "pppp...............................pppp",
+  "pppp...............................pppp",
+  "pppp...............................pppp",
+  "pppp...............................pppp",
+  "pppp...............................pppp"
+ ],
+ "walls": [
+  {
+   "x": -10,
+   "y": 9,
+   "length": 5,
+   "note": "west curtain wall, broken off at the plateau"
+  },
+  {
+   "x": 6,
+   "y": 9,
+   "length": 5,
+   "note": "east curtain wall"
+  }
+ ],
+ "props": [
+  {
+   "kind": "Stone_Frame",
+   "x": -10.0,
+   "y": 4.0,
+   "flip": false,
+   "group": "focal_shrine"
+  },
+  {
+   "kind": "Pillar_Torch",
+   "x": -12.4,
+   "y": 3.6,
+   "flip": false,
+   "group": "focal_shrine"
+  },
+  {
+   "kind": "Pillar_Torch",
+   "x": -7.6,
+   "y": 3.6,
+   "flip": true,
+   "group": "focal_shrine"
+  },
+  {
+   "kind": "Skull",
+   "x": -11.6,
+   "y": 5.9,
+   "flip": false,
+   "group": "focal_shrine"
+  },
+  {
+   "kind": "Bones",
+   "x": -8.3,
+   "y": 6.0,
+   "flip": false,
+   "group": "focal_shrine"
+  },
+  {
+   "kind": "Ruin_Wall_End",
+   "x": -13.6,
+   "y": 6.6,
+   "flip": false,
+   "group": "focal_shrine"
+  },
+  {
+   "kind": "Log_Long",
+   "x": 9.6,
+   "y": 5.2,
+   "flip": false,
+   "group": "camp"
+  },
+  {
+   "kind": "Stump_A",
+   "x": 7.9,
+   "y": 6.4,
+   "flip": false,
+   "group": "camp"
+  },
+  {
+   "kind": "Crate",
+   "x": 12.2,
+   "y": 6.6,
+   "flip": false,
+   "group": "camp"
+  },
+  {
+   "kind": "Barrel",
+   "x": 13.1,
+   "y": 5.5,
+   "flip": false,
+   "group": "camp"
+  },
+  {
+   "kind": "Sign",
+   "x": 7.2,
+   "y": 3.9,
+   "flip": false,
+   "group": "camp"
+  },
+  {
+   "kind": "Stump_B",
+   "x": 13.4,
+   "y": 3.4,
+   "flip": true,
+   "group": "camp"
+  },
+  {
+   "kind": "Log_Moss",
+   "x": -11.2,
+   "y": -6.2,
+   "flip": false,
+   "group": "wolf_den"
+  },
+  {
+   "kind": "Bones",
+   "x": -9.4,
+   "y": -7.0,
+   "flip": false,
+   "group": "wolf_den"
+  },
+  {
+   "kind": "Skull",
+   "x": -12.8,
+   "y": -4.9,
+   "flip": false,
+   "group": "wolf_den"
+  },
+  {
+   "kind": "Bush",
+   "x": -13.6,
+   "y": -7.4,
+   "flip": false,
+   "group": "wolf_den"
+  },
+  {
+   "kind": "Bush_Tall",
+   "x": -8.2,
+   "y": -7.6,
+   "flip": true,
+   "group": "wolf_den"
+  },
+  {
+   "kind": "Rock_M",
+   "x": 8.4,
+   "y": -4.3,
+   "flip": false,
+   "group": "pond"
+  },
+  {
+   "kind": "Rock_S",
+   "x": 14.0,
+   "y": -6.6,
+   "flip": false,
+   "group": "pond"
+  },
+  {
+   "kind": "Rock_S",
+   "x": 9.0,
+   "y": -7.8,
+   "flip": true,
+   "group": "pond"
+  },
+  {
+   "kind": "Rock_M",
+   "x": -4.6,
+   "y": 1.4,
+   "flip": false,
+   "group": "cover"
+  },
+  {
+   "kind": "Tree_C",
+   "x": -18.2,
+   "y": 10.6,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_A",
+   "x": -15.6,
+   "y": 11.3,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_D",
+   "x": -13.1,
+   "y": 10.4,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Bush_Tall",
+   "x": -17.0,
+   "y": 9.0,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_B",
+   "x": 12.4,
+   "y": 10.5,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_C",
+   "x": 15.1,
+   "y": 11.2,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_A",
+   "x": 17.8,
+   "y": 10.3,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Bush",
+   "x": 18.6,
+   "y": 8.9,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_B",
+   "x": -6.8,
+   "y": 12.0,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_D",
+   "x": -3.0,
+   "y": 12.4,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_A",
+   "x": 4.2,
+   "y": 12.3,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_C",
+   "x": 8.3,
+   "y": 11.9,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_A",
+   "x": -18.0,
+   "y": 5.4,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_D",
+   "x": -17.4,
+   "y": 7.6,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_B",
+   "x": -18.4,
+   "y": -6.0,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_C",
+   "x": -17.1,
+   "y": -8.6,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_A",
+   "x": -18.3,
+   "y": -11.0,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Bush",
+   "x": -16.2,
+   "y": -10.4,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Bush",
+   "x": -15.4,
+   "y": 4.1,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Bush_Tall",
+   "x": -15.6,
+   "y": -4.3,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_C",
+   "x": -18.6,
+   "y": 3.0,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_D",
+   "x": -18.5,
+   "y": -3.3,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_B",
+   "x": 17.9,
+   "y": 5.6,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_C",
+   "x": 17.2,
+   "y": 7.8,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_A",
+   "x": 18.1,
+   "y": -6.2,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_D",
+   "x": 17.0,
+   "y": -8.9,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_B",
+   "x": 18.4,
+   "y": -11.2,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Bush",
+   "x": 16.3,
+   "y": -10.1,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Bush_Tall",
+   "x": 15.6,
+   "y": 4.2,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Bush",
+   "x": 15.5,
+   "y": -4.1,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_A",
+   "x": 18.7,
+   "y": 2.9,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_C",
+   "x": 18.4,
+   "y": -3.2,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_D",
+   "x": -13.0,
+   "y": -10.6,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_A",
+   "x": -9.4,
+   "y": -11.4,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Bush",
+   "x": -6.2,
+   "y": -10.2,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_C",
+   "x": -3.6,
+   "y": -11.6,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_B",
+   "x": 3.4,
+   "y": -11.3,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Bush_Tall",
+   "x": 6.3,
+   "y": -10.3,
+   "flip": true,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_D",
+   "x": 9.1,
+   "y": -11.5,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Tree_A",
+   "x": 12.6,
+   "y": -10.5,
+   "flip": false,
+   "group": "frame"
+  },
+  {
+   "kind": "Bush",
+   "x": 14.6,
+   "y": -9.6,
+   "flip": true,
+   "group": "frame"
+  }
+ ],
+ "decals": [
+  {
+   "id": "ew_decal16.flower.decal.1",
+   "x": -13.5,
+   "y": 1.8
+  },
+  {
+   "id": "ew_decal16.grass_tuft.decal.2",
+   "x": -12.6,
+   "y": -2.6
+  },
+  {
+   "id": "ew_decal16.mushroom.decal.1",
+   "x": -10.2,
+   "y": -3.9
+  },
+  {
+   "id": "ew_decal16.mushroom.decal.2",
+   "x": -12.9,
+   "y": -6.0
+  },
+  {
+   "id": "ew_decal16.grass_tuft.decal.3",
+   "x": -8.9,
+   "y": -5.3
+  },
+  {
+   "id": "ew_decal16.flower.decal.2",
+   "x": -6.4,
+   "y": 6.9
+  },
+  {
+   "id": "ew_decal16.grass_tuft.decal.1",
+   "x": -4.3,
+   "y": 7.8
+  },
+  {
+   "id": "ew_decal16.flower.decal.3",
+   "x": 3.8,
+   "y": 7.2
+  },
+  {
+   "id": "ew_decal16.grass_tuft.decal.4",
+   "x": 5.2,
+   "y": 4.6
+  },
+  {
+   "id": "ew_decal16.flower.decal.4",
+   "x": 6.9,
+   "y": 7.5
+  },
+  {
+   "id": "ew_decal16.grass_tuft.decal.2",
+   "x": 10.8,
+   "y": 3.9
+  },
+  {
+   "id": "ew_decal16.rock_decor.decal.2",
+   "x": 13.6,
+   "y": 7.6
+  },
+  {
+   "id": "ew_decal16.grass_tuft.decal.1",
+   "x": 12.9,
+   "y": -2.8
+  },
+  {
+   "id": "ew_decal16.mushroom.decal.3",
+   "x": 8.0,
+   "y": -6.3
+  },
+  {
+   "id": "ew_decal16.flower.decal.1",
+   "x": 14.2,
+   "y": -4.4
+  },
+  {
+   "id": "ew_decal16.grass_tuft.decal.4",
+   "x": -3.3,
+   "y": -7.4
+  },
+  {
+   "id": "ew_decal16.flower.decal.2",
+   "x": 3.6,
+   "y": -7.6
+  },
+  {
+   "id": "ew_decal16.rock_decor.decal.1",
+   "x": 5.8,
+   "y": -6.1
+  },
+  {
+   "id": "ew_decal16.flower.decal.3",
+   "x": -6.6,
+   "y": -6.8
+  },
+  {
+   "id": "ew_decal16.mushroom.decal.4",
+   "x": -14.2,
+   "y": 7.6
+  },
+  {
+   "id": "ew_decal16.grass_tuft.decal.2",
+   "x": -5.6,
+   "y": 5.0
+  },
+  {
+   "id": "ew_decal16.rock_decor.decal.3",
+   "x": 8.7,
+   "y": -2.9
+  },
+  {
+   "id": "mw_water_lillies.lily.decal.1",
+   "x": 9.6,
+   "y": -6.4
+  },
+  {
+   "id": "mw_water_lillies.lily.decal.3",
+   "x": 12.4,
+   "y": -5.6
+  },
+  {
+   "id": "mw_water_lillies.lily.decal.5",
+   "x": 11.0,
+   "y": -6.9
+  },
+  {
+   "id": "mw_water_lillies.lily.decal.2",
+   "x": 10.6,
+   "y": -4.6
+  }
+ ],
+ "lights": [
+  {
+   "x": -10.0,
+   "y": 5.0,
+   "color": "#FFB866",
+   "radius": 5.8,
+   "intensity": 1.05,
+   "role": "focal"
+  },
+  {
+   "x": 11.0,
+   "y": -5.6,
+   "color": "#8CC8FF",
+   "radius": 3.8,
+   "intensity": 0.55,
+   "role": "accent"
+  },
+  {
+   "x": 10.2,
+   "y": 5.6,
+   "color": "#FFA060",
+   "radius": 3.2,
+   "intensity": 0.45,
+   "role": "ambient"
+  }
+ ],
+ "doors": [
+  {
+   "side": "N",
+   "x": -1,
+   "y": 9,
+   "width": 3
+  },
+  {
+   "side": "W",
+   "x": -15,
+   "y": -1,
+   "width": 3
+  },
+  {
+   "side": "E",
+   "x": 15,
+   "y": -1,
+   "width": 3
+  }
+ ],
+ "markers": {
+  "spawn": [
+   0.5,
+   -6.5
+  ],
+  "reward": [
+   0.5,
+   -0.5
+  ],
+  "enemySpawns": [
+   -8.5,
+   0.5,
+   9.5,
+   0.5,
+   -4.5,
+   2.5,
+   5.5,
+   2.5,
+   -6.5,
+   -3.5,
+   7.5,
+   -3.5
+  ]
+ },
+ "zones": {
+  "combatCore": [
+   -6,
+   -4,
+   13,
+   7
+  ],
+  "focal": [
+   -10.0,
+   4.0
+  ],
+  "focalKind": "Stone_Frame"
+ },
+ "story": "Kök Tapınağı. Çürükorman'ın oduncuları her kış eski kuyuya bir kor bırakırdı; Morvane ateşi söndürünce kuyu kemik sunularıyla doldu. Oduncular kampı yarım bırakıp kaçtı, kurtlar güneybatıdaki yosunlu kütüğün altına in kurdu. Kuzeydeki yıkık sur, ormana inen eski kale yolunun son kalıntısı.",
+ "notes": [
+  "C4 plateaus are convex rectangles; gaps filled with trees",
+  "C6 plaza is a rectangle",
+  "C8 walls face south on the north edge, 5 long each",
+  "dirt never touches water (no dirt/water set)",
+  "combat core 13x7 dirt, one cover rock",
+  "exits stay N/E/W centred: sockets of the existing room graph"
+ ]
+}

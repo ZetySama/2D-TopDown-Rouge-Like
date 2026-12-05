@@ -1,0 +1,2487 @@
+{
+ "stats": {
+  "sheets": 14,
+  "tiles": 255,
+  "verified": 241,
+  "unknown": 0
+ },
+ "issues": [],
+ "coverage": [
+  {
+   "layer": "elevation",
+   "A": "cliff",
+   "B": "plateau",
+   "present": {
+    "BBAA": [
+     "mw_plains.plateau.face",
+     "mw_plains.plateau.strip_h_c"
+    ],
+    "BBBB": [
+     "mw_plains.plateau.center"
+    ]
+   },
+   "missing": [
+    "AAAA",
+    "AAAB",
+    "AABA",
+    "AABB",
+    "ABAA",
+    "ABAB",
+    "ABBA",
+    "ABBB",
+    "BAAA",
+    "BAAB",
+    "BABA",
+    "BABB",
+    "BBAB",
+    "BBBA"
+   ],
+   "missing_named": [
+    "all A",
+    "B only SW",
+    "B only SE",
+    "A top / B bottom",
+    "B only NE",
+    "diagonal A NW+SE",
+    "A left / B right",
+    "A only NW",
+    "B only NW",
+    "B left / A right",
+    "diagonal A NE+SW",
+    "A only NE",
+    "A only SE",
+    "A only SW"
+   ],
+   "blob_ready": false
+  },
+  {
+   "layer": "elevation",
+   "A": "plateau",
+   "B": "void",
+   "present": {
+    "AAAA": [
+     "mw_plains.plateau.center"
+    ],
+    "ABBA": [
+     "mw_plains.plateau.edge_e"
+    ],
+    "BAAB": [
+     "mw_plains.plateau.edge_w"
+    ],
+    "BBAA": [
+     "mw_plains.plateau.edge_n"
+    ],
+    "BBAB": [
+     "mw_plains.plateau.corner_outer_nw"
+    ],
+    "BBBA": [
+     "mw_plains.plateau.corner_outer_ne"
+    ],
+    "BBBB": [
+     "<empty>"
+    ]
+   },
+   "missing": [
+    "AAAB",
+    "AABA",
+    "AABB",
+    "ABAA",
+    "ABAB",
+    "ABBB",
+    "BAAA",
+    "BABA",
+    "BABB"
+   ],
+   "missing_named": [
+    "B only SW",
+    "B only SE",
+    "A top / B bottom",
+    "B only NE",
+    "diagonal A NW+SE",
+    "A only NW",
+    "B only NW",
+    "diagonal A NE+SW",
+    "A only NE"
+   ],
+   "blob_ready": false
+  },
+  {
+   "layer": "ground",
+   "A": "dirt",
+   "B": "grass",
+   "present": {
+    "AAAA": [
+     "mw_plains.dirt_patch.center",
+     "mw_plains.dirt_patch.center"
+    ],
+    "AAAB": [
+     "mw_plains.dirt_patch.corner_inner_sw"
+    ],
+    "AABA": [
+     "mw_plains.dirt_patch.corner_inner_se"
+    ],
+    "AABB": [
+     "mw_plains.dirt_patch.edge_s"
+    ],
+    "ABAA": [
+     "mw_plains.dirt_patch.corner_inner_ne"
+    ],
+    "ABAB": [
+     "mw_plains.dirt_patch.corner_diag_nesw"
+    ],
+    "ABBA": [
+     "mw_plains.dirt_patch.edge_e"
+    ],
+    "ABBB": [
+     "mw_plains.dirt_patch.corner_outer_se"
+    ],
+    "BAAA": [
+     "mw_plains.dirt_patch.corner_inner_nw"
+    ],
+    "BAAB": [
+     "mw_plains.dirt_patch.edge_w"
+    ],
+    "BABA": [
+     "mw_plains.dirt_patch.corner_diag_nwse"
+    ],
+    "BABB": [
+     "mw_plains.dirt_patch.corner_outer_sw"
+    ],
+    "BBAA": [
+     "mw_plains.dirt_patch.edge_n"
+    ],
+    "BBAB": [
+     "mw_plains.dirt_patch.corner_outer_nw"
+    ],
+    "BBBA": [
+     "mw_plains.dirt_patch.corner_outer_ne"
+    ],
+    "BBBB": [
+     "mw_grass.grass.center",
+     "mw_plains.dirt_patch.strip_v_n",
+     "mw_plains.dirt_patch.strip_v_c",
+     "mw_plains.dirt_patch.strip_v_s",
+     "mw_plains.dirt_patch.strip_h_w",
+     "mw_plains.dirt_patch.strip_h_c",
+     "mw_plains.dirt_patch.strip_h_e",
+     "mw_plains.dirt_patch.single",
+     "mw_plains.rock_patch.strip_h_w",
+     "mw_plains.rock_patch.strip_h_c",
+     "mw_plains.rock_patch.strip_h_e",
+     "mw_plains.rock_patch.single",
+     "mw_grass.grass.center",
+     "mw_plains.dirt_patch.strip_v_n",
+     "mw_plains.dirt_patch.strip_v_c",
+     "mw_plains.dirt_patch.strip_v_s",
+     "mw_plains.dirt_patch.strip_h_w",
+     "mw_plains.dirt_patch.strip_h_c",
+     "mw_plains.dirt_patch.strip_h_e",
+     "mw_plains.dirt_patch.single",
+     "mw_plains.rock_patch.strip_h_w",
+     "mw_plains.rock_patch.strip_h_c",
+     "mw_plains.rock_patch.strip_h_e",
+     "mw_plains.rock_patch.single"
+    ]
+   },
+   "missing": [],
+   "missing_named": [],
+   "blob_ready": true
+  },
+  {
+   "layer": "ground",
+   "A": "grass",
+   "B": "rock",
+   "present": {
+    "AAAA": [
+     "mw_grass.grass.center",
+     "mw_plains.dirt_patch.strip_v_n",
+     "mw_plains.dirt_patch.strip_v_c",
+     "mw_plains.dirt_patch.strip_v_s",
+     "mw_plains.dirt_patch.strip_h_w",
+     "mw_plains.dirt_patch.strip_h_c",
+     "mw_plains.dirt_patch.strip_h_e",
+     "mw_plains.dirt_patch.single",
+     "mw_plains.rock_patch.strip_h_w",
+     "mw_plains.rock_patch.strip_h_c",
+     "mw_plains.rock_patch.strip_h_e",
+     "mw_plains.rock_patch.single",
+     "mw_grass.grass.center",
+     "mw_plains.dirt_patch.strip_v_n",
+     "mw_plains.dirt_patch.strip_v_c",
+     "mw_plains.dirt_patch.strip_v_s",
+     "mw_plains.dirt_patch.strip_h_w",
+     "mw_plains.dirt_patch.strip_h_c",
+     "mw_plains.dirt_patch.strip_h_e",
+     "mw_plains.dirt_patch.single",
+     "mw_plains.rock_patch.strip_h_w",
+     "mw_plains.rock_patch.strip_h_c",
+     "mw_plains.rock_patch.strip_h_e",
+     "mw_plains.rock_patch.single"
+    ],
+    "AAAB": [
+     "mw_plains.rock_patch.corner_outer_ne"
+    ],
+    "AABA": [
+     "mw_plains.rock_patch.corner_outer_nw"
+    ],
+    "AABB": [
+     "mw_plains.rock_patch.edge_n.1",
+     "mw_plains.rock_patch.edge_n.2"
+    ],
+    "ABAB": [
+     "mw_plains.rock_patch.corner_diag_nwse"
+    ],
+    "ABBB": [
+     "mw_plains.rock_patch.corner_inner_nw"
+    ],
+    "BAAA": [
+     "mw_plains.rock_patch.corner_outer_se"
+    ],
+    "BAAB": [
+     "mw_plains.rock_patch.edge_e"
+    ],
+    "BABA": [
+     "mw_plains.rock_patch.corner_diag_nesw"
+    ],
+    "BABB": [
+     "mw_plains.rock_patch.corner_inner_ne"
+    ],
+    "BBAA": [
+     "mw_plains.rock_patch.edge_s.1",
+     "mw_plains.rock_patch.edge_s.2"
+    ],
+    "BBAB": [
+     "mw_plains.rock_patch.corner_inner_se"
+    ],
+    "BBBA": [
+     "mw_plains.rock_patch.corner_inner_sw"
+    ],
+    "BBBB": [
+     "mw_plains.rock_patch.center.1",
+     "mw_plains.rock_patch.center.2",
+     "mw_plains.rock_patch.center.1",
+     "mw_plains.rock_patch.center.2"
+    ]
+   },
+   "missing": [
+    "ABAA",
+    "ABBA"
+   ],
+   "missing_named": [
+    "B only NE",
+    "A left / B right"
+   ],
+   "blob_ready": false
+  },
+  {
+   "layer": "ground_overlay",
+   "A": "carpet",
+   "B": "void",
+   "present": {
+    "AAAA": [
+     "mw_carpet.carpet_red.center",
+     "mw_flooring.rug_red_big.single",
+     "mw_flooring.carpet_fill.center"
+    ],
+    "AAAB": [
+     "mw_carpet.carpet_notch.corner_inner_sw",
+     "mw_flooring.carpet_notch.corner_inner_sw"
+    ],
+    "AABA": [
+     "mw_carpet.carpet_notch.corner_inner_se",
+     "mw_flooring.carpet_notch.corner_inner_se"
+    ],
+    "AABB": [
+     "mw_carpet.carpet_red.edge_s"
+    ],
+    "ABAA": [
+     "mw_carpet.carpet_notch.corner_inner_ne",
+     "mw_flooring.carpet_notch.corner_inner_ne"
+    ],
+    "ABAB": [
+     "mw_carpet.carpet_notch.corner_diag_nesw"
+    ],
+    "ABBA": [
+     "mw_carpet.carpet_red.edge_e"
+    ],
+    "ABBB": [
+     "mw_carpet.carpet_red.corner_outer_se"
+    ],
+    "BAAA": [
+     "mw_carpet.carpet_notch.corner_inner_nw",
+     "mw_flooring.carpet_notch.corner_inner_nw"
+    ],
+    "BAAB": [
+     "mw_carpet.carpet_red.edge_w"
+    ],
+    "BABA": [
+     "mw_carpet.carpet_notch.corner_diag_nwse"
+    ],
+    "BABB": [
+     "mw_carpet.carpet_red.corner_outer_sw"
+    ],
+    "BBAA": [
+     "mw_carpet.carpet_red.edge_n"
+    ],
+    "BBAB": [
+     "mw_carpet.carpet_red.corner_outer_nw"
+    ],
+    "BBBA": [
+     "mw_carpet.carpet_red.corner_outer_ne"
+    ],
+    "BBBB": [
+     "<empty>"
+    ]
+   },
+   "missing": [],
+   "missing_named": [],
+   "blob_ready": true
+  },
+  {
+   "layer": "ground_overlay",
+   "A": "stone_floor",
+   "B": "void",
+   "present": {
+    "AAAA": [
+     "mw_carpet.stone_floor.center"
+    ],
+    "AABB": [
+     "mw_carpet.stone_floor.edge_s"
+    ],
+    "ABBA": [
+     "mw_carpet.stone_floor.edge_e"
+    ],
+    "ABBB": [
+     "mw_carpet.stone_floor.corner_outer_se"
+    ],
+    "BAAB": [
+     "mw_carpet.stone_floor.edge_w"
+    ],
+    "BABB": [
+     "mw_carpet.stone_floor.corner_outer_sw"
+    ],
+    "BBAA": [
+     "mw_carpet.stone_floor.edge_n"
+    ],
+    "BBAB": [
+     "mw_carpet.stone_floor.corner_outer_nw"
+    ],
+    "BBBA": [
+     "mw_carpet.stone_floor.corner_outer_ne"
+    ],
+    "BBBB": [
+     "<empty>"
+    ]
+   },
+   "missing": [
+    "AAAB",
+    "AABA",
+    "ABAA",
+    "ABAB",
+    "BAAA",
+    "BABA"
+   ],
+   "missing_named": [
+    "B only SW",
+    "B only SE",
+    "B only NE",
+    "diagonal A NW+SE",
+    "B only NW",
+    "diagonal A NE+SW"
+   ],
+   "blob_ready": false
+  },
+  {
+   "layer": "water",
+   "A": "grass",
+   "B": "water",
+   "present": {
+    "AAAA": [
+     "mw_grass.grass.center",
+     "mw_plains.dirt_patch.strip_v_n",
+     "mw_plains.dirt_patch.strip_v_c",
+     "mw_plains.dirt_patch.strip_v_s",
+     "mw_plains.dirt_patch.strip_h_w",
+     "mw_plains.dirt_patch.strip_h_c",
+     "mw_plains.dirt_patch.strip_h_e",
+     "mw_plains.dirt_patch.single",
+     "mw_plains.rock_patch.strip_h_w",
+     "mw_plains.rock_patch.strip_h_c",
+     "mw_plains.rock_patch.strip_h_e",
+     "mw_plains.rock_patch.single"
+    ],
+    "AAAB": [
+     "mw_water.pond.corner_outer_ne"
+    ],
+    "AABA": [
+     "mw_water.pond.corner_outer_nw"
+    ],
+    "AABB": [
+     "mw_water.pond.edge_n"
+    ],
+    "ABAA": [
+     "mw_water.pond.corner_outer_sw"
+    ],
+    "ABBA": [
+     "mw_water.pond.edge_w"
+    ],
+    "ABBB": [
+     "mw_water.pond.corner_inner_nw"
+    ],
+    "BAAA": [
+     "mw_water.pond.corner_outer_se"
+    ],
+    "BAAB": [
+     "mw_water.pond.edge_e"
+    ],
+    "BABB": [
+     "mw_water.pond.corner_inner_ne"
+    ],
+    "BBAA": [
+     "mw_water.pond.edge_s"
+    ],
+    "BBAB": [
+     "mw_water.pond.corner_inner_se"
+    ],
+    "BBBA": [
+     "mw_water.pond.corner_inner_sw"
+    ],
+    "BBBB": [
+     "mw_water.pond.center",
+     "mw_water.island.single"
+    ]
+   },
+   "missing": [
+    "ABAB",
+    "BABA"
+   ],
+   "missing_named": [
+    "diagonal A NW+SE",
+    "diagonal A NE+SW"
+   ],
+   "blob_ready": true
+  }
+ ],
+ "adjacency": {
+  "mw_carpet.carpet_red.corner_outer_nw": {
+   "E": [
+    "mw_carpet.carpet_red.edge_n",
+    "mw_carpet.carpet_red.corner_outer_ne",
+    "mw_carpet.carpet_notch.corner_inner_nw",
+    "mw_carpet.carpet_notch.corner_diag_nwse",
+    "mw_flooring.carpet_notch.corner_inner_nw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.edge_w",
+    "mw_carpet.carpet_red.corner_outer_sw",
+    "mw_carpet.carpet_notch.corner_inner_nw",
+    "mw_carpet.carpet_notch.corner_diag_nwse",
+    "mw_flooring.carpet_notch.corner_inner_nw"
+   ]
+  },
+  "mw_carpet.carpet_red.edge_n": {
+   "E": [
+    "mw_carpet.carpet_red.edge_n",
+    "mw_carpet.carpet_red.corner_outer_ne",
+    "mw_carpet.carpet_notch.corner_inner_nw",
+    "mw_carpet.carpet_notch.corner_diag_nwse",
+    "mw_flooring.carpet_notch.corner_inner_nw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ]
+  },
+  "mw_carpet.carpet_red.corner_outer_ne": {
+   "E": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_w",
+    "mw_carpet.carpet_red.corner_outer_sw",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_w",
+    "mw_carpet.stone_floor.corner_outer_sw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_red.corner_outer_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_carpet.carpet_notch.corner_diag_nesw",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ]
+  },
+  "mw_carpet.carpet_red.edge_w": {
+   "E": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.edge_w",
+    "mw_carpet.carpet_red.corner_outer_sw",
+    "mw_carpet.carpet_notch.corner_inner_nw",
+    "mw_carpet.carpet_notch.corner_diag_nwse",
+    "mw_flooring.carpet_notch.corner_inner_nw"
+   ]
+  },
+  "mw_carpet.carpet_red.center": {
+   "E": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ]
+  },
+  "mw_carpet.carpet_red.edge_e": {
+   "E": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_w",
+    "mw_carpet.carpet_red.corner_outer_sw",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_w",
+    "mw_carpet.stone_floor.corner_outer_sw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_red.corner_outer_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_carpet.carpet_notch.corner_diag_nesw",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ]
+  },
+  "mw_carpet.carpet_red.corner_outer_sw": {
+   "E": [
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_red.corner_outer_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_carpet.carpet_notch.corner_diag_nesw",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_n",
+    "mw_carpet.carpet_red.corner_outer_ne",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_n",
+    "mw_carpet.stone_floor.corner_outer_ne"
+   ]
+  },
+  "mw_carpet.carpet_red.edge_s": {
+   "E": [
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_red.corner_outer_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_carpet.carpet_notch.corner_diag_nesw",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_n",
+    "mw_carpet.carpet_red.corner_outer_ne",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_n",
+    "mw_carpet.stone_floor.corner_outer_ne"
+   ]
+  },
+  "mw_carpet.carpet_red.corner_outer_se": {
+   "E": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_w",
+    "mw_carpet.carpet_red.corner_outer_sw",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_w",
+    "mw_carpet.stone_floor.corner_outer_sw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_n",
+    "mw_carpet.carpet_red.corner_outer_ne",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_n",
+    "mw_carpet.stone_floor.corner_outer_ne"
+   ]
+  },
+  "mw_carpet.stone_floor.corner_outer_nw": {
+   "E": [
+    "mw_carpet.stone_floor.edge_n",
+    "mw_carpet.stone_floor.corner_outer_ne"
+   ],
+   "S": [
+    "mw_carpet.stone_floor.edge_w",
+    "mw_carpet.stone_floor.corner_outer_sw"
+   ]
+  },
+  "mw_carpet.stone_floor.edge_n": {
+   "E": [
+    "mw_carpet.stone_floor.edge_n",
+    "mw_carpet.stone_floor.corner_outer_ne"
+   ],
+   "S": [
+    "mw_carpet.stone_floor.center",
+    "mw_carpet.stone_floor.edge_s"
+   ]
+  },
+  "mw_carpet.stone_floor.corner_outer_ne": {
+   "E": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_w",
+    "mw_carpet.carpet_red.corner_outer_sw",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_w",
+    "mw_carpet.stone_floor.corner_outer_sw"
+   ],
+   "S": [
+    "mw_carpet.stone_floor.edge_e",
+    "mw_carpet.stone_floor.corner_outer_se"
+   ]
+  },
+  "mw_carpet.stone_floor.edge_w": {
+   "E": [
+    "mw_carpet.stone_floor.center",
+    "mw_carpet.stone_floor.edge_e"
+   ],
+   "S": [
+    "mw_carpet.stone_floor.edge_w",
+    "mw_carpet.stone_floor.corner_outer_sw"
+   ]
+  },
+  "mw_carpet.stone_floor.center": {
+   "E": [
+    "mw_carpet.stone_floor.center",
+    "mw_carpet.stone_floor.edge_e"
+   ],
+   "S": [
+    "mw_carpet.stone_floor.center",
+    "mw_carpet.stone_floor.edge_s"
+   ]
+  },
+  "mw_carpet.stone_floor.edge_e": {
+   "E": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_w",
+    "mw_carpet.carpet_red.corner_outer_sw",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_w",
+    "mw_carpet.stone_floor.corner_outer_sw"
+   ],
+   "S": [
+    "mw_carpet.stone_floor.edge_e",
+    "mw_carpet.stone_floor.corner_outer_se"
+   ]
+  },
+  "mw_carpet.stone_floor.corner_outer_sw": {
+   "E": [
+    "mw_carpet.stone_floor.edge_s",
+    "mw_carpet.stone_floor.corner_outer_se"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_n",
+    "mw_carpet.carpet_red.corner_outer_ne",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_n",
+    "mw_carpet.stone_floor.corner_outer_ne"
+   ]
+  },
+  "mw_carpet.stone_floor.edge_s": {
+   "E": [
+    "mw_carpet.stone_floor.edge_s",
+    "mw_carpet.stone_floor.corner_outer_se"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_n",
+    "mw_carpet.carpet_red.corner_outer_ne",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_n",
+    "mw_carpet.stone_floor.corner_outer_ne"
+   ]
+  },
+  "mw_carpet.stone_floor.corner_outer_se": {
+   "E": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_w",
+    "mw_carpet.carpet_red.corner_outer_sw",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_w",
+    "mw_carpet.stone_floor.corner_outer_sw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.corner_outer_nw",
+    "mw_carpet.carpet_red.edge_n",
+    "mw_carpet.carpet_red.corner_outer_ne",
+    "mw_carpet.stone_floor.corner_outer_nw",
+    "mw_carpet.stone_floor.edge_n",
+    "mw_carpet.stone_floor.corner_outer_ne"
+   ]
+  },
+  "mw_carpet.carpet_notch.corner_inner_se": {
+   "E": [
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_red.corner_outer_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_carpet.carpet_notch.corner_diag_nesw",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_red.corner_outer_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_carpet.carpet_notch.corner_diag_nesw",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ]
+  },
+  "mw_carpet.carpet_notch.corner_inner_sw": {
+   "E": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.edge_w",
+    "mw_carpet.carpet_red.corner_outer_sw",
+    "mw_carpet.carpet_notch.corner_inner_nw",
+    "mw_carpet.carpet_notch.corner_diag_nwse",
+    "mw_flooring.carpet_notch.corner_inner_nw"
+   ]
+  },
+  "mw_carpet.carpet_notch.corner_inner_ne": {
+   "E": [
+    "mw_carpet.carpet_red.edge_n",
+    "mw_carpet.carpet_red.corner_outer_ne",
+    "mw_carpet.carpet_notch.corner_inner_nw",
+    "mw_carpet.carpet_notch.corner_diag_nwse",
+    "mw_flooring.carpet_notch.corner_inner_nw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ]
+  },
+  "mw_carpet.carpet_notch.corner_inner_nw": {
+   "E": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ]
+  },
+  "mw_carpet.carpet_notch.corner_diag_nwse": {
+   "E": [
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_red.corner_outer_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_carpet.carpet_notch.corner_diag_nesw",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_red.corner_outer_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_carpet.carpet_notch.corner_diag_nesw",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ]
+  },
+  "mw_carpet.carpet_notch.corner_diag_nesw": {
+   "E": [
+    "mw_carpet.carpet_red.edge_n",
+    "mw_carpet.carpet_red.corner_outer_ne",
+    "mw_carpet.carpet_notch.corner_inner_nw",
+    "mw_carpet.carpet_notch.corner_diag_nwse",
+    "mw_flooring.carpet_notch.corner_inner_nw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.edge_w",
+    "mw_carpet.carpet_red.corner_outer_sw",
+    "mw_carpet.carpet_notch.corner_inner_nw",
+    "mw_carpet.carpet_notch.corner_diag_nwse",
+    "mw_flooring.carpet_notch.corner_inner_nw"
+   ]
+  },
+  "mw_flooring.rug_red_big.single": {
+   "E": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ]
+  },
+  "mw_flooring.carpet_fill.center": {
+   "E": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ]
+  },
+  "mw_flooring.carpet_notch.corner_inner_se": {
+   "E": [
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_red.corner_outer_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_carpet.carpet_notch.corner_diag_nesw",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_red.corner_outer_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_carpet.carpet_notch.corner_diag_nesw",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ]
+  },
+  "mw_flooring.carpet_notch.corner_inner_sw": {
+   "E": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.edge_w",
+    "mw_carpet.carpet_red.corner_outer_sw",
+    "mw_carpet.carpet_notch.corner_inner_nw",
+    "mw_carpet.carpet_notch.corner_diag_nwse",
+    "mw_flooring.carpet_notch.corner_inner_nw"
+   ]
+  },
+  "mw_flooring.carpet_notch.corner_inner_ne": {
+   "E": [
+    "mw_carpet.carpet_red.edge_n",
+    "mw_carpet.carpet_red.corner_outer_ne",
+    "mw_carpet.carpet_notch.corner_inner_nw",
+    "mw_carpet.carpet_notch.corner_diag_nwse",
+    "mw_flooring.carpet_notch.corner_inner_nw"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ]
+  },
+  "mw_flooring.carpet_notch.corner_inner_nw": {
+   "E": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_e",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_ne",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_carpet.carpet_red.center",
+    "mw_carpet.carpet_red.edge_s",
+    "mw_carpet.carpet_notch.corner_inner_se",
+    "mw_carpet.carpet_notch.corner_inner_sw",
+    "mw_flooring.rug_red_big.single",
+    "mw_flooring.carpet_fill.center",
+    "mw_flooring.carpet_notch.corner_inner_se",
+    "mw_flooring.carpet_notch.corner_inner_sw"
+   ]
+  },
+  "mw_grass.grass.center": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.dirt_patch.corner_outer_nw": {
+   "E": [
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.corner_inner_nw",
+    "mw_plains.dirt_patch.corner_diag_nwse"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.corner_inner_nw",
+    "mw_plains.dirt_patch.corner_diag_nwse"
+   ]
+  },
+  "mw_plains.dirt_patch.edge_n": {
+   "E": [
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.corner_inner_nw",
+    "mw_plains.dirt_patch.corner_diag_nwse"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.center",
+    "mw_plains.dirt_patch.edge_s",
+    "mw_plains.dirt_patch.corner_inner_se",
+    "mw_plains.dirt_patch.corner_inner_sw"
+   ]
+  },
+  "mw_plains.dirt_patch.corner_outer_ne": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.edge_e",
+    "mw_plains.dirt_patch.corner_outer_se",
+    "mw_plains.dirt_patch.corner_inner_ne",
+    "mw_plains.dirt_patch.corner_diag_nesw"
+   ]
+  },
+  "mw_plains.dirt_patch.edge_w": {
+   "E": [
+    "mw_plains.dirt_patch.center",
+    "mw_plains.dirt_patch.edge_e",
+    "mw_plains.dirt_patch.corner_inner_se",
+    "mw_plains.dirt_patch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.corner_inner_nw",
+    "mw_plains.dirt_patch.corner_diag_nwse"
+   ]
+  },
+  "mw_plains.dirt_patch.center": {
+   "E": [
+    "mw_plains.dirt_patch.center",
+    "mw_plains.dirt_patch.edge_e",
+    "mw_plains.dirt_patch.corner_inner_se",
+    "mw_plains.dirt_patch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.center",
+    "mw_plains.dirt_patch.edge_s",
+    "mw_plains.dirt_patch.corner_inner_se",
+    "mw_plains.dirt_patch.corner_inner_sw"
+   ]
+  },
+  "mw_plains.dirt_patch.edge_e": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.edge_e",
+    "mw_plains.dirt_patch.corner_outer_se",
+    "mw_plains.dirt_patch.corner_inner_ne",
+    "mw_plains.dirt_patch.corner_diag_nesw"
+   ]
+  },
+  "mw_plains.dirt_patch.corner_outer_sw": {
+   "E": [
+    "mw_plains.dirt_patch.edge_s",
+    "mw_plains.dirt_patch.corner_outer_se",
+    "mw_plains.dirt_patch.corner_inner_sw",
+    "mw_plains.dirt_patch.corner_diag_nesw"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.dirt_patch.edge_s": {
+   "E": [
+    "mw_plains.dirt_patch.edge_s",
+    "mw_plains.dirt_patch.corner_outer_se",
+    "mw_plains.dirt_patch.corner_inner_sw",
+    "mw_plains.dirt_patch.corner_diag_nesw"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.dirt_patch.corner_outer_se": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.dirt_patch.corner_inner_se": {
+   "E": [
+    "mw_plains.dirt_patch.edge_s",
+    "mw_plains.dirt_patch.corner_outer_se",
+    "mw_plains.dirt_patch.corner_inner_sw",
+    "mw_plains.dirt_patch.corner_diag_nesw"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.edge_e",
+    "mw_plains.dirt_patch.corner_outer_se",
+    "mw_plains.dirt_patch.corner_inner_ne",
+    "mw_plains.dirt_patch.corner_diag_nesw"
+   ]
+  },
+  "mw_plains.dirt_patch.corner_inner_sw": {
+   "E": [
+    "mw_plains.dirt_patch.center",
+    "mw_plains.dirt_patch.edge_e",
+    "mw_plains.dirt_patch.corner_inner_se",
+    "mw_plains.dirt_patch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.corner_inner_nw",
+    "mw_plains.dirt_patch.corner_diag_nwse"
+   ]
+  },
+  "mw_plains.dirt_patch.corner_inner_ne": {
+   "E": [
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.corner_inner_nw",
+    "mw_plains.dirt_patch.corner_diag_nwse"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.center",
+    "mw_plains.dirt_patch.edge_s",
+    "mw_plains.dirt_patch.corner_inner_se",
+    "mw_plains.dirt_patch.corner_inner_sw"
+   ]
+  },
+  "mw_plains.dirt_patch.corner_inner_nw": {
+   "E": [
+    "mw_plains.dirt_patch.center",
+    "mw_plains.dirt_patch.edge_e",
+    "mw_plains.dirt_patch.corner_inner_se",
+    "mw_plains.dirt_patch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.center",
+    "mw_plains.dirt_patch.edge_s",
+    "mw_plains.dirt_patch.corner_inner_se",
+    "mw_plains.dirt_patch.corner_inner_sw"
+   ]
+  },
+  "mw_plains.dirt_patch.corner_diag_nwse": {
+   "E": [
+    "mw_plains.dirt_patch.edge_s",
+    "mw_plains.dirt_patch.corner_outer_se",
+    "mw_plains.dirt_patch.corner_inner_sw",
+    "mw_plains.dirt_patch.corner_diag_nesw"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.edge_e",
+    "mw_plains.dirt_patch.corner_outer_se",
+    "mw_plains.dirt_patch.corner_inner_ne",
+    "mw_plains.dirt_patch.corner_diag_nesw"
+   ]
+  },
+  "mw_plains.dirt_patch.corner_diag_nesw": {
+   "E": [
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.corner_inner_nw",
+    "mw_plains.dirt_patch.corner_diag_nwse"
+   ],
+   "S": [
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.corner_inner_nw",
+    "mw_plains.dirt_patch.corner_diag_nwse"
+   ]
+  },
+  "mw_plains.dirt_patch.strip_v_n": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.dirt_patch.strip_v_c": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.dirt_patch.strip_v_s": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.dirt_patch.strip_h_w": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.dirt_patch.strip_h_c": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.dirt_patch.strip_h_e": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.dirt_patch.single": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.plateau.corner_outer_nw": {
+   "E": [
+    "mw_plains.plateau.edge_n",
+    "mw_plains.plateau.corner_outer_ne"
+   ],
+   "S": [
+    "mw_plains.plateau.edge_w",
+    "mw_plains.plateau.face_end_w",
+    "mw_plains.plateau.strip_h_w"
+   ]
+  },
+  "mw_plains.plateau.edge_n": {
+   "E": [
+    "mw_plains.plateau.edge_n",
+    "mw_plains.plateau.corner_outer_ne"
+   ],
+   "S": [
+    "mw_plains.plateau.center",
+    "mw_plains.plateau.face",
+    "mw_plains.plateau.strip_h_c"
+   ]
+  },
+  "mw_plains.plateau.corner_outer_ne": {
+   "E": [
+    "mw_plains.plateau.corner_outer_nw",
+    "mw_plains.plateau.edge_w",
+    "mw_plains.plateau.face_end_w",
+    "mw_plains.plateau.strip_h_w",
+    "mw_plains.plateau.strip_v_n",
+    "mw_plains.plateau.strip_v_c",
+    "mw_plains.plateau.strip_v_s",
+    "mw_plains.plateau.single"
+   ],
+   "S": [
+    "mw_plains.plateau.edge_e",
+    "mw_plains.plateau.strip_h_e"
+   ]
+  },
+  "mw_plains.plateau.edge_w": {
+   "E": [
+    "mw_plains.plateau.center",
+    "mw_plains.plateau.edge_e"
+   ],
+   "S": [
+    "mw_plains.plateau.edge_w",
+    "mw_plains.plateau.face_end_w",
+    "mw_plains.plateau.strip_h_w"
+   ]
+  },
+  "mw_plains.plateau.center": {
+   "E": [
+    "mw_plains.plateau.center",
+    "mw_plains.plateau.edge_e"
+   ],
+   "S": [
+    "mw_plains.plateau.center",
+    "mw_plains.plateau.face",
+    "mw_plains.plateau.strip_h_c"
+   ]
+  },
+  "mw_plains.plateau.edge_e": {
+   "E": [
+    "mw_plains.plateau.corner_outer_nw",
+    "mw_plains.plateau.edge_w",
+    "mw_plains.plateau.face_end_w",
+    "mw_plains.plateau.strip_h_w",
+    "mw_plains.plateau.strip_v_n",
+    "mw_plains.plateau.strip_v_c",
+    "mw_plains.plateau.strip_v_s",
+    "mw_plains.plateau.single"
+   ],
+   "S": [
+    "mw_plains.plateau.edge_e",
+    "mw_plains.plateau.strip_h_e"
+   ]
+  },
+  "mw_plains.plateau.face_end_w": {
+   "E": [
+    "mw_plains.plateau.face",
+    "mw_plains.plateau.face_end_e",
+    "mw_plains.plateau.strip_h_c",
+    "mw_plains.plateau.strip_h_e"
+   ],
+   "S": []
+  },
+  "mw_plains.plateau.face": {
+   "E": [
+    "mw_plains.plateau.face",
+    "mw_plains.plateau.face_end_e",
+    "mw_plains.plateau.strip_h_c",
+    "mw_plains.plateau.strip_h_e"
+   ],
+   "S": []
+  },
+  "mw_plains.plateau.face_end_e": {
+   "E": [],
+   "S": []
+  },
+  "mw_plains.plateau.strip_h_w": {
+   "E": [
+    "mw_plains.plateau.face",
+    "mw_plains.plateau.face_end_e",
+    "mw_plains.plateau.strip_h_c",
+    "mw_plains.plateau.strip_h_e"
+   ],
+   "S": []
+  },
+  "mw_plains.plateau.strip_h_c": {
+   "E": [
+    "mw_plains.plateau.face",
+    "mw_plains.plateau.face_end_e",
+    "mw_plains.plateau.strip_h_c",
+    "mw_plains.plateau.strip_h_e"
+   ],
+   "S": []
+  },
+  "mw_plains.plateau.strip_h_e": {
+   "E": [
+    "mw_plains.plateau.corner_outer_nw",
+    "mw_plains.plateau.edge_w",
+    "mw_plains.plateau.face_end_w",
+    "mw_plains.plateau.strip_h_w",
+    "mw_plains.plateau.strip_v_n",
+    "mw_plains.plateau.strip_v_c",
+    "mw_plains.plateau.strip_v_s",
+    "mw_plains.plateau.single"
+   ],
+   "S": []
+  },
+  "mw_plains.plateau.strip_v_n": {
+   "E": [
+    "mw_plains.plateau.corner_outer_nw",
+    "mw_plains.plateau.edge_w",
+    "mw_plains.plateau.face_end_w",
+    "mw_plains.plateau.strip_h_w",
+    "mw_plains.plateau.strip_v_n",
+    "mw_plains.plateau.strip_v_c",
+    "mw_plains.plateau.strip_v_s",
+    "mw_plains.plateau.single"
+   ],
+   "S": [
+    "mw_plains.plateau.corner_outer_nw",
+    "mw_plains.plateau.edge_n",
+    "mw_plains.plateau.corner_outer_ne",
+    "mw_plains.plateau.strip_v_n",
+    "mw_plains.plateau.strip_v_c",
+    "mw_plains.plateau.strip_v_s",
+    "mw_plains.plateau.single"
+   ]
+  },
+  "mw_plains.plateau.strip_v_c": {
+   "E": [
+    "mw_plains.plateau.corner_outer_nw",
+    "mw_plains.plateau.edge_w",
+    "mw_plains.plateau.face_end_w",
+    "mw_plains.plateau.strip_h_w",
+    "mw_plains.plateau.strip_v_n",
+    "mw_plains.plateau.strip_v_c",
+    "mw_plains.plateau.strip_v_s",
+    "mw_plains.plateau.single"
+   ],
+   "S": [
+    "mw_plains.plateau.corner_outer_nw",
+    "mw_plains.plateau.edge_n",
+    "mw_plains.plateau.corner_outer_ne",
+    "mw_plains.plateau.strip_v_n",
+    "mw_plains.plateau.strip_v_c",
+    "mw_plains.plateau.strip_v_s",
+    "mw_plains.plateau.single"
+   ]
+  },
+  "mw_plains.plateau.strip_v_s": {
+   "E": [
+    "mw_plains.plateau.corner_outer_nw",
+    "mw_plains.plateau.edge_w",
+    "mw_plains.plateau.face_end_w",
+    "mw_plains.plateau.strip_h_w",
+    "mw_plains.plateau.strip_v_n",
+    "mw_plains.plateau.strip_v_c",
+    "mw_plains.plateau.strip_v_s",
+    "mw_plains.plateau.single"
+   ],
+   "S": [
+    "mw_plains.plateau.corner_outer_nw",
+    "mw_plains.plateau.edge_n",
+    "mw_plains.plateau.corner_outer_ne",
+    "mw_plains.plateau.strip_v_n",
+    "mw_plains.plateau.strip_v_c",
+    "mw_plains.plateau.strip_v_s",
+    "mw_plains.plateau.single"
+   ]
+  },
+  "mw_plains.plateau.single": {
+   "E": [
+    "mw_plains.plateau.corner_outer_nw",
+    "mw_plains.plateau.edge_w",
+    "mw_plains.plateau.face_end_w",
+    "mw_plains.plateau.strip_h_w",
+    "mw_plains.plateau.strip_v_n",
+    "mw_plains.plateau.strip_v_c",
+    "mw_plains.plateau.strip_v_s",
+    "mw_plains.plateau.single"
+   ],
+   "S": [
+    "mw_plains.plateau.corner_outer_nw",
+    "mw_plains.plateau.edge_n",
+    "mw_plains.plateau.corner_outer_ne",
+    "mw_plains.plateau.strip_v_n",
+    "mw_plains.plateau.strip_v_c",
+    "mw_plains.plateau.strip_v_s",
+    "mw_plains.plateau.single"
+   ]
+  },
+  "mw_plains.rock_patch.corner_outer_nw": {
+   "E": [
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.corner_inner_nw",
+    "mw_plains.rock_patch.corner_diag_nwse"
+   ],
+   "S": [
+    "mw_plains.rock_patch.corner_inner_nw",
+    "mw_plains.rock_patch.corner_diag_nwse"
+   ]
+  },
+  "mw_plains.rock_patch.edge_n.1": {
+   "E": [
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.corner_inner_nw",
+    "mw_plains.rock_patch.corner_diag_nwse"
+   ],
+   "S": [
+    "mw_plains.rock_patch.center.1",
+    "mw_plains.rock_patch.center.2",
+    "mw_plains.rock_patch.edge_s.1",
+    "mw_plains.rock_patch.edge_s.2",
+    "mw_plains.rock_patch.corner_inner_se",
+    "mw_plains.rock_patch.corner_inner_sw"
+   ]
+  },
+  "mw_plains.rock_patch.edge_n.2": {
+   "E": [
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.corner_inner_nw",
+    "mw_plains.rock_patch.corner_diag_nwse"
+   ],
+   "S": [
+    "mw_plains.rock_patch.center.1",
+    "mw_plains.rock_patch.center.2",
+    "mw_plains.rock_patch.edge_s.1",
+    "mw_plains.rock_patch.edge_s.2",
+    "mw_plains.rock_patch.corner_inner_se",
+    "mw_plains.rock_patch.corner_inner_sw"
+   ]
+  },
+  "mw_plains.rock_patch.corner_outer_ne": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_plains.rock_patch.edge_e",
+    "mw_plains.rock_patch.corner_outer_se",
+    "mw_plains.rock_patch.corner_inner_ne",
+    "mw_plains.rock_patch.corner_diag_nesw"
+   ]
+  },
+  "mw_plains.rock_patch.center.1": {
+   "E": [
+    "mw_plains.rock_patch.center.1",
+    "mw_plains.rock_patch.center.2",
+    "mw_plains.rock_patch.edge_e",
+    "mw_plains.rock_patch.corner_inner_se",
+    "mw_plains.rock_patch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_plains.rock_patch.center.1",
+    "mw_plains.rock_patch.center.2",
+    "mw_plains.rock_patch.edge_s.1",
+    "mw_plains.rock_patch.edge_s.2",
+    "mw_plains.rock_patch.corner_inner_se",
+    "mw_plains.rock_patch.corner_inner_sw"
+   ]
+  },
+  "mw_plains.rock_patch.center.2": {
+   "E": [
+    "mw_plains.rock_patch.center.1",
+    "mw_plains.rock_patch.center.2",
+    "mw_plains.rock_patch.edge_e",
+    "mw_plains.rock_patch.corner_inner_se",
+    "mw_plains.rock_patch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_plains.rock_patch.center.1",
+    "mw_plains.rock_patch.center.2",
+    "mw_plains.rock_patch.edge_s.1",
+    "mw_plains.rock_patch.edge_s.2",
+    "mw_plains.rock_patch.corner_inner_se",
+    "mw_plains.rock_patch.corner_inner_sw"
+   ]
+  },
+  "mw_plains.rock_patch.edge_e": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_plains.rock_patch.edge_e",
+    "mw_plains.rock_patch.corner_outer_se",
+    "mw_plains.rock_patch.corner_inner_ne",
+    "mw_plains.rock_patch.corner_diag_nesw"
+   ]
+  },
+  "mw_plains.rock_patch.edge_s.1": {
+   "E": [
+    "mw_plains.rock_patch.edge_s.1",
+    "mw_plains.rock_patch.edge_s.2",
+    "mw_plains.rock_patch.corner_outer_se",
+    "mw_plains.rock_patch.corner_inner_sw",
+    "mw_plains.rock_patch.corner_diag_nesw"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.rock_patch.edge_s.2": {
+   "E": [
+    "mw_plains.rock_patch.edge_s.1",
+    "mw_plains.rock_patch.edge_s.2",
+    "mw_plains.rock_patch.corner_outer_se",
+    "mw_plains.rock_patch.corner_inner_sw",
+    "mw_plains.rock_patch.corner_diag_nesw"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.rock_patch.corner_outer_se": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.rock_patch.corner_inner_se": {
+   "E": [
+    "mw_plains.rock_patch.edge_s.1",
+    "mw_plains.rock_patch.edge_s.2",
+    "mw_plains.rock_patch.corner_outer_se",
+    "mw_plains.rock_patch.corner_inner_sw",
+    "mw_plains.rock_patch.corner_diag_nesw"
+   ],
+   "S": [
+    "mw_plains.rock_patch.edge_e",
+    "mw_plains.rock_patch.corner_outer_se",
+    "mw_plains.rock_patch.corner_inner_ne",
+    "mw_plains.rock_patch.corner_diag_nesw"
+   ]
+  },
+  "mw_plains.rock_patch.corner_inner_sw": {
+   "E": [
+    "mw_plains.rock_patch.center.1",
+    "mw_plains.rock_patch.center.2",
+    "mw_plains.rock_patch.edge_e",
+    "mw_plains.rock_patch.corner_inner_se",
+    "mw_plains.rock_patch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_plains.rock_patch.corner_inner_nw",
+    "mw_plains.rock_patch.corner_diag_nwse"
+   ]
+  },
+  "mw_plains.rock_patch.corner_inner_ne": {
+   "E": [
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.corner_inner_nw",
+    "mw_plains.rock_patch.corner_diag_nwse"
+   ],
+   "S": [
+    "mw_plains.rock_patch.center.1",
+    "mw_plains.rock_patch.center.2",
+    "mw_plains.rock_patch.edge_s.1",
+    "mw_plains.rock_patch.edge_s.2",
+    "mw_plains.rock_patch.corner_inner_se",
+    "mw_plains.rock_patch.corner_inner_sw"
+   ]
+  },
+  "mw_plains.rock_patch.corner_inner_nw": {
+   "E": [
+    "mw_plains.rock_patch.center.1",
+    "mw_plains.rock_patch.center.2",
+    "mw_plains.rock_patch.edge_e",
+    "mw_plains.rock_patch.corner_inner_se",
+    "mw_plains.rock_patch.corner_inner_ne"
+   ],
+   "S": [
+    "mw_plains.rock_patch.center.1",
+    "mw_plains.rock_patch.center.2",
+    "mw_plains.rock_patch.edge_s.1",
+    "mw_plains.rock_patch.edge_s.2",
+    "mw_plains.rock_patch.corner_inner_se",
+    "mw_plains.rock_patch.corner_inner_sw"
+   ]
+  },
+  "mw_plains.rock_patch.corner_diag_nwse": {
+   "E": [
+    "mw_plains.rock_patch.edge_s.1",
+    "mw_plains.rock_patch.edge_s.2",
+    "mw_plains.rock_patch.corner_outer_se",
+    "mw_plains.rock_patch.corner_inner_sw",
+    "mw_plains.rock_patch.corner_diag_nesw"
+   ],
+   "S": [
+    "mw_plains.rock_patch.edge_e",
+    "mw_plains.rock_patch.corner_outer_se",
+    "mw_plains.rock_patch.corner_inner_ne",
+    "mw_plains.rock_patch.corner_diag_nesw"
+   ]
+  },
+  "mw_plains.rock_patch.corner_diag_nesw": {
+   "E": [
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.corner_inner_nw",
+    "mw_plains.rock_patch.corner_diag_nwse"
+   ],
+   "S": [
+    "mw_plains.rock_patch.corner_inner_nw",
+    "mw_plains.rock_patch.corner_diag_nwse"
+   ]
+  },
+  "mw_plains.rock_patch.strip_h_w": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.rock_patch.strip_h_c": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.rock_patch.strip_h_e": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_plains.rock_patch.single": {
+   "E": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_w",
+    "mw_plains.dirt_patch.corner_outer_sw",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ],
+   "S": [
+    "mw_grass.grass.center",
+    "mw_plains.dirt_patch.corner_outer_nw",
+    "mw_plains.dirt_patch.edge_n",
+    "mw_plains.dirt_patch.corner_outer_ne",
+    "mw_plains.dirt_patch.strip_v_n",
+    "mw_plains.dirt_patch.strip_v_c",
+    "mw_plains.dirt_patch.strip_v_s",
+    "mw_plains.dirt_patch.strip_h_w",
+    "mw_plains.dirt_patch.strip_h_c",
+    "mw_plains.dirt_patch.strip_h_e",
+    "mw_plains.dirt_patch.single",
+    "mw_plains.rock_patch.corner_outer_nw",
+    "mw_plains.rock_patch.edge_n.1",
+    "mw_plains.rock_patch.edge_n.2",
+    "mw_plains.rock_patch.corner_outer_ne",
+    "mw_plains.rock_patch.strip_h_w",
+    "mw_plains.rock_patch.strip_h_c",
+    "mw_plains.rock_patch.strip_h_e",
+    "mw_plains.rock_patch.single"
+   ]
+  },
+  "mw_water.pond.corner_outer_nw": {
+   "E": [
+    "mw_water.pond.edge_n",
+    "mw_water.pond.corner_outer_ne",
+    "mw_water.pond.corner_inner_nw"
+   ],
+   "S": [
+    "mw_water.pond.edge_w",
+    "mw_water.pond.corner_outer_sw",
+    "mw_water.pond.corner_inner_nw"
+   ]
+  },
+  "mw_water.pond.edge_n": {
+   "E": [
+    "mw_water.pond.edge_n",
+    "mw_water.pond.corner_outer_ne",
+    "mw_water.pond.corner_inner_nw"
+   ],
+   "S": [
+    "mw_water.pond.center",
+    "mw_water.pond.edge_s",
+    "mw_water.pond.corner_inner_se",
+    "mw_water.pond.corner_inner_sw",
+    "mw_water.island.single"
+   ]
+  },
+  "mw_water.pond.corner_outer_ne": {
+   "E": [
+    "mw_water.pond.corner_outer_nw",
+    "mw_water.pond.edge_w",
+    "mw_water.pond.corner_outer_sw"
+   ],
+   "S": [
+    "mw_water.pond.edge_e",
+    "mw_water.pond.corner_outer_se",
+    "mw_water.pond.corner_inner_ne"
+   ]
+  },
+  "mw_water.pond.edge_w": {
+   "E": [
+    "mw_water.pond.center",
+    "mw_water.pond.edge_e",
+    "mw_water.pond.corner_inner_se",
+    "mw_water.pond.corner_inner_ne",
+    "mw_water.island.single"
+   ],
+   "S": [
+    "mw_water.pond.edge_w",
+    "mw_water.pond.corner_outer_sw",
+    "mw_water.pond.corner_inner_nw"
+   ]
+  },
+  "mw_water.pond.center": {
+   "E": [
+    "mw_water.pond.center",
+    "mw_water.pond.edge_e",
+    "mw_water.pond.corner_inner_se",
+    "mw_water.pond.corner_inner_ne",
+    "mw_water.island.single"
+   ],
+   "S": [
+    "mw_water.pond.center",
+    "mw_water.pond.edge_s",
+    "mw_water.pond.corner_inner_se",
+    "mw_water.pond.corner_inner_sw",
+    "mw_water.island.single"
+   ]
+  },
+  "mw_water.pond.edge_e": {
+   "E": [
+    "mw_water.pond.corner_outer_nw",
+    "mw_water.pond.edge_w",
+    "mw_water.pond.corner_outer_sw"
+   ],
+   "S": [
+    "mw_water.pond.edge_e",
+    "mw_water.pond.corner_outer_se",
+    "mw_water.pond.corner_inner_ne"
+   ]
+  },
+  "mw_water.pond.corner_outer_sw": {
+   "E": [
+    "mw_water.pond.edge_s",
+    "mw_water.pond.corner_outer_se",
+    "mw_water.pond.corner_inner_sw"
+   ],
+   "S": [
+    "mw_water.pond.corner_outer_nw",
+    "mw_water.pond.edge_n",
+    "mw_water.pond.corner_outer_ne"
+   ]
+  },
+  "mw_water.pond.edge_s": {
+   "E": [
+    "mw_water.pond.edge_s",
+    "mw_water.pond.corner_outer_se",
+    "mw_water.pond.corner_inner_sw"
+   ],
+   "S": [
+    "mw_water.pond.corner_outer_nw",
+    "mw_water.pond.edge_n",
+    "mw_water.pond.corner_outer_ne"
+   ]
+  },
+  "mw_water.pond.corner_outer_se": {
+   "E": [
+    "mw_water.pond.corner_outer_nw",
+    "mw_water.pond.edge_w",
+    "mw_water.pond.corner_outer_sw"
+   ],
+   "S": [
+    "mw_water.pond.corner_outer_nw",
+    "mw_water.pond.edge_n",
+    "mw_water.pond.corner_outer_ne"
+   ]
+  },
+  "mw_water.pond.corner_inner_se": {
+   "E": [
+    "mw_water.pond.edge_s",
+    "mw_water.pond.corner_outer_se",
+    "mw_water.pond.corner_inner_sw"
+   ],
+   "S": [
+    "mw_water.pond.edge_e",
+    "mw_water.pond.corner_outer_se",
+    "mw_water.pond.corner_inner_ne"
+   ]
+  },
+  "mw_water.pond.corner_inner_sw": {
+   "E": [
+    "mw_water.pond.center",
+    "mw_water.pond.edge_e",
+    "mw_water.pond.corner_inner_se",
+    "mw_water.pond.corner_inner_ne",
+    "mw_water.island.single"
+   ],
+   "S": [
+    "mw_water.pond.edge_w",
+    "mw_water.pond.corner_outer_sw",
+    "mw_water.pond.corner_inner_nw"
+   ]
+  },
+  "mw_water.pond.corner_inner_ne": {
+   "E": [
+    "mw_water.pond.edge_n",
+    "mw_water.pond.corner_outer_ne",
+    "mw_water.pond.corner_inner_nw"
+   ],
+   "S": [
+    "mw_water.pond.center",
+    "mw_water.pond.edge_s",
+    "mw_water.pond.corner_inner_se",
+    "mw_water.pond.corner_inner_sw",
+    "mw_water.island.single"
+   ]
+  },
+  "mw_water.pond.corner_inner_nw": {
+   "E": [
+    "mw_water.pond.center",
+    "mw_water.pond.edge_e",
+    "mw_water.pond.corner_inner_se",
+    "mw_water.pond.corner_inner_ne",
+    "mw_water.island.single"
+   ],
+   "S": [
+    "mw_water.pond.center",
+    "mw_water.pond.edge_s",
+    "mw_water.pond.corner_inner_se",
+    "mw_water.pond.corner_inner_sw",
+    "mw_water.island.single"
+   ]
+  },
+  "mw_water.island.single": {
+   "E": [
+    "mw_water.pond.center",
+    "mw_water.pond.edge_e",
+    "mw_water.pond.corner_inner_se",
+    "mw_water.pond.corner_inner_ne",
+    "mw_water.island.single"
+   ],
+   "S": [
+    "mw_water.pond.center",
+    "mw_water.pond.edge_s",
+    "mw_water.pond.corner_inner_se",
+    "mw_water.pond.corner_inner_sw",
+    "mw_water.island.single"
+   ]
+  },
+  "mw_wooden.wood_floor.center": {
+   "E": [
+    "mw_wooden.wood_floor.center"
+   ],
+   "S": [
+    "mw_wooden.wood_floor.center"
+   ]
+  }
+ }
+}

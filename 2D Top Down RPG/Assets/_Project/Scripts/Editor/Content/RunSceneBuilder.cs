@@ -207,12 +207,12 @@ namespace EmberWick.Roguelite.EditorTools
             bloom.intensity.Override(0.35f);
             bloom.scatter.Override(0.6f);
             Vignette vignette = EnsureOverride<Vignette>(profile);
-            vignette.intensity.Override(0.22f);
-            vignette.smoothness.Override(0.4f);
+            vignette.intensity.Override(0.34f);
+            vignette.smoothness.Override(0.5f);
             ColorAdjustments color = EnsureOverride<ColorAdjustments>(profile);
             color.colorFilter.Override(new Color(1f, 0.96f, 0.88f));
-            color.saturation.Override(12f);
-            color.contrast.Override(6f);
+            color.saturation.Override(6f);
+            color.contrast.Override(10f);
             ChromaticAberration chroma = EnsureOverride<ChromaticAberration>(profile);
             chroma.intensity.Override(0f);
             EditorUtility.SetDirty(profile);

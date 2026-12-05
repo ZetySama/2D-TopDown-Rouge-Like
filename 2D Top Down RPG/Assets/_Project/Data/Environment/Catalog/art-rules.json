@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "pixel": {
+    "ppu": 16,
+    "filter": "Point",
+    "compression": "None",
+    "tileSize": 16
+  },
+  "palette": {
+    "anchors": ["#53A03B", "#677598", "#9D7658", "#509B66", "#755338", "#414B66", "#21110D", "#347B2C", "#4D8AB3", "#503625", "#114517", "#242A3D", "#296640", "#082B0C", "#8F9AB0", "#BC4952"],
+    "outline": "#21110D",
+    "maxMeanSaturation": 0.65
+  },
+  "composition": {
+    "combatCoreMinWidth": 10,
+    "combatCoreMinHeight": 7,
+    "maxIdenticalRun": 6,
+    "minEdgeToCoreDensity": 1.5,
+    "minScatterCv": 0.3,
+    "maxScatterCv": 1.2,
+    "focalRequired": true,
+    "focalNamePrefixes": ["Focal_", "CampFire", "Chest", "Altar", "Fountain", "Statue", "Stone_Frame"],
+    "exitsMustBeReachable": true
+  },
+  "lighting": {
+    "globalIntensityMin": 0.75,
+    "globalIntensityMax": 0.85,
+    "pointLightsMin": 2,
+    "pointLightsMax": 6,
+    "warmLightsMin": 2,
+    "warmHueMin": 0.02,
+    "warmHueMax": 0.12
+  },
+  "sorting": {
+    "tilemapLayers": ["Ground:Ground", "GroundDetail:GroundDetail", "Water:GroundDetail", "Decor:GroundDetail|Shadows", "Walls:Entities", "WallsSolid:Entities", "Overhead:Overhead"],
+    "propLayer": "Entities"
+  }
+}

@@ -1,0 +1,428 @@
+{
+ "sheet_id": "mw_fences",
+ "sheet": "Assets/ThirdParty/MysticWoods/tilesets/fences.png",
+ "grid": 16,
+ "size": [
+  64,
+  64
+ ],
+ "palette_notes": "very dark brown outline #1e100d, wood #9a7452 / #7d5b3d / #4d3425, purple baked ground shadow under posts",
+ "sets": [
+  {
+   "set": "fence",
+   "summary": "4x4 connection set: column = horizontal rails (none / E / W+E / W), row = vertical rails (S / N+S / N / none); each tile = one post + its rail stubs. 16 distinct tiles, no duplicates",
+   "complete": true,
+   "missing": [
+    "gate / opening piece",
+    "diagonal rails",
+    "back-view (N-facing) post variant",
+    "broken/damaged posts"
+   ]
+  }
+ ],
+ "tiles": [
+  {
+   "id": "mw_fences.fence.strip_v_n",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    0
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "strip_v_n",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#0,0",
+   "notes": "post with rail connections {S}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": [
+    "S"
+   ]
+  },
+  {
+   "id": "mw_fences.fence.corner_outer_nw",
+   "rect": {
+    "x": 16,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    0
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "corner_outer_nw",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#1,0",
+   "notes": "post with rail connections {E,S}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": [
+    "E",
+    "S"
+   ]
+  },
+  {
+   "id": "mw_fences.fence.junction_t_s",
+   "rect": {
+    "x": 32,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    0
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "junction_t_s",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#2,0",
+   "notes": "T/CROSS junction (W,E,S) valid fence connection; role added to schema 2026-12-05. post with rail connections {W,E,S}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": {
+    "N": false,
+    "E": true,
+    "S": true,
+    "W": true
+   }
+  },
+  {
+   "id": "mw_fences.fence.corner_outer_ne",
+   "rect": {
+    "x": 48,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    0
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "corner_outer_ne",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#3,0",
+   "notes": "post with rail connections {W,S}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": [
+    "W",
+    "S"
+   ]
+  },
+  {
+   "id": "mw_fences.fence.strip_v_c",
+   "rect": {
+    "x": 0,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    1
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "strip_v_c",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#0,1",
+   "notes": "post with rail connections {N,S}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": [
+    "N",
+    "S"
+   ]
+  },
+  {
+   "id": "mw_fences.fence.junction_t_e",
+   "rect": {
+    "x": 16,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    1
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "junction_t_e",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#1,1",
+   "notes": "T/CROSS junction (N,E,S) valid fence connection; role added to schema 2026-12-05. post with rail connections {N,E,S}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": {
+    "N": true,
+    "E": true,
+    "S": true,
+    "W": false
+   }
+  },
+  {
+   "id": "mw_fences.fence.cross",
+   "rect": {
+    "x": 32,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    1
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "cross",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#2,1",
+   "notes": "T/CROSS junction (N,W,E,S) valid fence connection; role added to schema 2026-12-05. post with rail connections {N,W,E,S}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": {
+    "N": true,
+    "E": true,
+    "S": true,
+    "W": true
+   }
+  },
+  {
+   "id": "mw_fences.fence.junction_t_w",
+   "rect": {
+    "x": 48,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    1
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "junction_t_w",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#3,1",
+   "notes": "T/CROSS junction (N,W,S) valid fence connection; role added to schema 2026-12-05. post with rail connections {N,W,S}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": {
+    "N": true,
+    "E": false,
+    "S": true,
+    "W": true
+   }
+  },
+  {
+   "id": "mw_fences.fence.strip_v_s",
+   "rect": {
+    "x": 0,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    2
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "strip_v_s",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#0,2",
+   "notes": "post with rail connections {N}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": [
+    "N"
+   ]
+  },
+  {
+   "id": "mw_fences.fence.corner_outer_sw",
+   "rect": {
+    "x": 16,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    2
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "corner_outer_sw",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#1,2",
+   "notes": "post with rail connections {N,E}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": [
+    "N",
+    "E"
+   ]
+  },
+  {
+   "id": "mw_fences.fence.junction_t_n",
+   "rect": {
+    "x": 32,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    2
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "junction_t_n",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#2,2",
+   "notes": "T/CROSS junction (N,W,E) valid fence connection; role added to schema 2026-12-05. post with rail connections {N,W,E}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": {
+    "N": true,
+    "E": true,
+    "S": false,
+    "W": true
+   }
+  },
+  {
+   "id": "mw_fences.fence.corner_outer_se",
+   "rect": {
+    "x": 48,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    2
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "corner_outer_se",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#3,2",
+   "notes": "post with rail connections {N,W}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": [
+    "N",
+    "W"
+   ]
+  },
+  {
+   "id": "mw_fences.fence.single",
+   "rect": {
+    "x": 0,
+    "y": 48,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    3
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "single",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#0,3",
+   "notes": "post with rail connections {none}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": []
+  },
+  {
+   "id": "mw_fences.fence.strip_h_w",
+   "rect": {
+    "x": 16,
+    "y": 48,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    3
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "strip_h_w",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#1,3",
+   "notes": "post with rail connections {E}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": [
+    "E"
+   ]
+  },
+  {
+   "id": "mw_fences.fence.strip_h_c",
+   "rect": {
+    "x": 32,
+    "y": 48,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    3
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "strip_h_c",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#2,3",
+   "notes": "post with rail connections {W,E}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": [
+    "W",
+    "E"
+   ]
+  },
+  {
+   "id": "mw_fences.fence.strip_h_e",
+   "rect": {
+    "x": 48,
+    "y": 48,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    3
+   ],
+   "set": "fence",
+   "layer": "wall",
+   "role": "strip_h_e",
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_fences_grid.png#3,3",
+   "notes": "post with rail connections {W}. Post head y1..13 of local rows, rails: E/W stubs rows 6-11 (6px tall, 3px into the neighbor gap), N/S plank connection 5-7px wide at local x6..10 meeting at y15/16. Purple baked foot shadow.",
+   "verified": true,
+   "connections": [
+    "W"
+   ]
+  }
+ ]
+}

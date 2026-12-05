@@ -1,0 +1,35 @@
+{
+ "sheet": "2D Top Down RPG/Assets/ThirdParty/MysticWoods/tilesets/floors/wooden.png",
+ "size": [
+  16,
+  16
+ ],
+ "grid": 16,
+ "cols": 1,
+ "rows": 1,
+ "cells": [
+  {
+   "col": 0,
+   "row": 0,
+   "x": 0,
+   "y": 0,
+   "coverage": 1.0,
+   "edges": {
+    "N": 1.0,
+    "E": 1.0,
+    "S": 1.0,
+    "W": 1.0
+   },
+   "mean_rgb": [
+    111,
+    78,
+    53
+   ],
+   "top_colors": [
+    "#755338",
+    "#503625"
+   ],
+   "hash": "955095475d18"
+  }
+ ]
+}

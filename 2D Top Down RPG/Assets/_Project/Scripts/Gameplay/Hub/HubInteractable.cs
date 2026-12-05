@@ -19,6 +19,7 @@ namespace EmberWick.Roguelite.Gameplay
 
         private IInputService _input;
         private bool _inRange;
+        private int _inside;
 
         /// <summary>Raised when the player interacts while in range.</summary>
         public event Action Interacted;
@@ -34,17 +35,23 @@ namespace EmberWick.Roguelite.Gameplay
         {
             if (_input != null) _input.InteractPressed -= OnInteract;
             _input = null;
+            _inside = 0;
             SetInRange(false);
         }
 
+        // Counted: a wide (box) trigger can be entered by several player colliders; the prompt stays until the last one leaves.
         private void OnTriggerEnter2D(Collider2D other)
         {
-            if (other.gameObject.layer == GameLayers.Player) SetInRange(true);
+            if (other.gameObject.layer != GameLayers.Player) return;
+            _inside++;
+            SetInRange(true);
         }
 
         private void OnTriggerExit2D(Collider2D other)
         {
-            if (other.gameObject.layer == GameLayers.Player) SetInRange(false);
+            if (other.gameObject.layer != GameLayers.Player || _inside == 0) return;
+            _inside--;
+            if (_inside == 0) SetInRange(false);
         }
 
         private void SetInRange(bool value)

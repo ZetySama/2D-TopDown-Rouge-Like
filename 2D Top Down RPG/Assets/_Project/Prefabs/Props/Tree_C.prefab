@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3101642198560633735}
+  - component: {fileID: 795621819226641196}
   - component: {fileID: 3377191863870727927}
   - component: {fileID: 1934945640474020697}
   m_Layer: 13
@@ -31,9 +32,22 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 4791904834775146693}
+  - {fileID: 1202683595794972626}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!210 &795621819226641196
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1092992039980458996}
+  m_Enabled: 1
+  m_SortingLayerID: 1712597933
+  m_SortingLayer: 5
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!212 &3377191863870727927
 SpriteRenderer:
   serializedVersion: 3
@@ -92,7 +106,7 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
 --- !u!58 &1934945640474020697
 CircleCollider2D:
@@ -130,7 +144,7 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0.65}
   m_Radius: 0.35
---- !u!1 &3978000822861879203
+--- !u!1 &7068507886167198291
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -138,23 +152,23 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 4791904834775146693}
-  - component: {fileID: 1192490712910333825}
-  - component: {fileID: 8978379049250157235}
+  - component: {fileID: 1202683595794972626}
+  - component: {fileID: 1848377010442213868}
+  - component: {fileID: 1773547889926436422}
   m_Layer: 14
-  m_Name: Canopy
+  m_Name: FadeZone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &4791904834775146693
+--- !u!4 &1202683595794972626
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3978000822861879203}
+  m_GameObject: {fileID: 7068507886167198291}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -163,13 +177,13 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3101642198560633735}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!61 &1192490712910333825
+--- !u!61 &1848377010442213868
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3978000822861879203}
+  m_GameObject: {fileID: 7068507886167198291}
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
@@ -197,7 +211,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 2.6}
+  m_Offset: {x: 0, y: 2.1}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -207,20 +221,21 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.6, y: 2.4}
+  m_Size: {x: 2.8, y: 4}
   m_EdgeRadius: 0
---- !u!114 &8978379049250157235
+--- !u!114 &1773547889926436422
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3978000822861879203}
+  m_GameObject: {fileID: 7068507886167198291}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6165f646256cf2743a3e1db692fd30c9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.OverheadFade
   _renderer: {fileID: 3377191863870727927}
+  _extraRenderers: []
   _fadedAlpha: 0.45
   _duration: 0.2

@@ -1,0 +1,55 @@
+{
+  "sheet_id": "mw_grass",
+  "sheet": "Assets/ThirdParty/MysticWoods/tilesets/grass.png",
+  "grid": 16,
+  "size": [
+    16,
+    16
+  ],
+  "palette_notes": "flat grass 509b66, single colour, no outline, no texture",
+  "sets": [
+    {
+      "set": "grass",
+      "summary": "one flat grass tile",
+      "complete": false,
+      "missing": [
+        "no grass variants (no tufts/noise): any visual variety must come from decor sheets",
+        "no dark-grass terrain"
+      ],
+      "present": [
+        "center"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "id": "mw_grass.grass.center",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "cell": [
+        0,
+        0
+      ],
+      "set": "grass",
+      "layer": "ground",
+      "role": "center",
+      "corners": {
+        "NW": "grass",
+        "NE": "grass",
+        "SE": "grass",
+        "SW": "grass"
+      },
+      "opaque": true,
+      "variant_group": "grass_plain",
+      "weight": 1,
+      "anim": null,
+      "evidence": "mw_grass_grid.png#0,0",
+      "notes": "completely flat single-colour tile (all 256 px = #509b66), tiles seamlessly; same green as the grass in plains/water/decor sheets",
+      "verified": true
+    }
+  ]
+}

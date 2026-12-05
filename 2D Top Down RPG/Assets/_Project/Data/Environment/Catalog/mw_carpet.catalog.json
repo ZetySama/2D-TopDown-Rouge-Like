@@ -1,0 +1,1231 @@
+{
+ "sheet_id": "mw_carpet",
+ "sheet": "Assets/ThirdParty/MysticWoods/tilesets/floors/carpet.png",
+ "grid": 16,
+ "size": [
+  96,
+  128
+ ],
+ "palette_notes": "red carpet #9e2e46 fill, #bc4952 highlight, #711c3c dark scalloped border; slate stone #414b66 fill, #677598 light, #242a3d dark outline; transparent outside",
+ "sets": [
+  {
+   "set": "carpet_notch",
+   "summary": "plain fill with 8x8 octagon holes: 4 quarter pieces + 2 diagonal pieces, 2x3 cell block x64..95,y0..47",
+   "complete": false,
+   "missing": [
+    "no tile edges/outer corners to border a carpet area",
+    "corner_inner roles for diagonal handled only via unknown pieces"
+   ]
+  },
+  {
+   "set": "stone_notch",
+   "summary": "slate fill with tiny 2x2 holes at shared corner, 4 quarter + 2 diagonal pieces",
+   "complete": false,
+   "missing": [
+    "semantics unverified; no outline-ring variant"
+   ]
+  },
+  {
+   "set": "carpet_red",
+   "summary": "9-slice red carpet + 1-wide strips + single; any size >=2x2 by repeating edges/center (chief seam test)",
+   "complete": false,
+   "missing": [
+    "inner (concave) corners for L-shaped carpets with border"
+   ]
+  },
+  {
+   "set": "stone_floor",
+   "summary": "9-slice slate stone floor with light stone rim + strips + single; any size >=2x2 (chief seam test)",
+   "complete": false,
+   "missing": [
+    "inner (concave) corners with rim",
+    "transition to grass/dirt other than the rim over void",
+    "stone fill variants (cracks)"
+   ]
+  }
+ ],
+ "tiles": [
+  {
+   "id": "mw_carpet.carpet_red.corner_outer_nw",
+   "rect": {
+    "x": 16,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    0
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "corner_outer_nw",
+   "corners": {
+    "NW": "void",
+    "NE": "void",
+    "SE": "carpet",
+    "SW": "void"
+   },
+   "opaque": false,
+   "variant_group": "carpet_red.corner_outer_nw",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#1,0",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.edge_n",
+   "rect": {
+    "x": 32,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    0
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "edge_n",
+   "corners": {
+    "NW": "void",
+    "NE": "void",
+    "SE": "carpet",
+    "SW": "carpet"
+   },
+   "opaque": false,
+   "variant_group": "carpet_red.edge_n",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#2,0",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.corner_outer_ne",
+   "rect": {
+    "x": 48,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    0
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "corner_outer_ne",
+   "corners": {
+    "NW": "void",
+    "NE": "void",
+    "SE": "void",
+    "SW": "carpet"
+   },
+   "opaque": false,
+   "variant_group": "carpet_red.corner_outer_ne",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#3,0",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.edge_w",
+   "rect": {
+    "x": 16,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    1
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "edge_w",
+   "corners": {
+    "NW": "void",
+    "NE": "carpet",
+    "SE": "carpet",
+    "SW": "void"
+   },
+   "opaque": false,
+   "variant_group": "carpet_red.edge_w",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#1,1",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.center",
+   "rect": {
+    "x": 32,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    1
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "center",
+   "corners": {
+    "NW": "carpet",
+    "NE": "carpet",
+    "SE": "carpet",
+    "SW": "carpet"
+   },
+   "opaque": true,
+   "variant_group": "carpet_red.center",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#2,1",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.edge_e",
+   "rect": {
+    "x": 48,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    1
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "edge_e",
+   "corners": {
+    "NW": "carpet",
+    "NE": "void",
+    "SE": "void",
+    "SW": "carpet"
+   },
+   "opaque": false,
+   "variant_group": "carpet_red.edge_e",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#3,1",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.corner_outer_sw",
+   "rect": {
+    "x": 16,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    2
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "corner_outer_sw",
+   "corners": {
+    "NW": "void",
+    "NE": "carpet",
+    "SE": "void",
+    "SW": "void"
+   },
+   "opaque": false,
+   "variant_group": "carpet_red.corner_outer_sw",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#1,2",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.edge_s",
+   "rect": {
+    "x": 32,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    2
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "edge_s",
+   "corners": {
+    "NW": "carpet",
+    "NE": "carpet",
+    "SE": "void",
+    "SW": "void"
+   },
+   "opaque": false,
+   "variant_group": "carpet_red.edge_s",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#2,2",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.corner_outer_se",
+   "rect": {
+    "x": 48,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    2
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "corner_outer_se",
+   "corners": {
+    "NW": "carpet",
+    "NE": "void",
+    "SE": "void",
+    "SW": "void"
+   },
+   "opaque": false,
+   "variant_group": "carpet_red.corner_outer_se",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#3,2",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.strip_v_n",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    0
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "strip_v_n",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "carpet_red.strip_v_n",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#0,0",
+   "notes": "1-wide vertical strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.strip_v_c",
+   "rect": {
+    "x": 0,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    1
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "strip_v_c",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "carpet_red.strip_v_c",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#0,1",
+   "notes": "1-wide vertical strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.strip_v_s",
+   "rect": {
+    "x": 0,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    2
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "strip_v_s",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "carpet_red.strip_v_s",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#0,2",
+   "notes": "1-wide vertical strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.strip_h_w",
+   "rect": {
+    "x": 16,
+    "y": 48,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    3
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "strip_h_w",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "carpet_red.strip_h_w",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#1,3",
+   "notes": "1-tall horizontal strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.strip_h_c",
+   "rect": {
+    "x": 32,
+    "y": 48,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    3
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "strip_h_c",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "carpet_red.strip_h_c",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#2,3",
+   "notes": "1-tall horizontal strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.strip_h_e",
+   "rect": {
+    "x": 48,
+    "y": 48,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    3
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "strip_h_e",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "carpet_red.strip_h_e",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#3,3",
+   "notes": "1-tall horizontal strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_red.single",
+   "rect": {
+    "x": 0,
+    "y": 48,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    3
+   ],
+   "set": "carpet_red",
+   "layer": "ground_overlay",
+   "role": "single",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "carpet_red.single",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#0,3",
+   "notes": "1x1 island",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.corner_outer_nw",
+   "rect": {
+    "x": 16,
+    "y": 64,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    4
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "corner_outer_nw",
+   "corners": {
+    "NW": "void",
+    "NE": "void",
+    "SE": "stone_floor",
+    "SW": "void"
+   },
+   "opaque": false,
+   "variant_group": "stone_floor.corner_outer_nw",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#1,4",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.edge_n",
+   "rect": {
+    "x": 32,
+    "y": 64,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    4
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "edge_n",
+   "corners": {
+    "NW": "void",
+    "NE": "void",
+    "SE": "stone_floor",
+    "SW": "stone_floor"
+   },
+   "opaque": false,
+   "variant_group": "stone_floor.edge_n",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#2,4",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.corner_outer_ne",
+   "rect": {
+    "x": 48,
+    "y": 64,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    4
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "corner_outer_ne",
+   "corners": {
+    "NW": "void",
+    "NE": "void",
+    "SE": "void",
+    "SW": "stone_floor"
+   },
+   "opaque": false,
+   "variant_group": "stone_floor.corner_outer_ne",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#3,4",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.edge_w",
+   "rect": {
+    "x": 16,
+    "y": 80,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    5
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "edge_w",
+   "corners": {
+    "NW": "void",
+    "NE": "stone_floor",
+    "SE": "stone_floor",
+    "SW": "void"
+   },
+   "opaque": false,
+   "variant_group": "stone_floor.edge_w",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#1,5",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.center",
+   "rect": {
+    "x": 32,
+    "y": 80,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    5
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "center",
+   "corners": {
+    "NW": "stone_floor",
+    "NE": "stone_floor",
+    "SE": "stone_floor",
+    "SW": "stone_floor"
+   },
+   "opaque": true,
+   "variant_group": "stone_floor.center",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#2,5",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.edge_e",
+   "rect": {
+    "x": 48,
+    "y": 80,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    5
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "edge_e",
+   "corners": {
+    "NW": "stone_floor",
+    "NE": "void",
+    "SE": "void",
+    "SW": "stone_floor"
+   },
+   "opaque": false,
+   "variant_group": "stone_floor.edge_e",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#3,5",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.corner_outer_sw",
+   "rect": {
+    "x": 16,
+    "y": 96,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    6
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "corner_outer_sw",
+   "corners": {
+    "NW": "void",
+    "NE": "stone_floor",
+    "SE": "void",
+    "SW": "void"
+   },
+   "opaque": false,
+   "variant_group": "stone_floor.corner_outer_sw",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#1,6",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.edge_s",
+   "rect": {
+    "x": 32,
+    "y": 96,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    6
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "edge_s",
+   "corners": {
+    "NW": "stone_floor",
+    "NE": "stone_floor",
+    "SE": "void",
+    "SW": "void"
+   },
+   "opaque": false,
+   "variant_group": "stone_floor.edge_s",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#2,6",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.corner_outer_se",
+   "rect": {
+    "x": 48,
+    "y": 96,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    6
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "corner_outer_se",
+   "corners": {
+    "NW": "stone_floor",
+    "NE": "void",
+    "SE": "void",
+    "SW": "void"
+   },
+   "opaque": false,
+   "variant_group": "stone_floor.corner_outer_se",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#3,6",
+   "notes": "9-slice; edges/center repeat seamlessly (chief seam test 2026-12-05: 7x5 composite, no visible seam)",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.strip_v_n",
+   "rect": {
+    "x": 0,
+    "y": 64,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    4
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "strip_v_n",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "stone_floor.strip_v_n",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#0,4",
+   "notes": "1-wide vertical strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.strip_v_c",
+   "rect": {
+    "x": 0,
+    "y": 80,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    5
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "strip_v_c",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "stone_floor.strip_v_c",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#0,5",
+   "notes": "1-wide vertical strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.strip_v_s",
+   "rect": {
+    "x": 0,
+    "y": 96,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    6
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "strip_v_s",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "stone_floor.strip_v_s",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#0,6",
+   "notes": "1-wide vertical strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.strip_h_w",
+   "rect": {
+    "x": 16,
+    "y": 112,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    1,
+    7
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "strip_h_w",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "stone_floor.strip_h_w",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#1,7",
+   "notes": "1-tall horizontal strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.strip_h_c",
+   "rect": {
+    "x": 32,
+    "y": 112,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    2,
+    7
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "strip_h_c",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "stone_floor.strip_h_c",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#2,7",
+   "notes": "1-tall horizontal strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.strip_h_e",
+   "rect": {
+    "x": 48,
+    "y": 112,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    3,
+    7
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "strip_h_e",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "stone_floor.strip_h_e",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#3,7",
+   "notes": "1-tall horizontal strip; middle repeats",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_floor.single",
+   "rect": {
+    "x": 0,
+    "y": 112,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    0,
+    7
+   ],
+   "set": "stone_floor",
+   "layer": "ground_overlay",
+   "role": "single",
+   "corners": null,
+   "opaque": false,
+   "variant_group": "stone_floor.single",
+   "weight": 1,
+   "anim": null,
+   "evidence": "Docs/Environment/Catalog/evidence/mw_carpet_grid.png#0,7",
+   "notes": "1x1 island",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_notch.corner_inner_se",
+   "rect": {
+    "x": 64,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    4,
+    0
+   ],
+   "set": "carpet_notch",
+   "layer": "ground_overlay",
+   "role": "corner_inner_se",
+   "corners": {
+    "NW": "carpet",
+    "NE": "carpet",
+    "SE": "void",
+    "SW": "carpet"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#4,0",
+   "notes": "opaque carpet fill with one quarter of an 8x8 transparent octagon hole (dark ring + light ring) at its SE corner; the 4 tiles (4,0),(5,0),(4,1),(5,1) form one complete hole centered at (80,16). Hole is transparent: ground shows through.",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_notch.corner_inner_sw",
+   "rect": {
+    "x": 80,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    5,
+    0
+   ],
+   "set": "carpet_notch",
+   "layer": "ground_overlay",
+   "role": "corner_inner_sw",
+   "corners": {
+    "NW": "carpet",
+    "NE": "carpet",
+    "SE": "carpet",
+    "SW": "void"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#5,0",
+   "notes": "opaque carpet fill with one quarter of an 8x8 transparent octagon hole (dark ring + light ring) at its SW corner; the 4 tiles (4,0),(5,0),(4,1),(5,1) form one complete hole centered at (80,16). Hole is transparent: ground shows through.",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_notch.corner_inner_ne",
+   "rect": {
+    "x": 64,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    4,
+    1
+   ],
+   "set": "carpet_notch",
+   "layer": "ground_overlay",
+   "role": "corner_inner_ne",
+   "corners": {
+    "NW": "carpet",
+    "NE": "void",
+    "SE": "carpet",
+    "SW": "carpet"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#4,1",
+   "notes": "opaque carpet fill with one quarter of an 8x8 transparent octagon hole (dark ring + light ring) at its NE corner; the 4 tiles (4,0),(5,0),(4,1),(5,1) form one complete hole centered at (80,16). Hole is transparent: ground shows through.",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_notch.corner_inner_nw",
+   "rect": {
+    "x": 80,
+    "y": 16,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    5,
+    1
+   ],
+   "set": "carpet_notch",
+   "layer": "ground_overlay",
+   "role": "corner_inner_nw",
+   "corners": {
+    "NW": "void",
+    "NE": "carpet",
+    "SE": "carpet",
+    "SW": "carpet"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#5,1",
+   "notes": "opaque carpet fill with one quarter of an 8x8 transparent octagon hole (dark ring + light ring) at its NW corner; the 4 tiles (4,0),(5,0),(4,1),(5,1) form one complete hole centered at (80,16). Hole is transparent: ground shows through.",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_notch.corner_diag_nwse",
+   "rect": {
+    "x": 64,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    4,
+    2
+   ],
+   "set": "carpet_notch",
+   "layer": "ground_overlay",
+   "role": "corner_diag_nwse",
+   "corners": {
+    "NW": "void",
+    "NE": "carpet",
+    "SE": "void",
+    "SW": "carpet"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#4,2",
+   "notes": "DIAGONAL case: notch quarter at NW (small 4x4 transparent) AND at SE (bottom). Needs two opposite hole corners; schema has no diagonal role. Together with (5,2) forms 2 half-holes at x64,y32 / x96,y32 / x80,y48.",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.carpet_notch.corner_diag_nesw",
+   "rect": {
+    "x": 80,
+    "y": 32,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    5,
+    2
+   ],
+   "set": "carpet_notch",
+   "layer": "ground_overlay",
+   "role": "corner_diag_nesw",
+   "corners": {
+    "NW": "carpet",
+    "NE": "void",
+    "SE": "carpet",
+    "SW": "void"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#5,2",
+   "notes": "DIAGONAL case: notch at NE (4x4 transparent) and SW.",
+   "verified": true
+  },
+  {
+   "id": "mw_carpet.stone_notch.corner_inner_se",
+   "rect": {
+    "x": 64,
+    "y": 64,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    4,
+    4
+   ],
+   "set": "stone_notch",
+   "layer": "ground_overlay",
+   "role": "corner_inner_se",
+   "corners": {
+    "NW": "stone_floor",
+    "NE": "stone_floor",
+    "SE": "void",
+    "SW": "stone_floor"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#4,4",
+   "notes": "slate fill with a 2x2 transparent pixel hole at the SE corner surrounded by ragged light-stone ornament; 4 tiles (4,4),(5,4),(4,5),(5,5) meet at (80,80). Pixel corners confirm, but the ornament style (no dark outline ring) does not match the island rim, so use as inner-corner is UNCERTAIN (verified:false).",
+   "verified": false
+  },
+  {
+   "id": "mw_carpet.stone_notch.corner_inner_sw",
+   "rect": {
+    "x": 80,
+    "y": 64,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    5,
+    4
+   ],
+   "set": "stone_notch",
+   "layer": "ground_overlay",
+   "role": "corner_inner_sw",
+   "corners": {
+    "NW": "stone_floor",
+    "NE": "stone_floor",
+    "SE": "stone_floor",
+    "SW": "void"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#5,4",
+   "notes": "slate fill with a 2x2 transparent pixel hole at the SW corner surrounded by ragged light-stone ornament; 4 tiles (4,4),(5,4),(4,5),(5,5) meet at (80,80). Pixel corners confirm, but the ornament style (no dark outline ring) does not match the island rim, so use as inner-corner is UNCERTAIN (verified:false).",
+   "verified": false
+  },
+  {
+   "id": "mw_carpet.stone_notch.corner_inner_ne",
+   "rect": {
+    "x": 64,
+    "y": 80,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    4,
+    5
+   ],
+   "set": "stone_notch",
+   "layer": "ground_overlay",
+   "role": "corner_inner_ne",
+   "corners": {
+    "NW": "stone_floor",
+    "NE": "void",
+    "SE": "stone_floor",
+    "SW": "stone_floor"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#4,5",
+   "notes": "slate fill with a 2x2 transparent pixel hole at the NE corner surrounded by ragged light-stone ornament; 4 tiles (4,4),(5,4),(4,5),(5,5) meet at (80,80). Pixel corners confirm, but the ornament style (no dark outline ring) does not match the island rim, so use as inner-corner is UNCERTAIN (verified:false).",
+   "verified": false
+  },
+  {
+   "id": "mw_carpet.stone_notch.corner_inner_nw",
+   "rect": {
+    "x": 80,
+    "y": 80,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    5,
+    5
+   ],
+   "set": "stone_notch",
+   "layer": "ground_overlay",
+   "role": "corner_inner_nw",
+   "corners": {
+    "NW": "void",
+    "NE": "stone_floor",
+    "SE": "stone_floor",
+    "SW": "stone_floor"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#5,5",
+   "notes": "slate fill with a 2x2 transparent pixel hole at the NW corner surrounded by ragged light-stone ornament; 4 tiles (4,4),(5,4),(4,5),(5,5) meet at (80,80). Pixel corners confirm, but the ornament style (no dark outline ring) does not match the island rim, so use as inner-corner is UNCERTAIN (verified:false).",
+   "verified": false
+  },
+  {
+   "id": "mw_carpet.stone_notch.corner_diag_nwse",
+   "rect": {
+    "x": 64,
+    "y": 96,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    4,
+    6
+   ],
+   "set": "stone_notch",
+   "layer": "ground_overlay",
+   "role": "corner_diag_nwse",
+   "corners": {
+    "NW": "void",
+    "NE": "stone_floor",
+    "SE": "void",
+    "SW": "stone_floor"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#4,6",
+   "notes": "diagonal: ornament/transparent px at NW (x64,y96) and SE (x79,y111).",
+   "verified": false
+  },
+  {
+   "id": "mw_carpet.stone_notch.corner_diag_nesw",
+   "rect": {
+    "x": 80,
+    "y": 96,
+    "w": 16,
+    "h": 16
+   },
+   "cell": [
+    5,
+    6
+   ],
+   "set": "stone_notch",
+   "layer": "ground_overlay",
+   "role": "corner_diag_nesw",
+   "corners": {
+    "NW": "stone_floor",
+    "NE": "void",
+    "SE": "stone_floor",
+    "SW": "void"
+   },
+   "opaque": false,
+   "anim": null,
+   "evidence": "mw_carpet_grid.png#5,6",
+   "notes": "diagonal: transparent px at NE (x95,y96) and SW.",
+   "verified": false
+  }
+ ]
+}

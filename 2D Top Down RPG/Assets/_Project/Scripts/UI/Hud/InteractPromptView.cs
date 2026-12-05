@@ -19,6 +19,8 @@ namespace EmberWick.Roguelite.UI
         [SerializeField] private float _bobSpeed = 4f;
         [SerializeField] private float _fadeDuration = 0.12f;
         [SerializeField] private float _popScale = 0.7f;
+        [Tooltip("Bubble width = label preferred width (at full font size) + this padding, never below the authored width.")]
+        [SerializeField] private float _horizontalPadding = 8f;
 
         private Camera _camera;
         private RectTransform _canvasRect;
@@ -27,6 +29,7 @@ namespace EmberWick.Roguelite.UI
         private bool _visible;
         private string _lastText;
         private Tween _tween;
+        private float _minWidth = -1f;
 
         private void Awake()
         {
@@ -55,6 +58,7 @@ namespace EmberWick.Roguelite.UI
                 {
                     _lastText = text;
                     _label.text = text;
+                    FitBubble(text);
                 }
                 bool wasVisible = _visible;
                 _visible = true;
@@ -74,6 +78,19 @@ namespace EmberWick.Roguelite.UI
                 _tween?.Kill();
                 _tween = _group.DOFade(0f, _fadeDuration).SetUpdate(true);
             }
+        }
+
+        // Grow the bubble to the text so long prompts ("[E] Zindana İn") are never shrunk to an unreadable size or ellipsized.
+        private void FitBubble(string text)
+        {
+            if (_bubble == null || _label == null) return;
+            if (_minWidth < 0f) _minWidth = _bubble.sizeDelta.x;
+            float size = _label.enableAutoSizing ? _label.fontSizeMax : _label.fontSize;
+            float saved = _label.fontSize;
+            _label.fontSize = size;
+            float width = _label.GetPreferredValues(text, float.PositiveInfinity, _bubble.sizeDelta.y).x + _horizontalPadding;
+            _label.fontSize = saved;
+            _bubble.sizeDelta = new Vector2(Mathf.Max(_minWidth, Mathf.Ceil(width)), _bubble.sizeDelta.y);
         }
 
         private void LateUpdate()

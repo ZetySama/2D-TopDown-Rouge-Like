@@ -94,10 +94,7 @@ namespace EmberWick.Roguelite.EditorTools
             list.Add(Crop(MwObjects, PropArt("prop_bench"), 48, 16, 32, 16, PivotBottom));
             list.Add(Crop(MwObjects, PropArt("prop_table"), 160, 0, 32, 16, PivotBottom));
 
-            // Ruin masonry (MysticWoods walls.png): pillar = body + cap, wall segments, well frame.
-            list.Add(Crop(MwWalls, PropArt("prop_pillar_body"), 72, 64, 16, 32, PivotBottom));
-            list.Add(Crop(MwWalls, PropArt("prop_pillar_body_s"), 72, 64, 16, 16, PivotBottom));
-            list.Add(Crop(MwWalls, PropArt("prop_pillar_cap"), 72, 8, 16, 24, PivotBottom));
+            // Ruin masonry (MysticWoods walls.png): wall segments and well frame. Pillars, gate and piers are composed in ComposeStone.
             list.Add(Crop(MwWalls, PropArt("prop_ruinwall"), 16, 56, 48, 40, PivotBottom));
             list.Add(Crop(MwWalls, PropArt("prop_ruinwall_end"), 0, 56, 16, 40, PivotBottom));
             list.Add(Crop(MwWalls, PropArt("prop_frame"), 16, 8, 48, 40, PivotBottom));
@@ -144,6 +141,7 @@ namespace EmberWick.Roguelite.EditorTools
                 if (WriteCrop(tex, pixelCache[c.Source], c)) written.Add(c.Output);
             }
             foreach (KeyValuePair<string, Texture2D> pair in textures) if (pair.Value != null) Object.DestroyImmediate(pair.Value);
+            ComposeStone(crops, written);
 
             AssetDatabase.Refresh();
             for (int i = 0; i < crops.Count; i++) ImportPixel(crops[i].Output, crops[i].Pivot, crops[i].Ppu, written.Contains(crops[i].Output));
@@ -155,7 +153,9 @@ namespace EmberWick.Roguelite.EditorTools
         {
             string[] obsolete =
             {
-                PropArtDir + "/door_locked.png", PropArtDir + "/door_open.png", PropArtDir + "/prop_rock_s.png", PropArtDir + "/prop_rock_l.png"
+                PropArtDir + "/door_locked.png", PropArtDir + "/door_open.png", PropArtDir + "/prop_rock_s.png", PropArtDir + "/prop_rock_l.png",
+                // Detached pillar cap/body crops (cap had the black door-slot, outlines were cut): replaced by the composed prop_pillar.
+                PropArtDir + "/prop_pillar_body.png", PropArtDir + "/prop_pillar_body_s.png", PropArtDir + "/prop_pillar_cap.png"
             };
             for (int i = 0; i < obsolete.Length; i++)
                 if (File.Exists(ArtIO.ToAbsolute(obsolete[i]))) AssetDatabase.DeleteAsset(obsolete[i]);
