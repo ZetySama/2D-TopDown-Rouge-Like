@@ -101,11 +101,15 @@ namespace EmberWick.Roguelite.EditorTools
             var flowGo = new GameObject("GameFlow");
             var save = flowGo.AddComponent<SaveService>();
             Set(save, "_config", metaConfig);
+            var input = flowGo.AddComponent<InputService>();
+            var inputActions = AssetDatabase.LoadAssetAtPath<InputActionAsset>(InputActionsPath);
+            Set(input, "_actions", inputActions);
             ScreenTransition transition = BuildTransition(flowGo.transform);
             var flow = flowGo.AddComponent<GameFlowController>();
             Set(flow, "_save", save);
             Set(flow, "_config", metaConfig);
             Set(flow, "_transition", transition);
+            Set(flow, "_input", input);
             Set(flow, "_autoStart", true);
             Set(flowGo.AddComponent<FeelSettingsBinder>(), "_feel", feel);
             flowGo.AddComponent<AudioSettingsBinder>();
@@ -155,6 +159,7 @@ namespace EmberWick.Roguelite.EditorTools
             module.move = FindUiReference("Navigate");
             module.submit = FindUiReference("Submit");
             module.cancel = FindUiReference("Cancel");
+            module.deselectOnBackgroundClick = false;
         }
 
         private static InputActionReference FindUiReference(string actionName)

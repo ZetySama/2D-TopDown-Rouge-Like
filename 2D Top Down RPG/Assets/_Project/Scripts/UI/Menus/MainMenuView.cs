@@ -117,6 +117,7 @@ namespace EmberWick.Roguelite.UI
         }
 
         protected override GameObject FirstSelected() => _play != null ? _play.gameObject : null;
+        protected override bool CanRecoverFocus() => _foreground != null && _foreground.interactable;
 
         /// <summary>Hides title and buttons but keeps the animated backdrop (a sub-screen is open on top).</summary>
         public void EnterSubScreen()

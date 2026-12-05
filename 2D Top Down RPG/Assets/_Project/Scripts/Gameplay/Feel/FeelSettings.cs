@@ -81,6 +81,26 @@ namespace EmberWick.Roguelite.Gameplay
         [SerializeField] private float _ghostLifetime = 0.25f;
         [SerializeField] private Color _ghostColor = new Color(1f, 0.6f, 0.3f, 0.5f);
 
+        [Header("Gamepad haptics (low/high motor + seconds)")]
+        [SerializeField] private float _rumbleHitLow = 0.12f;
+        [SerializeField] private float _rumbleHitHigh = 0.25f;
+        [SerializeField] private float _rumbleHitDuration = 0.06f;
+        [SerializeField] private float _rumbleHeavyLow = 0.35f;
+        [SerializeField] private float _rumbleHeavyHigh = 0.55f;
+        [SerializeField] private float _rumbleHeavyDuration = 0.11f;
+        [SerializeField] private float _rumbleCritLow = 0.28f;
+        [SerializeField] private float _rumbleCritHigh = 0.65f;
+        [SerializeField] private float _rumbleCritDuration = 0.09f;
+        [SerializeField] private float _rumbleKillLow = 0.30f;
+        [SerializeField] private float _rumbleKillHigh = 0.45f;
+        [SerializeField] private float _rumbleKillDuration = 0.09f;
+        [SerializeField] private float _rumbleHurtLow = 0.65f;
+        [SerializeField] private float _rumbleHurtHigh = 0.45f;
+        [SerializeField] private float _rumbleHurtDuration = 0.18f;
+        [SerializeField] private float _rumbleDashLow = 0.08f;
+        [SerializeField] private float _rumbleDashHigh = 0.20f;
+        [SerializeField] private float _rumbleDashDuration = 0.05f;
+
         [Header("Accessibility (runtime)")]
         [SerializeField, Range(0f, 1f)] private float _screenShake = 1f;
         [SerializeField, Range(0f, 1f)] private float _flashes = 1f;
@@ -150,6 +170,26 @@ namespace EmberWick.Roguelite.Gameplay
         public float GhostInterval => _ghostInterval;
         public float GhostLifetime => _ghostLifetime;
         public Color GhostColor => _ghostColor;
+
+        // Gamepad haptics
+        public float RumbleHitLow => _rumbleHitLow;
+        public float RumbleHitHigh => _rumbleHitHigh;
+        public float RumbleHitDuration => _rumbleHitDuration;
+        public float RumbleHeavyLow => _rumbleHeavyLow;
+        public float RumbleHeavyHigh => _rumbleHeavyHigh;
+        public float RumbleHeavyDuration => _rumbleHeavyDuration;
+        public float RumbleCritLow => _rumbleCritLow;
+        public float RumbleCritHigh => _rumbleCritHigh;
+        public float RumbleCritDuration => _rumbleCritDuration;
+        public float RumbleKillLow => _rumbleKillLow;
+        public float RumbleKillHigh => _rumbleKillHigh;
+        public float RumbleKillDuration => _rumbleKillDuration;
+        public float RumbleHurtLow => _rumbleHurtLow;
+        public float RumbleHurtHigh => _rumbleHurtHigh;
+        public float RumbleHurtDuration => _rumbleHurtDuration;
+        public float RumbleDashLow => _rumbleDashLow;
+        public float RumbleDashHigh => _rumbleDashHigh;
+        public float RumbleDashDuration => _rumbleDashDuration;
 
         // Accessibility (runtime-settable, clamped)
         public float ScreenShakeMultiplier { get => _screenShake; set => _screenShake = Mathf.Clamp01(value); }

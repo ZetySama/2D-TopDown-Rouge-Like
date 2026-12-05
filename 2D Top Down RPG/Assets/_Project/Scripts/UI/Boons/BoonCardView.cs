@@ -78,6 +78,7 @@ namespace EmberWick.Roguelite.UI
         private bool _interactiveVisual;
         private bool _glowLoops;
         private float _glowPeak;
+        private IInputService _input;
 
         /// <summary>Raised when the player confirms this card (click or Submit).</summary>
         public event Action<BoonCardView> Picked;
@@ -250,6 +251,10 @@ namespace EmberWick.Roguelite.UI
 
         private Vector3 ComputeTilt()
         {
+            if (_input == null) Services.TryGet(out _input);
+            if (_input != null && _input.LastUsedGamepad)
+                return new Vector3(0f, 0f, Mathf.Sin(Time.unscaledTime * _swaySpeed + _phase) * _swayAmplitude);
+
             Vector2 n = Vector2.zero;
             Mouse mouse = Mouse.current;
             if (mouse != null && RectTransformUtility.ScreenPointToLocalPointInRectangle(_rect, mouse.position.ReadValue(), null, out Vector2 local))

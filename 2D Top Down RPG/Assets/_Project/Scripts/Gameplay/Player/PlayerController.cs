@@ -136,7 +136,7 @@ namespace EmberWick.Roguelite.Gameplay
             _fsm.Tick(dt);
             _moveInput = Vector2.ClampMagnitude(_input.Move, 1f);
             bool hasMove = _moveInput.sqrMagnitude > MoveInputEpsilon;
-            _aim = _aimProvider.Evaluate(_input, _body.position, hasMove ? _moveInput : Vector2.zero);
+            _aim = _aimProvider.Evaluate(_input, _body.position, hasMove ? _moveInput : Vector2.zero, dt);
             if (_weapon != null) _weapon.SetAim(_aim);
 
             if (_input.PrimaryHeld) _buffer.Record(CmdAttack, now);

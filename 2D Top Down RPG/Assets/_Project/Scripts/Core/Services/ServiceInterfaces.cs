@@ -45,8 +45,11 @@ namespace EmberWick.Roguelite.Core
         /// <summary>Right stick vector; zero when not used.</summary>
         Vector2 AimStick { get; }
         bool LastUsedGamepad { get; }
+        GamepadGlyphStyle ActiveGamepadStyle { get; }
         bool PrimaryHeld { get; }
         bool SecondaryHeld { get; }
+        /// <summary>True when a full-screen gameplay overlay (e.g. Altar) owns UI focus and Pause must not open over it.</summary>
+        bool IsModalOpen { get; }
 
         event Action PrimaryPressed;
         event Action PrimaryReleased;
@@ -56,9 +59,17 @@ namespace EmberWick.Roguelite.Core
         event Action AbilityPressed;
         event Action InteractPressed;
         event Action PausePressed;
+        /// <summary>Raised when the active input device family switches between gamepad (true) and keyboard/mouse (false).</summary>
+        event Action<bool> InputDeviceChanged;
+        /// <summary>Raised after bindings are rebound or reset so prompts refresh immediately.</summary>
+        event Action BindingsChanged;
 
         void SetGameplayEnabled(bool enabled);
         void SetUIEnabled(bool enabled);
+        void SetModalOpen(bool open);
+        /// <summary>Returns a short button label (e.g. "E", "Y", "Üçgen", "Esc", "B") for the action on the active device.</summary>
+        string GetBindingLabel(string actionName, bool uiMap = false);
+        void NotifyBindingsChanged();
     }
 
     /// <summary>Camera feedback (Cinemachine impulse, zoom punch). Intensities are pre-multiplied by accessibility settings inside the service.</summary>

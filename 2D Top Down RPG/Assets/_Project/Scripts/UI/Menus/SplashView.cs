@@ -152,8 +152,9 @@ namespace EmberWick.Roguelite.UI
             DOTween.Kill(this);
         }
 
-        private void Update()
+        protected override void Update()
         {
+            base.Update();
             if (!_playing || Time.unscaledTime - _playStart < _inputGrace) return;
             if (AnyPressedThisFrame()) Skip();
         }
@@ -165,7 +166,11 @@ namespace EmberWick.Roguelite.UI
             Mouse mouse = Mouse.current;
             if (mouse != null && (mouse.leftButton.wasPressedThisFrame || mouse.rightButton.wasPressedThisFrame)) return true;
             Gamepad pad = Gamepad.current;
-            return pad != null && (pad.buttonSouth.wasPressedThisFrame || pad.buttonEast.wasPressedThisFrame || pad.startButton.wasPressedThisFrame);
+            return pad != null && (pad.buttonSouth.wasPressedThisFrame || pad.buttonEast.wasPressedThisFrame
+                || pad.buttonWest.wasPressedThisFrame || pad.buttonNorth.wasPressedThisFrame
+                || pad.startButton.wasPressedThisFrame || pad.selectButton.wasPressedThisFrame
+                || pad.leftShoulder.wasPressedThisFrame || pad.rightShoulder.wasPressedThisFrame
+                || pad.leftTrigger.wasPressedThisFrame || pad.rightTrigger.wasPressedThisFrame);
         }
 
         /// <summary>Ends the splash right now.</summary>

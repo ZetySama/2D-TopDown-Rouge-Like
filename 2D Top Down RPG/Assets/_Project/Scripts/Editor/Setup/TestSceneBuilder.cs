@@ -651,6 +651,7 @@ namespace EmberWick.Roguelite.EditorTools
             module.move = FindUiReference("Navigate");
             module.submit = FindUiReference("Submit");
             module.cancel = FindUiReference("Cancel");
+            module.deselectOnBackgroundClick = false;
         }
 
         private static InputActionReference FindUiReference(string actionName)

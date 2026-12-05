@@ -3,6 +3,7 @@ using EmberWick.Roguelite.Core;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 namespace EmberWick.Roguelite.UI
@@ -59,6 +60,8 @@ namespace EmberWick.Roguelite.UI
         private bool _locked;
         private int _count;
         private int _pendingIndex;
+        private int _rerollsLeft;
+        private IInputService _input;
 
         public bool IsOpen => _open;
 
@@ -138,11 +141,11 @@ namespace EmberWick.Roguelite.UI
             }
 
             bool rerollVisible = e.RerollsLeft > 0 && _reroll != null;
+            _rerollsLeft = e.RerollsLeft;
             if (_reroll != null)
             {
                 _reroll.gameObject.SetActive(rerollVisible);
-                if (rerollVisible && _rerollLabel != null)
-                    _rerollLabel.text = Loc.Get(BoonUiText.KeyReroll) + " (" + e.RerollsLeft + ")";
+                UpdateRerollLabel();
             }
             SetupNavigation(n, rerollVisible);
 
@@ -155,8 +158,45 @@ namespace EmberWick.Roguelite.UI
             if (!_open) return;
             _locked = false;
             _group.interactable = true;
+            SelectDefaultCard();
+        }
+
+        private void Update()
+        {
+            if (!_open || _locked) return;
+            if (_input == null) Services.TryGet(out _input);
+            EventSystem es = EventSystem.current;
+            if (es != null && _count > 0)
+            {
+                GameObject sel = es.currentSelectedGameObject;
+                if (sel == null || !sel.activeInHierarchy)
+                    SelectDefaultCard();
+            }
+            Gamepad pad = Gamepad.current;
+            if (pad != null && pad.buttonNorth.wasPressedThisFrame && _reroll != null && _reroll.gameObject.activeSelf && _reroll.interactable)
+                OnRerollClicked();
+        }
+
+        private void SelectDefaultCard()
+        {
             EventSystem es = EventSystem.current;
             if (es != null && _count > 0) es.SetSelectedGameObject(_cards[_count / 2].gameObject);
+        }
+
+        private void UpdateRerollLabel()
+        {
+            if (_rerollLabel == null || _rerollsLeft <= 0) return;
+            if (_input == null) Services.TryGet(out _input);
+            string baseLabel = Loc.Get(BoonUiText.KeyReroll) + " (" + _rerollsLeft + ")";
+            if (_input != null && _input.LastUsedGamepad)
+            {
+                string glyph = InputGlyphLogic.FormatControlPath("<Gamepad>/buttonNorth", _input.ActiveGamepadStyle, Loc.Current);
+                _rerollLabel.text = baseLabel + " [" + glyph + "]";
+            }
+            else
+            {
+                _rerollLabel.text = baseLabel;
+            }
         }
 
         private void SetupNavigation(int n, bool rerollVisible)

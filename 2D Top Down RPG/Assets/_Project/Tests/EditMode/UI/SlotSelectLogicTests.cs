@@ -110,5 +110,15 @@ namespace EmberWick.Roguelite.Tests.UI
         {
             Assert.IsTrue(SlotSelectLogic.TryNormalizeName(new string('ğ', SlotSelectLogic.NameMaxLength), out _));
         }
+
+        [Test]
+        public void DefaultProfileName_FormatsAndRespectsMaxLength()
+        {
+            Assert.AreEqual("Gezgin 01", SlotSelectLogic.DefaultProfileName(0, "Gezgin {0}"));
+            Assert.AreEqual("Wanderer 10", SlotSelectLogic.DefaultProfileName(9, "Wanderer {0}"));
+            string longName = SlotSelectLogic.DefaultProfileName(0, "VeryLongProfilePrefixName {0}");
+            Assert.LessOrEqual(longName.Length, SlotSelectLogic.NameMaxLength);
+            Assert.IsTrue(SlotSelectLogic.TryNormalizeName(longName, out _));
+        }
     }
 }

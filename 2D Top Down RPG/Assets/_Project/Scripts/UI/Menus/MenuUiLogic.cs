@@ -22,8 +22,8 @@ namespace EmberWick.Roguelite.UI
             }
         }
 
-        public static bool CanOpen(bool menuOpen, bool timePaused, GameStateId state, bool dialogueOpen)
-            => !menuOpen && !timePaused && !dialogueOpen && !IsBlockedState(state);
+        public static bool CanOpen(bool menuOpen, bool timePaused, GameStateId state, bool dialogueOpen, bool modalOpen = false)
+            => !menuOpen && !timePaused && !dialogueOpen && !modalOpen && !IsBlockedState(state);
     }
 
     /// <summary>Count-up animation values and summary formatting for the death screen.</summary>

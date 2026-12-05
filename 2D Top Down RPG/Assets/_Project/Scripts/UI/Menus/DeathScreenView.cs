@@ -184,8 +184,21 @@ namespace EmberWick.Roguelite.UI
             _returnGroup.alpha = 1f;
             _returnGroup.interactable = true;
             _returnGroup.blocksRaycasts = true;
+            SelectReturn();
+        }
+
+        private void Update()
+        {
+            if (!_active || _returnGroup == null || !_returnGroup.interactable) return;
             EventSystem es = EventSystem.current;
-            if (es != null) es.SetSelectedGameObject(_returnButton.gameObject);
+            if (es != null && es.currentSelectedGameObject != _returnButton.gameObject)
+                SelectReturn();
+        }
+
+        private void SelectReturn()
+        {
+            EventSystem es = EventSystem.current;
+            if (es != null && _returnButton != null) es.SetSelectedGameObject(_returnButton.gameObject);
         }
 
         private void SetRow(int index, string labelKey, string value)

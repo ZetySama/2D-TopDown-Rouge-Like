@@ -45,6 +45,7 @@ namespace EmberWick.Roguelite.Tests.UI
             Assert.IsFalse(PauseGate.CanOpen(false, false, GameStateId.Combat, true), "dialogue open");
             Assert.IsFalse(PauseGate.CanOpen(false, false, GameStateId.Death, false));
             Assert.IsFalse(PauseGate.CanOpen(false, false, GameStateId.MainMenu, false));
+            Assert.IsFalse(PauseGate.CanOpen(false, false, GameStateId.Hub, false, true), "modal overlay open");
         }
 
         [Test]

@@ -18,10 +18,13 @@ namespace EmberWick.Roguelite.Gameplay
         [SerializeField] private Collider2D _trigger;
         [SerializeField, Min(0f)] private float _riseDuration = 0.6f;
         [SerializeField, Min(0f)] private float _riseDistance = 0.6f;
+        [SerializeField] private Vector3 _promptOffset = new Vector3(0f, 0.9f, 0f);
 
         private IInputService _input;
         private Tween _rise;
+        private int _inside;
         private bool _inRange;
+        private bool _promptShown;
         private bool _collectable;
         private RewardType _type;
         private int _amount;
@@ -42,7 +45,9 @@ namespace EmberWick.Roguelite.Gameplay
             _input = null;
             _rise?.Kill();
             _rise = null;
+            _inside = 0;
             _inRange = false;
+            SetPromptVisible(false);
         }
 
         /// <summary>Appears at <paramref name="position"/> and becomes collectable once risen.</summary>
@@ -52,7 +57,9 @@ namespace EmberWick.Roguelite.Gameplay
             _amount = amount;
             _nodeId = nodeId;
             _collectable = false;
+            _inside = 0;
             _inRange = false;
+            SetPromptVisible(false);
             transform.position = position;
             gameObject.SetActive(true);
             if (_trigger != null) _trigger.enabled = true;
@@ -75,19 +82,45 @@ namespace EmberWick.Roguelite.Gameplay
         public void Hide()
         {
             _collectable = false;
+            SetPromptVisible(false);
             gameObject.SetActive(false);
         }
 
-        private void MarkCollectable() => _collectable = true;
+        private void MarkCollectable()
+        {
+            _collectable = true;
+            if (_inRange) SetPromptVisible(true);
+        }
 
         private void OnTriggerEnter2D(Collider2D other)
         {
-            if (other.gameObject.layer == GameLayers.Player) _inRange = true;
+            if (other.gameObject.layer != GameLayers.Player) return;
+            _inside++;
+            _inRange = true;
+            if (_collectable) SetPromptVisible(true);
         }
 
         private void OnTriggerExit2D(Collider2D other)
         {
-            if (other.gameObject.layer == GameLayers.Player) _inRange = false;
+            if (other.gameObject.layer != GameLayers.Player || _inside == 0) return;
+            _inside--;
+            if (_inside == 0)
+            {
+                _inRange = false;
+                SetPromptVisible(false);
+            }
+        }
+
+        private void SetPromptVisible(bool visible)
+        {
+            if (_promptShown == visible) return;
+            _promptShown = visible;
+            EventBus<InteractPromptEvent>.Raise(new InteractPromptEvent
+            {
+                Visible = visible,
+                Text = string.Empty,
+                WorldPosition = transform.position + _promptOffset
+            });
         }
 
         private void OnInteract()

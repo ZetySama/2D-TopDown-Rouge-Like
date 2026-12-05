@@ -3,6 +3,7 @@ using DG.Tweening;
 using EmberWick.Roguelite.Core;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 namespace EmberWick.Roguelite.UI
 {
@@ -21,6 +22,9 @@ namespace EmberWick.Roguelite.UI
         [SerializeField, HideInInspector] private bool _built;
 
         private Tween _fade;
+        private GameObject _lastCheckedSelection;
+        private Selectable _lastCheckedSelectable;
+        private IInputService _inputService;
 
         /// <summary>Raised when the player asks to go back (Cancel / Back button). The owner decides what to do.</summary>
         public event Action BackRequested;
@@ -73,6 +77,36 @@ namespace EmberWick.Roguelite.UI
 
         /// <summary>Object that gets selection when the screen opens.</summary>
         protected virtual GameObject FirstSelected() => null;
+
+        /// <summary>False when a sub-screen owns focus on top of this screen.</summary>
+        protected virtual bool CanRecoverFocus() => true;
+
+        /// <summary>True when the player last interacted with a gamepad.</summary>
+        protected bool IsGamepadActive()
+        {
+            if (_inputService == null) Services.TryGet(out _inputService);
+            return _inputService != null && _inputService.LastUsedGamepad;
+        }
+
+        protected virtual void Update()
+        {
+            if (!IsOpen || _group == null || !_group.interactable || !CanRecoverFocus()) return;
+            EventSystem es = EventSystem.current;
+            if (es == null) return;
+            GameObject sel = es.currentSelectedGameObject;
+            if (sel != _lastCheckedSelection)
+            {
+                _lastCheckedSelection = sel;
+                _lastCheckedSelectable = sel != null ? sel.GetComponent<Selectable>() : null;
+            }
+            bool lost = sel == null || !sel.activeInHierarchy
+                        || (_lastCheckedSelectable != null && !_lastCheckedSelectable.IsInteractable());
+            if (lost)
+            {
+                GameObject fallback = FirstSelected();
+                if (fallback != null && fallback.activeInHierarchy) MainMenuUiKit.Select(fallback);
+            }
+        }
 
         public void Show()
         {

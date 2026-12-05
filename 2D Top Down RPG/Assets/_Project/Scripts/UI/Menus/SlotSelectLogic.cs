@@ -48,6 +48,14 @@ namespace EmberWick.Roguelite.UI
         /// <summary>"SLOT 03" style label from a zero-based slot index.</summary>
         public static string FormatSlotNumber(int index) => (index + 1).ToString("00", CultureInfo.InvariantCulture);
 
+        /// <summary>Default profile name for gamepad quick-create ("Gezgin 01" / "Wanderer 01").</summary>
+        public static string DefaultProfileName(int slotIndex, string format)
+        {
+            string number = FormatSlotNumber(slotIndex);
+            string raw = string.IsNullOrEmpty(format) ? "Slot " + number : string.Format(CultureInfo.InvariantCulture, format, number);
+            return raw.Length > NameMaxLength ? raw.Substring(0, NameMaxLength) : raw;
+        }
+
         /// <summary>True when the typed text confirms deletion: trimmed, case-insensitive, dotted/dotless I tolerant ("SİL", "sil", "SIL").</summary>
         public static bool IsDeleteConfirmed(string input)
         {

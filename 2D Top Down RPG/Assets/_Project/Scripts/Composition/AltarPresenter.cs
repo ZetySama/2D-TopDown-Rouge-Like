@@ -78,7 +78,9 @@ namespace EmberWick.Roguelite.Composition
         private void SetGameplayInput(bool enabled)
         {
             if (_input == null) Services.TryGet(out _input);
-            _input?.SetGameplayEnabled(enabled);
+            if (_input == null) return;
+            _input.SetGameplayEnabled(enabled);
+            _input.SetModalOpen(!enabled);
         }
     }
 }

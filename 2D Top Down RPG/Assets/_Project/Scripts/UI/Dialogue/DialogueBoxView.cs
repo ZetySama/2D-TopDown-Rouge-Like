@@ -61,12 +61,15 @@ namespace EmberWick.Roguelite.UI
         {
             EventBus<DialogueLineEvent>.Subscribe(OnLine);
             EventBus<DialogueClosedEvent>.Subscribe(OnClosed);
+            AttachInput();
+            RefreshSkipHint();
         }
 
         private void OnDisable()
         {
             EventBus<DialogueLineEvent>.Unsubscribe(OnLine);
             EventBus<DialogueClosedEvent>.Unsubscribe(OnClosed);
+            DetachInput();
             _fade?.Kill(); _slide?.Kill();
             _fade = _slide = null;
             _open = false;
@@ -74,8 +77,35 @@ namespace EmberWick.Roguelite.UI
             SetInputLocked(false);
         }
 
+        private void AttachInput()
+        {
+            if (_input != null || !Services.TryGet(out _input)) return;
+            _input.InputDeviceChanged += OnDeviceChanged;
+            _input.BindingsChanged += RefreshSkipHint;
+        }
+
+        private void DetachInput()
+        {
+            if (_input == null) return;
+            _input.InputDeviceChanged -= OnDeviceChanged;
+            _input.BindingsChanged -= RefreshSkipHint;
+            _input = null;
+        }
+
+        private void OnDeviceChanged(bool _) => RefreshSkipHint();
+
+        private void RefreshSkipHint()
+        {
+            if (_skipHint == null) return;
+            string raw = Loc.Get(MenuUiText.DialogueSkip);
+            string glyph = _input != null ? _input.GetBindingLabel("Cancel", true) : string.Empty;
+            _skipHint.SetText(InputGlyphLogic.FormatSkipHint(raw, glyph));
+        }
+
         private void OnLine(DialogueLineEvent evt)
         {
+            AttachInput();
+            RefreshSkipHint();
             bool wasOpen = _open;
             _open = true;
             _speaker.SetText(evt.Speaker ?? string.Empty);

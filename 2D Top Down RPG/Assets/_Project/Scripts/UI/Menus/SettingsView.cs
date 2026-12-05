@@ -253,6 +253,8 @@ namespace EmberWick.Roguelite.UI
             {
                 int index = i;
                 _sliders[i].onValueChanged.AddListener(v => OnSliderChanged(index, v));
+                if (_sliders[i].GetComponent<MainMenuSliderHandleFx>() == null)
+                    _sliders[i].gameObject.AddComponent<MainMenuSliderHandleFx>();
             }
             for (int i = 0; i < ToggleCount; i++)
             {
@@ -292,8 +294,22 @@ namespace EmberWick.Roguelite.UI
         {
             Services.TryGet(out _settings);
             _dirty = false;
+            _device = IsGamepadActive() ? 1 : 0;
             SelectTab(_activeTab);
             RefreshAll();
+        }
+
+        protected override void Update()
+        {
+            base.Update();
+            if (!IsOpen || _rebindOp != null || _rebindDelay != null) return;
+            Gamepad pad = Gamepad.current;
+            if (pad == null) return;
+            int delta = pad.rightShoulder.wasPressedThisFrame ? 1 : pad.leftShoulder.wasPressedThisFrame ? -1 : 0;
+            if (delta == 0) return;
+            SelectTab(SettingsLogic.Wrap(_activeTab, delta, TabCount));
+            MainMenuUiKit.PlaySfx(SfxId.UiHover);
+            MainMenuUiKit.Select(_tabButtons[_activeTab].gameObject);
         }
 
         protected override void OnHiding()
@@ -461,18 +477,21 @@ namespace EmberWick.Roguelite.UI
                     InputAction action = actions[a];
                     var bindings = action.bindings;
                     string composite = null;
+                    int schemeMatches = 0;
                     for (int b = 0; b < bindings.Count; b++)
                     {
                         InputBinding binding = bindings[b];
                         if (binding.isComposite) { composite = binding.name; continue; }
                         if (!binding.isPartOfComposite) composite = null;
                         if (!InScheme(in binding, scheme)) continue;
+                        schemeMatches++;
                         ControlRow row = GetControlRow(used++);
                         row.Action = action;
                         row.BindingIndex = b;
                         row.Locked = !binding.isPartOfComposite && action.expectedControlType == "Vector2";
                         string label = Loc.Get(SettingsLogic.ActionLabelKey(action.name));
                         if (binding.isPartOfComposite) label += " - " + composite + " " + Loc.Get(SettingsLogic.PartLabelKey(binding.name));
+                        else if (schemeMatches > 1) label += " (" + schemeMatches + ")";
                         row.Label.text = label;
                         PaintRow(row);
                     }
@@ -483,7 +502,14 @@ namespace EmberWick.Roguelite.UI
 
         private void PaintRow(ControlRow row)
         {
-            string display = row.Action.GetBindingDisplayString(row.BindingIndex, InputBinding.DisplayStringOptions.DontIncludeInteractions);
+            string display = null;
+            if (_device == 1 && row.Action != null && row.BindingIndex >= 0 && row.BindingIndex < row.Action.bindings.Count)
+            {
+                GamepadGlyphStyle style = Services.TryGet(out IInputService input) ? input.ActiveGamepadStyle : GamepadGlyphStyle.Xbox;
+                display = InputGlyphLogic.FormatControlPath(row.Action.bindings[row.BindingIndex].effectivePath, style, Loc.Current);
+            }
+            if (string.IsNullOrEmpty(display))
+                display = row.Action.GetBindingDisplayString(row.BindingIndex, InputBinding.DisplayStringOptions.DontIncludeInteractions);
             row.Value.text = string.IsNullOrEmpty(display) ? Loc.Get("settings.controls.unbound") : display;
             row.Rebind.interactable = !row.Locked;
             row.RebindLabel.text = Loc.Get(row.Locked ? "settings.controls.locked" : "settings.controls.rebind");
@@ -527,7 +553,7 @@ namespace EmberWick.Roguelite.UI
         {
             if (_rebindOp != null || _rebindDelay != null || row.Locked || row.Action == null) return;
             _rebindRow = row;
-            row.Value.text = Loc.Get("settings.controls.listening");
+            row.Value.text = Loc.Get(_device == 1 ? "settings.controls.listening_pad" : "settings.controls.listening");
             Group.interactable = false;
             // Wait so the key / button that activated the button is released before listening.
             _rebindDelay = DOVirtual.DelayedCall(RebindStartDelay, StartRebindOperation, true);
@@ -550,7 +576,12 @@ namespace EmberWick.Roguelite.UI
                 .WithControlsExcluding("<Keyboard>/anyKey")
                 .WithCancelingThrough(pad ? "<Gamepad>/select" : "<Keyboard>/escape")
                 .OnMatchWaitForAnother(RebindWaitForAnother);
-            if (pad) op.WithControlsHavingToMatchPath("<Gamepad>");
+            if (pad)
+            {
+                op.WithControlsHavingToMatchPath("<Gamepad>")
+                    .WithControlsExcluding("<Gamepad>/leftStick")
+                    .WithControlsExcluding("<Gamepad>/rightStick");
+            }
             else op.WithControlsHavingToMatchPath("<Keyboard>").WithControlsHavingToMatchPath("<Mouse>");
             _rebindOp = op.OnComplete(OnRebindComplete).OnCancel(OnRebindCancel).Start();
         }
@@ -607,6 +638,7 @@ namespace EmberWick.Roguelite.UI
             if (asset == null) return;
             PlayerPrefs.SetString(SettingsKeys.InputBindingsPrefs, asset.SaveBindingOverridesAsJson());
             PlayerPrefs.Save();
+            if (Services.TryGet(out IInputService input)) input.NotifyBindingsChanged();
         }
     }
 }

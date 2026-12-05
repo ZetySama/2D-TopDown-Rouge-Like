@@ -1,6 +1,7 @@
 using System.IO;
 using EmberWick.Roguelite.Core;
 using UnityEngine;
+using UnityEngine.InputSystem.UI;
 
 namespace EmberWick.Roguelite.Gameplay
 {
@@ -19,6 +20,7 @@ namespace EmberWick.Roguelite.Gameplay
         [SerializeField] private SaveService _save;
         [SerializeField] private MetaConfig _config;
         [SerializeField] private ScreenTransition _transition;
+        [SerializeField] private InputService _input;
         [SerializeField] private bool _autoStart = true;
 
         private readonly RunTally _tally = new RunTally();
@@ -58,7 +60,22 @@ namespace EmberWick.Roguelite.Gameplay
             Services.Register<ISettingsService>(_settings);
             Services.Register<IMetaProgressionService>(_meta);
             Services.Register<IGameFlow>(this);
+            EnsurePersistentInput();
             SettingsApplier.ApplyAll(_settings);
+        }
+
+        private void EnsurePersistentInput()
+        {
+            InputSystemUIInputModule uiModule = GetComponentInChildren<InputSystemUIInputModule>(true);
+            if (uiModule != null) uiModule.deselectOnBackgroundClick = false;
+            if (_input == null) _input = GetComponentInChildren<InputService>(true);
+            if (_input == null && uiModule != null && uiModule.actionsAsset != null)
+            {
+                _input = gameObject.AddComponent<InputService>();
+                _input.Initialize(uiModule.actionsAsset);
+            }
+            if (_input != null && !Services.Has<IInputService>())
+                Services.Register<IInputService>(_input);
         }
 
         private void OnEnable()
@@ -100,6 +117,7 @@ namespace EmberWick.Roguelite.Gameplay
             Services.Unregister<ISettingsService>(_settings);
             Services.Unregister<IMetaProgressionService>(_meta);
             Services.Unregister<IGameFlow>(this);
+            if (_input != null) Services.Unregister<IInputService>(_input);
         }
 
         private void Start()
@@ -192,6 +210,12 @@ namespace EmberWick.Roguelite.Gameplay
         {
             if (saveFirst) _save.SaveActive();
             _summaryPending = false;
+            if (_input != null)
+            {
+                _input.SetModalOpen(false);
+                _input.SetGameplayEnabled(true);
+                _input.SetUIEnabled(true);
+            }
             await _loader.LoadAsync(scene, () => _machine.ChangeState(state));
         }
 

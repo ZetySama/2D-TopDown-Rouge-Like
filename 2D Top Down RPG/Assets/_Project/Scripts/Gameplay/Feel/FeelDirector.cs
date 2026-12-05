@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using EmberWick.Roguelite.Core;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 namespace EmberWick.Roguelite.Gameplay
 {
@@ -16,10 +17,14 @@ namespace EmberWick.Roguelite.Gameplay
         [SerializeField] private DashAfterImage _dashAfterImage;
 
         private readonly Dictionary<GameObject, SpriteFlash> _flashCache = new Dictionary<GameObject, SpriteFlash>(32);
+        private readonly GamepadHapticsLogic _haptics = new GamepadHapticsLogic();
         private DamageNumberSpawner _spawner;
         private ITimeService _time;
         private IPoolService _pool;
         private ICameraFxService _camera;
+        private IInputService _input;
+        private float _appliedLow;
+        private float _appliedHigh;
         private bool _prewarmed;
 
         private void Awake()
@@ -45,6 +50,25 @@ namespace EmberWick.Roguelite.Gameplay
             EventBus<PlayerDashedEvent>.Unsubscribe(OnPlayerDashed);
             EventBus<PlayerHealthChangedEvent>.Unsubscribe(OnPlayerHealthChanged);
             EventBus<RoomClearedEvent>.Unsubscribe(OnRoomCleared);
+            StopRumbleHardware();
+        }
+
+        private void OnApplicationPause(bool paused)
+        {
+            if (paused) StopRumbleHardware();
+        }
+
+        private void OnApplicationQuit() => StopRumbleHardware();
+
+        private void Update()
+        {
+            if (!_haptics.IsActive && _appliedLow <= 0f && _appliedHigh <= 0f) return;
+            if (_input == null) Services.TryGet(out _input);
+            if (_time == null) Services.TryGet(out _time);
+            bool allow = _input != null && _input.LastUsedGamepad && (_time == null || !_time.IsPaused);
+            float scale = _settings != null ? _settings.ScreenShakeMultiplier : 1f;
+            _haptics.Tick(Time.unscaledDeltaTime, allow, scale, out float low, out float high);
+            ApplyRumbleHardware(low, high);
         }
 
         /// <summary>Called by the wave system (Phase 2) when the final enemy of a room dies.</summary>
@@ -59,6 +83,7 @@ namespace EmberWick.Roguelite.Gameplay
             if (_time == null) Services.TryGet(out _time);
             if (_pool == null) Services.TryGet(out _pool);
             if (_camera == null) Services.TryGet(out _camera);
+            if (_input == null) Services.TryGet(out _input);
             if (!_prewarmed && _pool != null) { _spawner.Prewarm(_pool); _prewarmed = true; }
         }
 
@@ -81,6 +106,15 @@ namespace EmberWick.Roguelite.Gameplay
                 float shake = playerHit ? _settings.ShakePlayerHurt : heavy ? _settings.ShakeHeavy : crit ? _settings.ShakeCrit : _settings.ShakeHit;
                 _camera?.Shake(shake, info.Direction);
                 if (crit && !playerHit) _camera?.ZoomPunch(_settings.CritZoomAmount, _settings.CritZoomDuration);
+
+                if (playerHit)
+                    _haptics.Pulse(_settings.RumbleHurtLow, _settings.RumbleHurtHigh, _settings.RumbleHurtDuration);
+                else if (heavy)
+                    _haptics.Pulse(_settings.RumbleHeavyLow, _settings.RumbleHeavyHigh, _settings.RumbleHeavyDuration);
+                else if (crit)
+                    _haptics.Pulse(_settings.RumbleCritLow, _settings.RumbleCritHigh, _settings.RumbleCritDuration);
+                else
+                    _haptics.Pulse(_settings.RumbleHitLow, _settings.RumbleHitHigh, _settings.RumbleHitDuration);
             }
 
             SpriteFlash flash = GetFlash(evt.Target);
@@ -111,18 +145,38 @@ namespace EmberWick.Roguelite.Gameplay
             if (evt.Team == Team.Player) return;
             ResolveServices();
             _time?.RequestHitstop(FeelMath.HitstopSeconds(_settings.HitstopKillMs, 1f));
+            _haptics.Pulse(_settings.RumbleKillLow, _settings.RumbleKillHigh, _settings.RumbleKillDuration);
             if (evt.Entity != null) _flashCache.Remove(evt.Entity);
         }
 
         private void OnPlayerDashed(PlayerDashedEvent evt)
         {
             if (_dashAfterImage != null) _dashAfterImage.Begin(evt.Player, evt.Duration);
+            if (_settings != null) _haptics.Pulse(_settings.RumbleDashLow, _settings.RumbleDashHigh, _settings.RumbleDashDuration);
         }
 
         private void OnPlayerHealthChanged(PlayerHealthChangedEvent evt)
         {
             if (_screenFeedback == null || evt.Max <= 0f) return;
             _screenFeedback.SetLowHealth(evt.Current > 0f && evt.Current / evt.Max < _settings.LowHealthThreshold);
+        }
+
+        private void ApplyRumbleHardware(float low, float high)
+        {
+            if (Mathf.Approximately(low, _appliedLow) && Mathf.Approximately(high, _appliedHigh)) return;
+            _appliedLow = low;
+            _appliedHigh = high;
+            Gamepad pad = Gamepad.current;
+            if (pad != null) pad.SetMotorSpeeds(low, high);
+        }
+
+        private void StopRumbleHardware()
+        {
+            _haptics.Stop();
+            _appliedLow = 0f;
+            _appliedHigh = 0f;
+            Gamepad pad = Gamepad.current;
+            if (pad != null) pad.SetMotorSpeeds(0f, 0f);
         }
 
         private SpriteFlash GetFlash(GameObject target)

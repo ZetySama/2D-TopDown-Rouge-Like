@@ -124,6 +124,45 @@ namespace EmberWick.Roguelite.UI
                 _lastLevels[_entries[i].Id ?? string.Empty] = _entries[i].Level;
             }
             for (int i = _entries.Length; i < _rows.Count; i++) _rows[i].gameObject.SetActive(false);
+            SetupNavigation();
+            if (IsOpen) EnsureValidSelection();
+        }
+
+        private void SetupNavigation()
+        {
+            Selectable first = null;
+            Selectable prev = null;
+            for (int i = 0; i < _entries.Length; i++)
+            {
+                Button buy = _rows[i].Buy;
+                if (buy == null || !buy.interactable) continue;
+                if (first == null) first = buy;
+                if (prev != null)
+                {
+                    Navigation prevNav = prev.navigation;
+                    prevNav.selectOnDown = buy;
+                    prev.navigation = prevNav;
+                }
+                buy.navigation = new Navigation { mode = Navigation.Mode.Explicit, selectOnUp = prev, selectOnDown = _close };
+                prev = buy;
+            }
+            if (first != null && _close != null)
+            {
+                Navigation firstNav = first.navigation;
+                firstNav.selectOnUp = _close;
+                first.navigation = firstNav;
+                _close.navigation = new Navigation { mode = Navigation.Mode.Explicit, selectOnUp = prev, selectOnDown = first };
+            }
+        }
+
+        private void EnsureValidSelection()
+        {
+            UnityEngine.EventSystems.EventSystem es = UnityEngine.EventSystems.EventSystem.current;
+            if (es == null) return;
+            GameObject current = es.currentSelectedGameObject;
+            Selectable sel = current != null ? current.GetComponent<Selectable>() : null;
+            if (current != null && current.activeInHierarchy && sel != null && sel.IsInteractable()) return;
+            MainMenuUiKit.Select(FirstSelected());
         }
 
         /// <summary>Sets the balances shown in the header (also updated from CurrencyChangedEvent).</summary>
@@ -158,7 +197,13 @@ namespace EmberWick.Roguelite.UI
 
         protected override GameObject FirstSelected()
         {
-            if (_entries.Length > 0 && _focusRow < _entries.Length) return _rows[_focusRow].Buy.gameObject;
+            if (_entries.Length > 0)
+            {
+                if (_focusRow >= 0 && _focusRow < _entries.Length && _rows[_focusRow].Buy.interactable)
+                    return _rows[_focusRow].Buy.gameObject;
+                for (int i = 0; i < _entries.Length; i++)
+                    if (_rows[i].Buy.interactable) return _rows[i].Buy.gameObject;
+            }
             return _close != null ? _close.gameObject : null;
         }
     }

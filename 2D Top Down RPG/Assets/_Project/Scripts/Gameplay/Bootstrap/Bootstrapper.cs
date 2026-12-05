@@ -48,7 +48,12 @@ namespace EmberWick.Roguelite.Gameplay
             else Debug.LogError("Bootstrapper: TimeService reference is missing.", this);
             if (_pool != null) Services.Register<IPoolService>(_pool);
             else Debug.LogError("Bootstrapper: PoolService reference is missing.", this);
-            if (_input != null) Services.Register<IInputService>(_input);
+            // Boot-owned persistent InputService wins (keeps LastUsedGamepad and live rebindings across scenes).
+            if (Services.Has<IInputService>())
+            {
+                if (_input != null) _input.enabled = false;
+            }
+            else if (_input != null) Services.Register<IInputService>(_input);
             else Debug.LogError("Bootstrapper: InputService reference is missing.", this);
 
             // A real AudioService (Boot scene or this scene's Audio root) wins; Silent only fills the gap.

@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using EmberWick.Roguelite.Core;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 namespace EmberWick.Roguelite.UI
@@ -57,6 +59,8 @@ namespace EmberWick.Roguelite.UI
         [SerializeField] private Button _deleteConfirm;
         [SerializeField] private Button _deleteCancel;
 
+        private const float DeleteHoldSeconds = 1.0f;
+
         private readonly Dictionary<string, Sprite> _iconMap = new Dictionary<string, Sprite>();
         private Func<string, Sprite> _resolver;
         private ISaveService _save;
@@ -65,6 +69,10 @@ namespace EmberWick.Roguelite.UI
         private int _targetSlot;
         private int _lastRowFocus;
         private SlotSummary _targetSummary;
+        private TMP_Text _deleteConfirmLabel;
+        private float _deleteHoldTimer;
+        private int _deleteHoldShownPercent = -1;
+        private int _ignoreBackUntilFrame = -1;
 
         // ---- Build ----------------------------------------------------------------------
 
@@ -196,6 +204,7 @@ namespace EmberWick.Roguelite.UI
             _deleteCancel.onClick.AddListener(CloseModal);
             _deleteInput.onValueChanged.AddListener(OnDeleteInputChanged);
             _deleteInput.onSubmit.AddListener(OnDeleteSubmit);
+            _deleteConfirmLabel = _deleteConfirm != null ? _deleteConfirm.GetComponentInChildren<TMP_Text>() : null;
         }
 
         protected override void OnUnwire()
@@ -248,8 +257,61 @@ namespace EmberWick.Roguelite.UI
 
         protected override GameObject FirstSelected()
         {
-            if (_save == null || _rows.Length == 0) return _back.gameObject;
+            switch (_modal)
+            {
+                case Modal.Action: return _actionContinue != null ? _actionContinue.gameObject : null;
+                case Modal.Name: return IsGamepadActive() ? _nameConfirm.gameObject : _nameInput.gameObject;
+                case Modal.Delete: return IsGamepadActive() ? _deleteCancel.gameObject : _deleteInput.gameObject;
+            }
+            if (_save == null || _rows.Length == 0 || ActiveRowCount() == 0) return _back.gameObject;
             return _rows[Mathf.Clamp(_lastRowFocus, 0, ActiveRowCount() - 1)].gameObject;
+        }
+
+        protected override void Update()
+        {
+            base.Update();
+            if (!IsOpen || _modal == Modal.None) return;
+
+            Gamepad pad = Gamepad.current;
+            bool inputFocused = (_nameInput != null && _nameInput.isFocused) || (_deleteInput != null && _deleteInput.isFocused);
+            if (inputFocused && pad != null && pad.buttonEast.wasPressedThisFrame)
+            {
+                _ignoreBackUntilFrame = Time.frameCount + 1;
+                CloseModal();
+                return;
+            }
+
+            if (_modal == Modal.Delete && IsGamepadActive() && !SlotSelectLogic.IsDeleteConfirmed(_deleteInput.text))
+                UpdateGamepadDeleteHold(pad);
+        }
+
+        private void UpdateGamepadDeleteHold(Gamepad pad)
+        {
+            EventSystem es = EventSystem.current;
+            bool holding = pad != null && pad.buttonSouth.isPressed
+                           && es != null && _deleteConfirm != null
+                           && es.currentSelectedGameObject == _deleteConfirm.gameObject;
+            if (!holding)
+            {
+                if (_deleteHoldTimer > 0f || _deleteHoldShownPercent >= 0) ResetDeleteHoldLabel();
+                return;
+            }
+
+            _deleteHoldTimer += Time.unscaledDeltaTime;
+            int pct = Mathf.Clamp(Mathf.RoundToInt((_deleteHoldTimer / DeleteHoldSeconds) * 100f), 0, 100);
+            if (pct != _deleteHoldShownPercent && _deleteConfirmLabel != null)
+            {
+                _deleteHoldShownPercent = pct;
+                _deleteConfirmLabel.text = Loc.Get("slot.delete") + " %" + pct;
+            }
+            if (_deleteHoldTimer >= DeleteHoldSeconds) ExecuteDelete();
+        }
+
+        private void ResetDeleteHoldLabel()
+        {
+            _deleteHoldTimer = 0f;
+            _deleteHoldShownPercent = -1;
+            if (_deleteConfirmLabel != null) _deleteConfirmLabel.text = Loc.Get("slot.delete");
         }
 
         private int ActiveRowCount() => _save == null ? 0 : Mathf.Min(_save.SlotCount, _rows.Length);
@@ -290,19 +352,38 @@ namespace EmberWick.Roguelite.UI
         {
             _nameMode = mode;
             _nameTitle.GetComponent<MainMenuLocalizedText>().SetKey(mode == NameMode.NewGame ? "slot.new_title" : "slot.rename_title");
+            bool pad = IsGamepadActive();
+            if (mode == NameMode.NewGame && string.IsNullOrEmpty(preset) && pad)
+                preset = SlotSelectLogic.DefaultProfileName(_targetSlot, Loc.Get("slot.default_name_fmt"));
             _nameInput.SetTextWithoutNotify(preset);
             _nameError.gameObject.SetActive(false);
-            ShowModal(Modal.Name, _nameInput.gameObject);
-            _nameInput.ActivateInputField();
+            if (pad)
+            {
+                ShowModal(Modal.Name, _nameConfirm.gameObject);
+            }
+            else
+            {
+                ShowModal(Modal.Name, _nameInput.gameObject);
+                _nameInput.ActivateInputField();
+            }
         }
 
         private void OpenDelete()
         {
             _deleteSlotLabel.text = string.IsNullOrEmpty(_targetSummary.ProfileName) ? SlotSelectLogic.FormatSlotNumber(_targetSlot) : _targetSummary.ProfileName;
             _deleteInput.SetTextWithoutNotify(string.Empty);
-            _deleteConfirm.interactable = false;
-            ShowModal(Modal.Delete, _deleteInput.gameObject);
-            _deleteInput.ActivateInputField();
+            ResetDeleteHoldLabel();
+            bool pad = IsGamepadActive();
+            _deleteConfirm.interactable = pad;
+            if (pad)
+            {
+                ShowModal(Modal.Delete, _deleteCancel.gameObject);
+            }
+            else
+            {
+                ShowModal(Modal.Delete, _deleteInput.gameObject);
+                _deleteInput.ActivateInputField();
+            }
         }
 
         private void ShowModal(Modal modal, GameObject focus)
@@ -328,6 +409,7 @@ namespace EmberWick.Roguelite.UI
         private void CloseModalImmediate()
         {
             _modal = Modal.None;
+            ResetDeleteHoldLabel();
             _modalRoot.SetActive(false);
             _listGroup.interactable = true;
             _back.interactable = true;
@@ -335,6 +417,7 @@ namespace EmberWick.Roguelite.UI
 
         protected override void HandleBack()
         {
+            if (Time.frameCount <= _ignoreBackUntilFrame) return;
             if (_modal != Modal.None) CloseModal();
             else RaiseBack();
         }
@@ -382,14 +465,26 @@ namespace EmberWick.Roguelite.UI
             EventBus<NavigationRequestEvent>.Raise(new NavigationRequestEvent { Target = GameStateId.Hub });
         }
 
-        private void OnDeleteInputChanged(string value) => _deleteConfirm.interactable = SlotSelectLogic.IsDeleteConfirmed(value);
+        private void OnDeleteInputChanged(string value) => _deleteConfirm.interactable = IsGamepadActive() || SlotSelectLogic.IsDeleteConfirmed(value);
 
         private void OnDeleteSubmit(string value) => OnDeleteConfirm();
 
         private void OnDeleteConfirm()
         {
             if (_save == null || _modal != Modal.Delete) return;
-            if (!SlotSelectLogic.IsDeleteConfirmed(_deleteInput.text)) { MainMenuUiKit.PlaySfx(SfxId.UiError); return; }
+            if (!SlotSelectLogic.IsDeleteConfirmed(_deleteInput.text))
+            {
+                // On gamepad, deletion requires holding the button (UpdateGamepadDeleteHold); a quick tap is ignored safely.
+                if (!IsGamepadActive()) MainMenuUiKit.PlaySfx(SfxId.UiError);
+                return;
+            }
+            ExecuteDelete();
+        }
+
+        private void ExecuteDelete()
+        {
+            if (_save == null || _modal != Modal.Delete) return;
+            ResetDeleteHoldLabel();
             if (!_save.DeleteSlot(_targetSlot)) { Fail(); return; }
             CloseModal();
             Refresh();

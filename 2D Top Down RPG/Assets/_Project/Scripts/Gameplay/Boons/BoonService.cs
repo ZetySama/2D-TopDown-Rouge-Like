@@ -32,9 +32,11 @@ namespace EmberWick.Roguelite.Gameplay
         private RunRandomStreams _fallbackStreams;
         private BoonCardData[] _cards;
         private ITimeService _time;
+        private IInputService _input;
         private bool _open;
         private bool _pausePending;
         private bool _paused;
+        private bool _inputLocked;
         private float _pauseAt;
         private int _rerollsLeft;
         private int _offersMade;
@@ -97,6 +99,7 @@ namespace EmberWick.Roguelite.Gameplay
             Generate();
             if (_entries.Count == 0) { _open = false; return; }
             Raise();
+            SetInputLocked(true);
             if (_time == null) Services.TryGet(out _time);
             if (_time != null)
             {
@@ -173,8 +176,19 @@ namespace EmberWick.Roguelite.Gameplay
             _open = false;
             _pausePending = false;
             _offeredIds.Clear();
+            SetInputLocked(false);
             if (_paused && _time != null) _time.SetPaused(false);
             _paused = false;
+        }
+
+        private void SetInputLocked(bool locked)
+        {
+            if (_inputLocked == locked) return;
+            if (_input == null && !Services.TryGet(out _input)) return;
+            _inputLocked = locked;
+            _input.SetGameplayEnabled(!locked);
+            _input.SetModalOpen(locked);
+            if (locked) _input.SetUIEnabled(true);
         }
     }
 }

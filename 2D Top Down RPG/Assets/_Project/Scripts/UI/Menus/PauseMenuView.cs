@@ -112,16 +112,23 @@ namespace EmberWick.Roguelite.UI
                 return;
             }
             bool timePaused = Services.TryGet<ITimeService>(out var time) && time.IsPaused;
-            if (PauseGate.CanOpen(_open, timePaused, _state, _dialogueOpen)) Open();
+            bool modalOpen = _input != null && _input.IsModalOpen;
+            if (PauseGate.CanOpen(_open, timePaused, _state, _dialogueOpen, modalOpen)) Open();
         }
 
         private void Update()
         {
             if (!_open) return;
+            EventSystem es = EventSystem.current;
+            if (es != null)
+            {
+                GameObject sel = es.currentSelectedGameObject;
+                if (sel == null || !sel.activeInHierarchy)
+                    Select(_confirmOpen ? _confirmNo : _resume);
+            }
             Gamepad pad = Gamepad.current;
             if (pad != null && pad.buttonEast.wasPressedThisFrame)
             {
-                BoonUiAudio.Play(SfxId.UiBack);
                 if (_confirmOpen) CloseConfirm(); else Close();
             }
         }
@@ -144,6 +151,8 @@ namespace EmberWick.Roguelite.UI
             _confirmNoLabel.SetText(Loc.Get(MenuUiText.PauseNo));
             _settings.interactable = false;
             _runInfo.interactable = false;
+            SetMainButtonsInteractable(true);
+            SetupNavigation();
 
             if (Services.TryGet<ITimeService>(out var time)) time.SetPaused(true);
             if (_input != null)
@@ -203,6 +212,7 @@ namespace EmberWick.Roguelite.UI
         private void OpenConfirm()
         {
             _confirmOpen = true;
+            SetMainButtonsInteractable(false);
             _confirmPanel.SetActive(true);
             Select(_confirmNo);
             BoonUiAudio.Play(SfxId.UiClick);
@@ -213,8 +223,36 @@ namespace EmberWick.Roguelite.UI
             if (!_confirmOpen) return;
             _confirmOpen = false;
             _confirmPanel.SetActive(false);
+            SetMainButtonsInteractable(true);
             Select(_mainMenu);
             BoonUiAudio.Play(SfxId.UiBack);
+        }
+
+        private void SetMainButtonsInteractable(bool value)
+        {
+            if (_resume != null) _resume.interactable = value;
+            if (_mainMenu != null) _mainMenu.interactable = value;
+            if (_quit != null) _quit.interactable = value;
+        }
+
+        private void SetupNavigation()
+        {
+            if (_resume != null && _mainMenu != null && _quit != null)
+            {
+                var rNav = new Navigation { mode = Navigation.Mode.Explicit, selectOnUp = _quit, selectOnDown = _mainMenu };
+                var mNav = new Navigation { mode = Navigation.Mode.Explicit, selectOnUp = _resume, selectOnDown = _quit };
+                var qNav = new Navigation { mode = Navigation.Mode.Explicit, selectOnUp = _mainMenu, selectOnDown = _resume };
+                _resume.navigation = rNav;
+                _mainMenu.navigation = mNav;
+                _quit.navigation = qNav;
+            }
+            if (_confirmYes != null && _confirmNo != null)
+            {
+                var yesNav = new Navigation { mode = Navigation.Mode.Explicit, selectOnLeft = _confirmNo, selectOnRight = _confirmNo };
+                var noNav = new Navigation { mode = Navigation.Mode.Explicit, selectOnLeft = _confirmYes, selectOnRight = _confirmYes };
+                _confirmYes.navigation = yesNav;
+                _confirmNo.navigation = noNav;
+            }
         }
 
         private void OnConfirmYes()

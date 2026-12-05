@@ -25,8 +25,10 @@ namespace EmberWick.Roguelite.UI
         private Camera _camera;
         private RectTransform _canvasRect;
         private Canvas _canvas;
+        private IInputService _input;
         private Vector3 _world;
         private bool _visible;
+        private string _rawText;
         private string _lastText;
         private Tween _tween;
         private float _minWidth = -1f;
@@ -38,28 +40,47 @@ namespace EmberWick.Roguelite.UI
             _group.alpha = 0f;
         }
 
-        private void OnEnable() => EventBus<InteractPromptEvent>.Subscribe(OnPrompt);
+        private void OnEnable()
+        {
+            EventBus<InteractPromptEvent>.Subscribe(OnPrompt);
+            AttachInput();
+        }
 
         private void OnDisable()
         {
             EventBus<InteractPromptEvent>.Unsubscribe(OnPrompt);
+            DetachInput();
             _tween?.Kill();
             _tween = null;
             _visible = false;
         }
+
+        private void AttachInput()
+        {
+            if (_input != null || !Services.TryGet(out _input)) return;
+            _input.InputDeviceChanged += OnDeviceOrBindingsChanged;
+            _input.BindingsChanged += OnBindingsChanged;
+        }
+
+        private void DetachInput()
+        {
+            if (_input == null) return;
+            _input.InputDeviceChanged -= OnDeviceOrBindingsChanged;
+            _input.BindingsChanged -= OnBindingsChanged;
+            _input = null;
+        }
+
+        private void OnDeviceOrBindingsChanged(bool _) => RefreshDisplayedText();
+        private void OnBindingsChanged() => RefreshDisplayedText();
 
         private void OnPrompt(InteractPromptEvent e)
         {
             _world = e.WorldPosition;
             if (e.Visible)
             {
-                string text = string.IsNullOrEmpty(e.Text) ? Loc.Get("hud.interact") : e.Text;
-                if (!string.Equals(text, _lastText))
-                {
-                    _lastText = text;
-                    _label.text = text;
-                    FitBubble(text);
-                }
+                AttachInput();
+                _rawText = string.IsNullOrEmpty(e.Text) ? Loc.Get("hud.interact") : e.Text;
+                RefreshDisplayedText();
                 bool wasVisible = _visible;
                 _visible = true;
                 UpdatePosition();
@@ -77,6 +98,19 @@ namespace EmberWick.Roguelite.UI
                 _visible = false;
                 _tween?.Kill();
                 _tween = _group.DOFade(0f, _fadeDuration).SetUpdate(true);
+            }
+        }
+
+        private void RefreshDisplayedText()
+        {
+            if (string.IsNullOrEmpty(_rawText)) return;
+            string glyph = _input != null ? _input.GetBindingLabel("Interact") : string.Empty;
+            string text = InputGlyphLogic.FormatInteractPrompt(_rawText, glyph);
+            if (!string.Equals(text, _lastText))
+            {
+                _lastText = text;
+                _label.text = text;
+                FitBubble(text);
             }
         }
 
