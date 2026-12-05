@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c214ea8245f9684db580ff9c8b30431, type: 3}
+  m_Name: Weapon_Staff
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.WeaponDefinition
+  _id: staff
+  _displayNameKey: weapon.staff.name
+  _icon: {fileID: -5940781818166149764, guid: bb0eaff838fe9dc4bade7679a0de5402, type: 3}
+  _heldSprite: {fileID: -5940781818166149764, guid: bb0eaff838fe9dc4bade7679a0de5402, type: 3}
+  _behaviour: 2
+  _baseDamage: 12
+  _combo:
+  - _damageMultiplier: 1
+    _windup: 0.1
+    _activeTime: 0.02
+    _recovery: 0.48
+    _hitboxRadius: 0.1
+    _hitboxOffset: 0
+    _arcAngle: 360
+    _knockback: 0.4
+    _lungeDistance: 0
+    _hitstopScale: 0.8
+    _isHeavy: 0
+    _swingArcDegrees: 0
+    _cameraShake: 0
+  _special:
+    _damageMultiplier: 3.75
+    _windup: 0.15
+    _activeTime: 0.05
+    _recovery: 0.3
+    _hitboxRadius: 0.1
+    _hitboxOffset: 0
+    _arcAngle: 360
+    _knockback: 2.5
+    _lungeDistance: 0
+    _hitstopScale: 1.2
+    _isHeavy: 1
+    _swingArcDegrees: 0
+    _cameraShake: 0
+  _specialCooldown: 4
+  _comboResetTime: 0.35
+  _slashVfxPrefab: {fileID: 0}
+  _hitVfxPrefab: {fileID: 0}
+  _vfxLifetime: 0.4
+  _ranged:
+    _projectileSpeed: 12
+    _projectileRange: 9
+    _primaryMaxHits: 1
+    _primaryBounces: 2
+    _muzzleOffset: 0.6
+    _chargedSpeed: 26
+    _chargedRange: 14
+    _chargedMaxHits: 3
+    _chargeTime: 1
+    _chargeHold: 0.8
+    _chargeMoveMultiplier: 0.7
+    _minChargeFraction: 0.3
+    _chargeGlowColor: {r: 1, g: 0.95, b: 0.5, a: 1}
+    _chargeGlowSpeed: 8
+    _blastRadius: 2.5
+    _blastDelay: 0.7
+    _blastCastDistance: 5
+    _telegraphColor: {r: 0.62, g: 0.35, b: 1, a: 0.6}
+  _projectilePrefab: {fileID: 135786145017146479, guid: c5f30845a0c7d8547875b62e68569d5c, type: 3}
+  _chargedProjectilePrefab: {fileID: 0}
+  _telegraphPrefab: {fileID: 5682611341294223150, guid: f9b7a0bd260b7c14586f97d9ae42da65, type: 3}
+  _blastVfxPrefab: {fileID: 714596735767422075, guid: d81afe67c82999f46a00a1c1ed693fda, type: 3}

@@ -1,0 +1,498 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 764f24814433f5b479f5a47b88ed84df, type: 3}
+  m_Name: AudioCatalog
+  m_EditorClassIdentifier: EmberWick.Audio::EmberWick.Roguelite.Audio.AudioCatalog
+  _sfx:
+  - Id: 400
+    Clips:
+    - {fileID: 8300000, guid: b641126e9a9c9c241a060377754e35f6, type: 3}
+    - {fileID: 8300000, guid: b83c37a898136c54d819ab367fd1a124, type: 3}
+    - {fileID: 8300000, guid: 7a056d468231fc749ae11aa75a3d2156, type: 3}
+    Bus: 1
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 401
+    Clips:
+    - {fileID: 8300000, guid: 20a6a079f89dd4343a2257002631f1d6, type: 3}
+    - {fileID: 8300000, guid: eb41edf43ec9f354a8c81e8411424155, type: 3}
+    - {fileID: 8300000, guid: 83ff35f9539247d49b78bad2fdecef07, type: 3}
+    Bus: 1
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 402
+    Clips:
+    - {fileID: 8300000, guid: 3608393ad1539e541899b525ce426fc2, type: 3}
+    - {fileID: 8300000, guid: 0d814b27f3433924ab59c913b5133527, type: 3}
+    - {fileID: 8300000, guid: d8627b567abb99c4ba7ed5ec363aae23, type: 3}
+    Bus: 1
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 403
+    Clips:
+    - {fileID: 8300000, guid: a595fd894fbc0a34c9baf3e53b70c8cd, type: 3}
+    - {fileID: 8300000, guid: 6200b1cfb31a639428b9329d881b94a3, type: 3}
+    - {fileID: 8300000, guid: 89869252522b63d4f86f300dbd620f7a, type: 3}
+    Bus: 1
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 404
+    Clips:
+    - {fileID: 8300000, guid: 72b5ade5a9a8e5e48a8df42a2010d1a3, type: 3}
+    - {fileID: 8300000, guid: d4e89279d3daf2c429668b2b24dd10ac, type: 3}
+    - {fileID: 8300000, guid: 1df2bc3f33ce6ec4fbe93c1c1ec058d1, type: 3}
+    Bus: 1
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 405
+    Clips:
+    - {fileID: 8300000, guid: e0a542569fd76ba4e8a2c34d11f2a595, type: 3}
+    - {fileID: 8300000, guid: 98f2669279fb22e438a9db83726ebb6e, type: 3}
+    - {fileID: 8300000, guid: b18d94de1386d4b41b4283efd5a1f8d4, type: 3}
+    - {fileID: 8300000, guid: 4f6d6889c3828024c8ba9bdd0e23e279, type: 3}
+    Bus: 1
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 406
+    Clips:
+    - {fileID: 8300000, guid: 5ccec68ef8ae6d24a8deced236441cdc, type: 3}
+    - {fileID: 8300000, guid: fd81217b1c72eed4fb2ab383da643687, type: 3}
+    - {fileID: 8300000, guid: 91b31de51dcf7bc4f87920b9b3162e6f, type: 3}
+    Bus: 1
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 407
+    Clips:
+    - {fileID: 8300000, guid: 07a0bd5c4f59073439d4881a896280cb, type: 3}
+    - {fileID: 8300000, guid: 79f1517a188133a4db0d19e59bdb0975, type: 3}
+    - {fileID: 8300000, guid: 0663bf0fb0fe3ae40b04465a12f206ca, type: 3}
+    Bus: 1
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 100
+    Clips:
+    - {fileID: 8300000, guid: 98b67082f996e914ca447809e54b0161, type: 3}
+    - {fileID: 8300000, guid: 0b2e42d4e89299644acf354a69a90c85, type: 3}
+    - {fileID: 8300000, guid: 13e9972b5ce42e84093f4ca817c38c98, type: 3}
+    - {fileID: 8300000, guid: 010d7117a63426a4fad476bb64c8e00e, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 101
+    Clips:
+    - {fileID: 8300000, guid: e923a07d85cbdf34980252799f69a0d9, type: 3}
+    - {fileID: 8300000, guid: e7469767e66594040a2a9f3cab2cb439, type: 3}
+    - {fileID: 8300000, guid: 9b13e2f57d2a259479f39a197592e804, type: 3}
+    - {fileID: 8300000, guid: 196ec32c55e27d44aa493eed2b9980d4, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 102
+    Clips:
+    - {fileID: 8300000, guid: d567923461ae0eb45b43727bd1d9c881, type: 3}
+    - {fileID: 8300000, guid: e6049594727d2194db36a99ac0e30bfa, type: 3}
+    - {fileID: 8300000, guid: da95bd44beb56cc41b571a8235301bf6, type: 3}
+    - {fileID: 8300000, guid: 27672ad7410455544ab68bb78b8c9b4d, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 103
+    Clips:
+    - {fileID: 8300000, guid: c04a344787f0c20448919f8ca5c20927, type: 3}
+    - {fileID: 8300000, guid: d507f3a2be3ffd64191cebda34132e85, type: 3}
+    - {fileID: 8300000, guid: fcad16990e82a6945b3bc3a14fa2ca4c, type: 3}
+    - {fileID: 8300000, guid: a1d4cb41c0397ad4bb18d6086c312cdd, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 104
+    Clips:
+    - {fileID: 8300000, guid: c55064a9b5a3d754dae11d7614c53b35, type: 3}
+    - {fileID: 8300000, guid: 54907de3b72e5b34480330bfa4d1a6ec, type: 3}
+    - {fileID: 8300000, guid: 6f9bcb108b1595c458b0587f70c3c7b8, type: 3}
+    - {fileID: 8300000, guid: 90f775aa1a16e324db2690c011e3a8d9, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 105
+    Clips:
+    - {fileID: 8300000, guid: 8cb26519d70df7c44b5a3dc6b3f91b71, type: 3}
+    - {fileID: 8300000, guid: 7b40e9f596fbb9f438975515cff901a8, type: 3}
+    - {fileID: 8300000, guid: 9cbc2feca67cbb04b848bd1825c20937, type: 3}
+    - {fileID: 8300000, guid: 0e2ea23da8c982649b6faf5c04d320b3, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 106
+    Clips:
+    - {fileID: 8300000, guid: 9d90014fcbbb8a14fb37fc0bc603685c, type: 3}
+    - {fileID: 8300000, guid: ac7e44461661ddc4f99e5cfb5fdaddb2, type: 3}
+    - {fileID: 8300000, guid: 6ea1a79db8bae474397286c7cb56cf1b, type: 3}
+    - {fileID: 8300000, guid: 56645a7e32e1fe44cb7fb0b4e2668d3c, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 107
+    Clips:
+    - {fileID: 8300000, guid: 8500590448d19974d8b290caf7726aee, type: 3}
+    - {fileID: 8300000, guid: cc9607d93101c0d43823af8902ccb19c, type: 3}
+    - {fileID: 8300000, guid: fbe3fd8eecf0da34caa887898329a71f, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 108
+    Clips:
+    - {fileID: 8300000, guid: c8c2b04e039799c458d7cfd42efd099a, type: 3}
+    - {fileID: 8300000, guid: 2dfd4995d33b4684b95656b1b6f6b3f6, type: 3}
+    - {fileID: 8300000, guid: 9e695979c5b8be149a06944755f97b99, type: 3}
+    - {fileID: 8300000, guid: db914a61a9e358c418711a46fd4c215b, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 109
+    Clips:
+    - {fileID: 8300000, guid: 7a31596505f459d4cb17e84a2794617d, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 1
+  - Id: 200
+    Clips:
+    - {fileID: 8300000, guid: 439ed3ce819432946832edda1905c841, type: 3}
+    - {fileID: 8300000, guid: 36b88449416b15e4eaa969ed6c482cb6, type: 3}
+    - {fileID: 8300000, guid: 8bc42cb7820b7964daae6e5f8170fdf3, type: 3}
+    - {fileID: 8300000, guid: e5248c0e8e897fd47a1752b99cc9c262, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 201
+    Clips:
+    - {fileID: 8300000, guid: 94147d958b8048d4fab61c20a8c4b315, type: 3}
+    - {fileID: 8300000, guid: b12fde3512c9829468b84d62bdee6eb4, type: 3}
+    - {fileID: 8300000, guid: 5bfc04373dce0ec4da3b2bcf6cefe1d6, type: 3}
+    - {fileID: 8300000, guid: bd4e554be95416d4a9665f57072f8537, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 202
+    Clips:
+    - {fileID: 8300000, guid: 73f9fe0fca6334b4cb33170807192295, type: 3}
+    - {fileID: 8300000, guid: 1a504cc46ec471d468a350be8fb31ab1, type: 3}
+    - {fileID: 8300000, guid: 745337a61b638d0468357fd074917f5e, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 203
+    Clips:
+    - {fileID: 8300000, guid: 2a992c654d9b3584bb8d5fd21f074292, type: 3}
+    - {fileID: 8300000, guid: 95b2a13a79480bb4396d38957b7fd807, type: 3}
+    - {fileID: 8300000, guid: 77ed940eddc8c9142b9df4ead5dd0f42, type: 3}
+    - {fileID: 8300000, guid: 40ede87777cd57342a9a6a9c9450d63c, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 204
+    Clips:
+    - {fileID: 8300000, guid: 72dfa18d7a971f041af944e007e2563d, type: 3}
+    - {fileID: 8300000, guid: 3bd03af93ebac1a479beac5a1a92b67e, type: 3}
+    - {fileID: 8300000, guid: 164dcbe488aeb6f4189e1f0be01deb2f, type: 3}
+    - {fileID: 8300000, guid: 4d6049a6121df8e439780b727a7dfa5d, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 205
+    Clips:
+    - {fileID: 8300000, guid: 25ce5208a72882440954f78dd115fe38, type: 3}
+    - {fileID: 8300000, guid: 66ed2a46f70df1c47ac16fb7f64f1a3e, type: 3}
+    - {fileID: 8300000, guid: c039732b0598a264bb9c4a3ca84d1589, type: 3}
+    - {fileID: 8300000, guid: a2d9956a5b8a72d47873a815d3f14668, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 206
+    Clips:
+    - {fileID: 8300000, guid: 0619ee65ba3e73244bd423b17e56d16e, type: 3}
+    - {fileID: 8300000, guid: 310039008d149ca4ab98748d6ac6e918, type: 3}
+    - {fileID: 8300000, guid: 06d8ba6f7cbbace40bd6b020adde3fd9, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 300
+    Clips:
+    - {fileID: 8300000, guid: 31521f3582727894782443461a5dbbac, type: 3}
+    - {fileID: 8300000, guid: 741c483f933fc73448a249945176305e, type: 3}
+    - {fileID: 8300000, guid: 376b81fe31d385e43a1ae1004da668ec, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 301
+    Clips:
+    - {fileID: 8300000, guid: e9a72b522256b0744a3764750703d580, type: 3}
+    - {fileID: 8300000, guid: 048edafa68b351842b259766525e4393, type: 3}
+    - {fileID: 8300000, guid: 071b24bdb34e8f148966c52b6752a15d, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 302
+    Clips:
+    - {fileID: 8300000, guid: ab288c7d1471dd0419a7b2de67284502, type: 3}
+    - {fileID: 8300000, guid: 7955b32e079500542bb76156046199c3, type: 3}
+    - {fileID: 8300000, guid: 6e8b935566c1d82479fb9f4666a66a7c, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 303
+    Clips:
+    - {fileID: 8300000, guid: e5cce51969dd40242aa76fc7e1c75744, type: 3}
+    - {fileID: 8300000, guid: 0d66d09a16c3bbc4ab47daab75ee3241, type: 3}
+    - {fileID: 8300000, guid: 5ca632068ce081d469d6a588b55e4126, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 304
+    Clips:
+    - {fileID: 8300000, guid: 0a94d3afd8957dc4db397a8727536e83, type: 3}
+    - {fileID: 8300000, guid: 98348debbf0430e4790208db32df2b8a, type: 3}
+    - {fileID: 8300000, guid: d48bd56f52fc5f643acdd9e5464c6279, type: 3}
+    - {fileID: 8300000, guid: 026f3d9c78070b04db0c61d4ee76f794, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 305
+    Clips:
+    - {fileID: 8300000, guid: 1af8b0f243578154cbb0dfd49cfa6753, type: 3}
+    - {fileID: 8300000, guid: 9cd90bf94418f164bb53609ce05a1229, type: 3}
+    - {fileID: 8300000, guid: 145ecdd8eebde90468a70967fcc5295f, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  - Id: 306
+    Clips:
+    - {fileID: 8300000, guid: 1ee7a4bae089fa845bec73ccb743d6e8, type: 3}
+    - {fileID: 8300000, guid: 7fa229a4582fbd345826d0133180174f, type: 3}
+    - {fileID: 8300000, guid: 07b789523186e7b44acfc47751575c39, type: 3}
+    Bus: 0
+    Volume: 1
+    PitchJitter: 0.08
+    VolumeJitter: 0.1
+    MaxConcurrent: 4
+    Cooldown: 0.05
+    Loop: 0
+  _music: []
+  _named:
+  - Id: voice_grumhal_intro
+    Bus: 2
+    Clips:
+    - {fileID: 8300000, guid: ecdb7878433042e4aae17bc8299250e2, type: 3}
+    Volume: 1
+    Loop: 0
+  - Id: voice_grumhal_repeat
+    Bus: 2
+    Clips:
+    - {fileID: 8300000, guid: b2e17d4a3c9d7ee478d6cd5ee53188c0, type: 3}
+    Volume: 1
+    Loop: 0
+  - Id: voice_grumhal_phase2
+    Bus: 2
+    Clips:
+    - {fileID: 8300000, guid: 723ab47518f5f9149a95da48c0475853, type: 3}
+    Volume: 1
+    Loop: 0
+  - Id: voice_grumhal_phase3
+    Bus: 2
+    Clips:
+    - {fileID: 8300000, guid: 26c51d04be33857419fc3b608ab45b60, type: 3}
+    Volume: 1
+    Loop: 0
+  - Id: voice_grumhal_playerdied
+    Bus: 2
+    Clips:
+    - {fileID: 8300000, guid: 61b8f98d224d04248b24e49d2d9d3266, type: 3}
+    Volume: 1
+    Loop: 0
+  - Id: voice_grumhal_defeat
+    Bus: 2
+    Clips:
+    - {fileID: 8300000, guid: 025915a7ccf155243bbb9cc0dcb38d0a, type: 3}
+    Volume: 1
+    Loop: 0
+  - Id: voice_vharok_intro
+    Bus: 2
+    Clips:
+    - {fileID: 8300000, guid: 484023b40f680444185f7459b180afcd, type: 3}
+    Volume: 1
+    Loop: 0
+  - Id: voice_vharok_repeat
+    Bus: 2
+    Clips:
+    - {fileID: 8300000, guid: 324c3301f508e524da1bc2e5d47b7d76, type: 3}
+    Volume: 1
+    Loop: 0
+  - Id: voice_vharok_phase2
+    Bus: 2
+    Clips:
+    - {fileID: 8300000, guid: 77f080e483adf174f8ace3289bbb0c40, type: 3}
+    Volume: 1
+    Loop: 0
+  - Id: voice_vharok_phase3
+    Bus: 2
+    Clips:
+    - {fileID: 8300000, guid: 8245059fdc43ecd47be7904817a9c0c5, type: 3}
+    Volume: 1
+    Loop: 0
+  - Id: amb_hub_fire
+    Bus: 3
+    Clips:
+    - {fileID: 8300000, guid: dd7a3eb0f12b4da4fa38aa2e62e1d34e, type: 3}
+    Volume: 1
+    Loop: 1
+  - Id: amb_forest
+    Bus: 3
+    Clips:
+    - {fileID: 8300000, guid: 4fcaeac89301d8446bf38fdccf056f8f, type: 3}
+    Volume: 1
+    Loop: 1
+  - Id: amb_crypt
+    Bus: 3
+    Clips:
+    - {fileID: 8300000, guid: 01b3791a67c839a4cacf973b6a8f05ac, type: 3}
+    Volume: 1
+    Loop: 1
+  - Id: amb_lava
+    Bus: 3
+    Clips:
+    - {fileID: 8300000, guid: c0253b56c16134b4ea0ab8fe1168844f, type: 3}
+    Volume: 1
+    Loop: 1

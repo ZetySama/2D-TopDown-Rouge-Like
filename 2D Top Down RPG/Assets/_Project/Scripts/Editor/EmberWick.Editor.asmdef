@@ -1,7 +1,25 @@
 {
   "name": "EmberWick.Editor",
   "rootNamespace": "EmberWick.Roguelite",
-  "references": ["EmberWick.Core","EmberWick.Gameplay","EmberWick.UI","EmberWick.Audio","Unity.InputSystem","Unity.Cinemachine","Unity.RenderPipelines.Universal.Runtime","Unity.RenderPipelines.Core.Runtime","Unity.TextMeshPro","UnityEngine.UI","Unity.2D.Tilemap.Extras","Unity.Timeline"],
-  "includePlatforms": ["Editor"],
+  "references": [
+    "EmberWick.Core",
+    "EmberWick.Gameplay",
+    "EmberWick.UI",
+    "EmberWick.Audio",
+    "EmberWick.Composition",
+    "Unity.InputSystem",
+    "Unity.Cinemachine",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "Unity.2D.Tilemap.Extras",
+    "Unity.Timeline",
+    "DOTween.Modules",
+    "Unity.RenderPipelines.Universal.2D.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
   "autoReferenced": false
 }

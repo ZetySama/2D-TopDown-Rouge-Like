@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0fa9d8ee536b4c4eb5dc8236bc94400, type: 3}
+  m_Name: MetaConfig_Default
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.MetaConfig
+  _slotCount: 10
+  _maxProfileNameLength: 16
+  _economy:
+    _shardsPerRoom: 3
+    _shardsPerElite: 10
+    _shardsPerBoss: 30
+    _shardsFirstBossKill: 60
+    _shardsVictory: 80
+    _curseBonusPerLevel: 0.1
+  _altar:
+  - {fileID: 11400000, guid: 0f91c39a0650d1d45ad43e8449345634, type: 2}
+  - {fileID: 11400000, guid: b07d8cb82b5b48f4c921cf7ba4f9fa8e, type: 2}
+  - {fileID: 11400000, guid: 16233c49b70a9ad46a6c17bfa03c519b, type: 2}
+  - {fileID: 11400000, guid: e5888920e24d415478b3cc4ce4db7178, type: 2}
+  - {fileID: 11400000, guid: 8ba3ba1b1f192ea45a168cb78274cd0d, type: 2}
+  - {fileID: 11400000, guid: 3ecdd4f55dc1b514389f5788c28d4be1, type: 2}
+  - {fileID: 11400000, guid: 43b51bb6d4947484580f6b10199e24f7, type: 2}
+  - {fileID: 11400000, guid: 4ee56a2ddd7d75e4885f3c0f92a3371d, type: 2}
+  _startingWeaponIds:
+  - sword
+  _weaponTotal: 6
+  _codexTotal: 0
+  _deathScreenDelay: 1.6
+  _reviveInvulnerability: 2

@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 058eb96bf52d92348a443f9af2dd1f04, type: 3}
+  m_Name: Boss_Grumhal
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.BossDefinition
+  _id: grumhal
+  _nameKey: boss.grumhal.name
+  _defaultName: GRUMHAL
+  _titleKey: boss.grumhal.title
+  _defaultTitle: "\xC7\xFCr\xFCkorman'\u0131n Kabuk Kral\u0131"
+  _music: 5
+  _maxHealth: 2800
+  _phaseThresholds:
+  - 0.66
+  - 0.33
+  _phases:
+  - Label: "Orman\u0131n Sahibi"
+    Attacks:
+    - Attack: 0
+      Weight: 3
+    - Attack: 1
+      Weight: 2
+    - Attack: 2
+      Weight: 2
+    TelegraphScale: 1
+    IdleTime: 1.2
+    MoveSpeed: 2.4
+    PreferredRange: 4.5
+    TransitionDialogues: []
+  - Label: "Kabu\u011Fu Kal\u0131n"
+    Attacks:
+    - Attack: 0
+      Weight: 3
+    - Attack: 1
+      Weight: 2
+    - Attack: 2
+      Weight: 2
+    - Attack: 3
+      Weight: 1.5
+    TelegraphScale: 0.9
+    IdleTime: 1
+    MoveSpeed: 2.8
+    PreferredRange: 4.5
+    TransitionDialogues:
+    - {fileID: 11400000, guid: a290b3bd87d78d048a5ea527eeb4075a, type: 2}
+  - Label: Kuduz Kabuk
+    Attacks:
+    - Attack: 0
+      Weight: 2
+    - Attack: 1
+      Weight: 2
+    - Attack: 2
+      Weight: 2
+    - Attack: 3
+      Weight: 1
+    - Attack: 4
+      Weight: 3
+    TelegraphScale: 0.8
+    IdleTime: 0.8
+    MoveSpeed: 3.5
+    PreferredRange: 4
+    TransitionDialogues:
+    - {fileID: 11400000, guid: 13c091cfe25d7ee4b8501f0f633cc667, type: 2}
+  _transitionDuration: 2
+  _transitionShake: 1.2
+  _stunDamageMultiplier: 1.5
+  _introDialogues:
+  - {fileID: 11400000, guid: 1400572f200e2f54bb8882f0bc1349c2, type: 2}
+  - {fileID: 11400000, guid: dcf9e9ac8727aad4aaef8707fed4caf7, type: 2}
+  _defeatDialogues:
+  - {fileID: 11400000, guid: e4552f284eb40de40884debfdb7de032, type: 2}
+  _playerDiedDialogues:
+  - {fileID: 11400000, guid: ea30310033849644ab98182b758b8721, type: 2}
+  _introRiseDuration: 1.8
+  _introNameCardHold: 2.2
+  _introZoomAmount: 0.25
+  _introZoomDuration: 1.2
+  _introRoarShake: 2.2
+  _letterboxDuration: 0.6
+  _introEndDelay: 0.6
+  _repeatIntroScale: 0.4
+  _defeatSlowMoScale: 0.2
+  _defeatSlowMoSeconds: 1.6
+  _defeatHitstop: 0.35
+  _defeatShake: 3
+  _defeatEndDelay: 1.2

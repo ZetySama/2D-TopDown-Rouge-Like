@@ -1,0 +1,6565 @@
+fileFormatVersion: 2
+guid: b980ef426bb963d4ba294bd74412dc2b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2413051354164591845
+    second: UI_Paper_0
+  - first:
+      213: -5790778681826699177
+    second: UI_Paper_1
+  - first:
+      213: -8601631999932837875
+    second: UI_Paper_2
+  - first:
+      213: 2953639182156185569
+    second: UI_Paper_3
+  - first:
+      213: 7656871463667783973
+    second: UI_Paper_4
+  - first:
+      213: 3649633435463239931
+    second: UI_Paper_5
+  - first:
+      213: 7415855667781668843
+    second: UI_Paper_6
+  - first:
+      213: -4647826948127815738
+    second: UI_Paper_7
+  - first:
+      213: -5988110336159246167
+    second: UI_Paper_8
+  - first:
+      213: 1985822854420930237
+    second: UI_Paper_9
+  - first:
+      213: -6093769356489211793
+    second: UI_Paper_10
+  - first:
+      213: 5472846559780511011
+    second: UI_Paper_11
+  - first:
+      213: 5816087736391459772
+    second: UI_Paper_12
+  - first:
+      213: -5008313866462072808
+    second: UI_Paper_13
+  - first:
+      213: -6026808451782828520
+    second: UI_Paper_14
+  - first:
+      213: 8100960415996421394
+    second: UI_Paper_15
+  - first:
+      213: 3013694456839163036
+    second: UI_Paper_16
+  - first:
+      213: -5942100047135987093
+    second: UI_Paper_17
+  - first:
+      213: -7296661394169008085
+    second: UI_Paper_18
+  - first:
+      213: -4256389340929142715
+    second: UI_Paper_19
+  - first:
+      213: 4920817717434755768
+    second: UI_Paper_20
+  - first:
+      213: 6129356961464722994
+    second: UI_Paper_21
+  - first:
+      213: -731564677879995656
+    second: UI_Paper_22
+  - first:
+      213: 8028165538461014602
+    second: UI_Paper_23
+  - first:
+      213: 9014518158750091957
+    second: UI_Paper_24
+  - first:
+      213: -1983291881849137510
+    second: UI_Paper_25
+  - first:
+      213: 7322733548718000352
+    second: UI_Paper_26
+  - first:
+      213: -3041511974632753366
+    second: UI_Paper_27
+  - first:
+      213: -7027329512894571690
+    second: UI_Paper_28
+  - first:
+      213: -2137040074339074181
+    second: UI_Paper_29
+  - first:
+      213: -7827879964471179404
+    second: UI_Paper_30
+  - first:
+      213: -1206486901478283964
+    second: UI_Paper_31
+  - first:
+      213: -5862374803451540339
+    second: UI_Paper_32
+  - first:
+      213: -3217885872779720355
+    second: UI_Paper_33
+  - first:
+      213: 6945655914313455275
+    second: UI_Paper_34
+  - first:
+      213: -25525351332516811
+    second: UI_Paper_35
+  - first:
+      213: 7559753839840474752
+    second: UI_Paper_36
+  - first:
+      213: -420854722997994565
+    second: UI_Paper_37
+  - first:
+      213: 8413706198192470436
+    second: UI_Paper_38
+  - first:
+      213: -2503844218014137238
+    second: UI_Paper_39
+  - first:
+      213: -9126273173276761081
+    second: UI_Paper_40
+  - first:
+      213: -5072927681573520212
+    second: UI_Paper_41
+  - first:
+      213: -6340198654735803374
+    second: UI_Paper_42
+  - first:
+      213: -6554020745345970812
+    second: UI_Paper_43
+  - first:
+      213: 5617853179779649881
+    second: UI_Paper_44
+  - first:
+      213: 7651792283748310895
+    second: UI_Paper_45
+  - first:
+      213: -5597437746533050535
+    second: UI_Paper_46
+  - first:
+      213: -6254284046845683792
+    second: UI_Paper_47
+  - first:
+      213: 3287642487509065925
+    second: UI_Paper_48
+  - first:
+      213: -6683020103296756417
+    second: UI_Paper_49
+  - first:
+      213: -488556099319332987
+    second: UI_Paper_50
+  - first:
+      213: 6091290883494933089
+    second: UI_Paper_51
+  - first:
+      213: 6288431715101953075
+    second: UI_Paper_52
+  - first:
+      213: -8504824228815897108
+    second: UI_Paper_53
+  - first:
+      213: 2888707448503949865
+    second: UI_Paper_54
+  - first:
+      213: 3057978291929516860
+    second: UI_Paper_55
+  - first:
+      213: 288833788101504270
+    second: UI_Paper_56
+  - first:
+      213: 881035605054034403
+    second: UI_Paper_57
+  - first:
+      213: 1601932001643181626
+    second: UI_Paper_58
+  - first:
+      213: 6631407822132520786
+    second: UI_Paper_59
+  - first:
+      213: 1421017130803835256
+    second: UI_Paper_60
+  - first:
+      213: 6500021389467406130
+    second: UI_Paper_61
+  - first:
+      213: 877352737791058227
+    second: UI_Paper_62
+  - first:
+      213: 4413683979163232364
+    second: UI_Paper_63
+  - first:
+      213: -1353506370547945939
+    second: UI_Paper_64
+  - first:
+      213: 3161481827952733178
+    second: UI_Paper_65
+  - first:
+      213: 1998223269228889028
+    second: UI_Paper_66
+  - first:
+      213: 3674949809238055969
+    second: UI_Paper_67
+  - first:
+      213: -7373340962617167600
+    second: UI_Paper_68
+  - first:
+      213: -1262773161488793001
+    second: UI_Paper_69
+  - first:
+      213: 2151721539529552835
+    second: UI_Paper_70
+  - first:
+      213: -4654702756879552778
+    second: UI_Paper_71
+  - first:
+      213: -3038984658782174378
+    second: UI_Paper_72
+  - first:
+      213: -4733409123172396928
+    second: UI_Paper_73
+  - first:
+      213: -4703155357864180340
+    second: UI_Paper_74
+  - first:
+      213: 4396081993141055963
+    second: UI_Paper_75
+  - first:
+      213: -6918141716885197501
+    second: UI_Paper_76
+  - first:
+      213: 2752824432637752847
+    second: UI_Paper_77
+  - first:
+      213: -4387095209327973686
+    second: UI_Paper_78
+  - first:
+      213: 6207222737913628587
+    second: UI_Paper_79
+  - first:
+      213: 3111043544579802600
+    second: UI_Paper_80
+  - first:
+      213: 4199385352667391922
+    second: UI_Paper_81
+  - first:
+      213: 3460302584392813809
+    second: UI_Paper_82
+  - first:
+      213: 2875026666812903394
+    second: UI_Paper_83
+  - first:
+      213: -4562760085692543084
+    second: UI_Paper_84
+  - first:
+      213: -360960300719465239
+    second: UI_Paper_85
+  - first:
+      213: -2161013425453854821
+    second: UI_Paper_86
+  - first:
+      213: 5134089500480957248
+    second: UI_Paper_87
+  - first:
+      213: -5647794494152290303
+    second: UI_Paper_88
+  - first:
+      213: -3548348566205928836
+    second: UI_Paper_89
+  - first:
+      213: 1336084777429242714
+    second: UI_Paper_90
+  - first:
+      213: 3650135615529808618
+    second: UI_Paper_91
+  - first:
+      213: -2682544692494247495
+    second: UI_Paper_92
+  - first:
+      213: 3916333252333084602
+    second: UI_Paper_93
+  - first:
+      213: 2627345470767244374
+    second: UI_Paper_94
+  - first:
+      213: 4348913193259787966
+    second: UI_Paper_95
+  - first:
+      213: -3646761883089387631
+    second: UI_Paper_96
+  - first:
+      213: 4810474342426593751
+    second: UI_Paper_97
+  - first:
+      213: 7082186188679356204
+    second: UI_Paper_98
+  - first:
+      213: 9063871566301941322
+    second: UI_Paper_99
+  - first:
+      213: 4533792030731294734
+    second: UI_Paper_100
+  - first:
+      213: -3256997795659362636
+    second: UI_Paper_101
+  - first:
+      213: 8552202564657123816
+    second: UI_Paper_102
+  - first:
+      213: 3742522340380383813
+    second: UI_Paper_103
+  - first:
+      213: -3399025442615881453
+    second: UI_Paper_104
+  - first:
+      213: 4059476933928767387
+    second: UI_Paper_105
+  - first:
+      213: -3302729254183730106
+    second: UI_Paper_106
+  - first:
+      213: -3986933837596553733
+    second: UI_Paper_107
+  - first:
+      213: 8534289579181673099
+    second: UI_Paper_108
+  - first:
+      213: 9084524226346530046
+    second: UI_Paper_109
+  - first:
+      213: 963301355749838624
+    second: UI_Paper_110
+  - first:
+      213: -5273233732707572794
+    second: UI_Paper_111
+  - first:
+      213: -7172025728579682617
+    second: UI_Paper_112
+  - first:
+      213: 1812097876703271329
+    second: UI_Paper_113
+  - first:
+      213: -5331502148894756705
+    second: UI_Paper_114
+  - first:
+      213: -4418973582667135981
+    second: UI_Paper_115
+  - first:
+      213: -2086884576746565973
+    second: UI_Paper_116
+  - first:
+      213: -7456992140044999194
+    second: UI_Paper_117
+  - first:
+      213: 1809050940356561628
+    second: UI_Paper_118
+  - first:
+      213: -162248595716390808
+    second: UI_Paper_119
+  - first:
+      213: 5439270629931056262
+    second: UI_Paper_120
+  - first:
+      213: 7726523635115918290
+    second: UI_Paper_121
+  - first:
+      213: 8403203653352697444
+    second: UI_Paper_122
+  - first:
+      213: 8923106439293311115
+    second: UI_Paper_123
+  - first:
+      213: 8909603184259040977
+    second: UI_Paper_124
+  - first:
+      213: -2071173731186346930
+    second: UI_Paper_125
+  - first:
+      213: 392636372881432069
+    second: UI_Paper_126
+  - first:
+      213: -439343071226849649
+    second: UI_Paper_127
+  - first:
+      213: -478981982849892688
+    second: UI_Paper_128
+  - first:
+      213: 38475624826930786
+    second: UI_Paper_129
+  - first:
+      213: -1067847669490355256
+    second: UI_Paper_130
+  - first:
+      213: 4151087811454668484
+    second: UI_Paper_131
+  - first:
+      213: -7844199409465424775
+    second: UI_Paper_132
+  - first:
+      213: 3991282164731290525
+    second: UI_Paper_133
+  - first:
+      213: -1589242513172944820
+    second: UI_Paper_134
+  - first:
+      213: -6879765696669000497
+    second: UI_Paper_135
+  - first:
+      213: -1142388342020243315
+    second: UI_Paper_136
+  - first:
+      213: 5565749828522255882
+    second: UI_Paper_137
+  - first:
+      213: -331690494533839192
+    second: UI_Paper_138
+  - first:
+      213: -2922026457316404041
+    second: UI_Paper_139
+  - first:
+      213: -6497850676007884600
+    second: UI_Paper_140
+  - first:
+      213: -1880990930031499450
+    second: UI_Paper_141
+  - first:
+      213: 5837082380027645931
+    second: UI_Paper_142
+  - first:
+      213: -4239381764713551630
+    second: UI_Paper_143
+  - first:
+      213: -7739495736660331461
+    second: UI_Paper_144
+  - first:
+      213: -556338368321425649
+    second: UI_Paper_145
+  - first:
+      213: -8943307538284204660
+    second: UI_Paper_146
+  - first:
+      213: 189535176252441370
+    second: UI_Paper_147
+  - first:
+      213: -3862219123202962305
+    second: UI_Paper_148
+  - first:
+      213: 6531553133158489375
+    second: UI_Paper_149
+  - first:
+      213: 7404856523279076532
+    second: UI_Paper_150
+  - first:
+      213: 3441919355351714292
+    second: UI_Paper_151
+  - first:
+      213: -8470104553824154738
+    second: UI_Paper_152
+  - first:
+      213: -5164113225954955780
+    second: UI_Paper_153
+  - first:
+      213: -3045232483956498795
+    second: UI_Paper_154
+  - first:
+      213: 5249635781705922316
+    second: UI_Paper_155
+  - first:
+      213: 7300484285672027576
+    second: UI_Paper_156
+  - first:
+      213: 1145703013919265140
+    second: UI_Paper_157
+  - first:
+      213: 7261610160270125995
+    second: UI_Paper_158
+  - first:
+      213: 6820654591969252791
+    second: UI_Paper_159
+  - first:
+      213: -3550482526686359317
+    second: UI_Paper_160
+  - first:
+      213: -3627982639663882576
+    second: UI_Paper_161
+  - first:
+      213: 5263845931117108748
+    second: UI_Paper_162
+  - first:
+      213: -2342475943765576769
+    second: UI_Paper_163
+  - first:
+      213: -628136511672979435
+    second: UI_Paper_164
+  - first:
+      213: -642257863932773044
+    second: UI_Paper_165
+  - first:
+      213: -3495581045291637125
+    second: UI_Paper_166
+  - first:
+      213: 3201068693011062307
+    second: UI_Paper_167
+  - first:
+      213: -2724144752603205640
+    second: UI_Paper_168
+  - first:
+      213: 800493423431521643
+    second: UI_Paper_169
+  - first:
+      213: 6100711070156012698
+    second: UI_Paper_170
+  - first:
+      213: 1291643829097953114
+    second: UI_Paper_171
+  - first:
+      213: 8859961681999017267
+    second: UI_Paper_172
+  - first:
+      213: 2863791134757284593
+    second: UI_Paper_173
+  - first:
+      213: 3417333077112413988
+    second: UI_Paper_174
+  - first:
+      213: -5652312372034247088
+    second: UI_Paper_175
+  - first:
+      213: 4693330943241940087
+    second: UI_Paper_176
+  - first:
+      213: -217643811548576059
+    second: UI_Paper_177
+  - first:
+      213: 3174932636112560462
+    second: UI_Paper_178
+  - first:
+      213: 2154895310267670303
+    second: UI_Paper_179
+  - first:
+      213: -5097935645024162195
+    second: UI_Paper_180
+  - first:
+      213: -9011280102625713080
+    second: UI_Paper_181
+  - first:
+      213: 1411961062768815408
+    second: UI_Paper_182
+  - first:
+      213: 4024159388344226407
+    second: UI_Paper_183
+  - first:
+      213: 5432883966047620954
+    second: UI_Paper_184
+  - first:
+      213: 4062427939120163629
+    second: UI_Paper_185
+  - first:
+      213: -381763195573263046
+    second: UI_Paper_186
+  - first:
+      213: 8079382972948596491
+    second: UI_Paper_187
+  - first:
+      213: -4631572964339746274
+    second: UI_Paper_188
+  - first:
+      213: 349547691657686508
+    second: UI_Paper_189
+  - first:
+      213: 7882504289008950396
+    second: UI_Paper_190
+  - first:
+      213: 2460766410014467445
+    second: UI_Paper_191
+  - first:
+      213: -253491542238810076
+    second: UI_Paper_192
+  - first:
+      213: 7184970756797249467
+    second: UI_Paper_193
+  - first:
+      213: 3261896007880735684
+    second: UI_Paper_194
+  - first:
+      213: 5297795900237035510
+    second: UI_Paper_195
+  - first:
+      213: -4507504354786075657
+    second: UI_Paper_196
+  - first:
+      213: -5289695458327687492
+    second: UI_Paper_197
+  - first:
+      213: 6071804367957113898
+    second: UI_Paper_198
+  - first:
+      213: 752306598833720076
+    second: UI_Paper_199
+  - first:
+      213: -590519962875257382
+    second: UI_Paper_200
+  - first:
+      213: 3056323030496252809
+    second: UI_Paper_201
+  - first:
+      213: 6417613845673996740
+    second: UI_Paper_202
+  - first:
+      213: 8488784974101454836
+    second: UI_Paper_203
+  - first:
+      213: -4612694035275454548
+    second: UI_Paper_204
+  - first:
+      213: -1356977365794461273
+    second: UI_Paper_205
+  - first:
+      213: -4675250640443530556
+    second: UI_Paper_206
+  - first:
+      213: -3997004462020394385
+    second: UI_Paper_207
+  - first:
+      213: 4298854776239375459
+    second: UI_Paper_208
+  - first:
+      213: 7939497368297681238
+    second: UI_Paper_209
+  - first:
+      213: -3679028986870145664
+    second: UI_Paper_210
+  - first:
+      213: 7130192024848835231
+    second: UI_Paper_211
+  - first:
+      213: -7117781197817387321
+    second: UI_Paper_212
+  - first:
+      213: 5714948363226050842
+    second: UI_Paper_213
+  - first:
+      213: 957076636900366462
+    second: UI_Paper_214
+  - first:
+      213: 3749901144216648616
+    second: UI_Paper_215
+  - first:
+      213: -6869525907134043923
+    second: UI_Paper_216
+  - first:
+      213: 1909847546423865631
+    second: UI_Paper_217
+  - first:
+      213: -8125217333844130485
+    second: UI_Paper_218
+  - first:
+      213: 710113570121253692
+    second: UI_Paper_219
+  - first:
+      213: 8111440396559118130
+    second: UI_Paper_220
+  - first:
+      213: 2546830791607079018
+    second: UI_Paper_221
+  - first:
+      213: 3779907527597984793
+    second: UI_Paper_222
+  - first:
+      213: 2971130778465219622
+    second: UI_Paper_223
+  - first:
+      213: 3255112940929871732
+    second: UI_Paper_224
+  - first:
+      213: 3934183978570518907
+    second: UI_Paper_225
+  - first:
+      213: -1943361238494913585
+    second: UI_Paper_226
+  - first:
+      213: -4811899594870232925
+    second: UI_Paper_227
+  - first:
+      213: -6854007765081620045
+    second: UI_Paper_228
+  - first:
+      213: -6394077400823097572
+    second: UI_Paper_229
+  - first:
+      213: -458442646626209913
+    second: UI_Paper_230
+  - first:
+      213: 1843082650282774222
+    second: UI_Paper_231
+  - first:
+      213: -1902219255112816831
+    second: UI_Paper_232
+  - first:
+      213: -3922691761179371907
+    second: UI_Paper_233
+  - first:
+      213: -2668460539589537091
+    second: UI_Paper_234
+  - first:
+      213: -2635729761596632193
+    second: UI_Paper_235
+  - first:
+      213: 9135764429133159698
+    second: UI_Paper_236
+  - first:
+      213: 8150261883668070515
+    second: UI_Paper_237
+  - first:
+      213: -8945730380978808140
+    second: UI_Paper_238
+  - first:
+      213: 6498412147572767687
+    second: UI_Paper_239
+  - first:
+      213: 2241637865399413399
+    second: UI_Paper_240
+  - first:
+      213: 7561246726872833363
+    second: UI_Paper_241
+  - first:
+      213: 5198870510414511463
+    second: UI_Paper_242
+  - first:
+      213: 123666790303717055
+    second: UI_Paper_243
+  - first:
+      213: 1913356379715607135
+    second: UI_Paper_244
+  - first:
+      213: -5218593392336668716
+    second: UI_Paper_245
+  - first:
+      213: 42524564366517043
+    second: UI_Paper_246
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_Paper_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 447
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec71c5fb61ec7120800000000000000
+      internalID: 2413051354164591845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_1
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75890d0487503afa0800000000000000
+      internalID: -5790778681826699177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_2
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 452
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00de5bf44dd0a880800000000000000
+      internalID: -8601631999932837875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_3
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef3817ef2f6df820800000000000000
+      internalID: 2953639182156185569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_4
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 452
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5295eb2470ca24a60800000000000000
+      internalID: 7656871463667783973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_5
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8cc21e54a16a230800000000000000
+      internalID: 3649633435463239931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_6
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 452
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef81bf50796ae660800000000000000
+      internalID: 7415855667781668843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 420
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c78a53140a9f7fb0800000000000000
+      internalID: -4647826948127815738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_8
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a812692065f5eca0800000000000000
+      internalID: -5988110336159246167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_9
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 452
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe9c906d5f0f8b10800000000000000
+      internalID: 1985822854420930237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_10
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60cc437e059e6ba0800000000000000
+      internalID: -6093769356489211793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_11
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 420
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d9fe123f473fb40800000000000000
+      internalID: 5472846559780511011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_12
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb36e163bf4e6b050800000000000000
+      internalID: 5816087736391459772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_13
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8107dd9d215ee7ab0800000000000000
+      internalID: -5008313866462072808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_14
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e992ef4a97c5ca0800000000000000
+      internalID: -6026808451782828520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 420
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215a7fed3946c6070800000000000000
+      internalID: 8100960415996421394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_16
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c4679242bc2d920800000000000000
+      internalID: 3013694456839163036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_17
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6aa0ae5d7b698da0800000000000000
+      internalID: -5942100047135987093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_18
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20ff321f1d0dba90800000000000000
+      internalID: -7296661394169008085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_19
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540d82c12744ee4c0800000000000000
+      internalID: -4256389340929142715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_20
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8baa52474a14a4440800000000000000
+      internalID: 4920817717434755768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_21
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 420
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2362ca58ea9df0550800000000000000
+      internalID: 6129356961464722994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_22
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 420
+        width: 13
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f26dbc2dc5f8d5f0800000000000000
+      internalID: -731564677879995656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_23
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 452
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a500ea506c96f60800000000000000
+      internalID: 8028165538461014602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_24
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba8b9121800a1d70800000000000000
+      internalID: 9014518158750091957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_25
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 452
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9657789a8ee974e0800000000000000
+      internalID: -1983291881849137510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_26
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 420
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e80c247d539f9560800000000000000
+      internalID: 7322733548718000352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_27
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27fae349f06ac5d0800000000000000
+      internalID: -3041511974632753366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_28
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bdc485a09e97e90800000000000000
+      internalID: -7027329512894571690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_29
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fbe3aff55b752e0800000000000000
+      internalID: -2137040074339074181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_30
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4774c4d65a8cd5390800000000000000
+      internalID: -7827879964471179404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_31
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445a93b2e82b14fe0800000000000000
+      internalID: -1206486901478283964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_32
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c021c2d29a4aea0800000000000000
+      internalID: -5862374803451540339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_33
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 420
+        width: 13
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59873909d5c753d0800000000000000
+      internalID: -3217885872779720355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_34
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba69eb0214de36060800000000000000
+      internalID: 6945655914313455275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_35
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53cee0504d055aff0800000000000000
+      internalID: -25525351332516811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_36
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08636156014a9e860800000000000000
+      internalID: 7559753839840474752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_37
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbb8a5fbd2d82af0800000000000000
+      internalID: -420854722997994565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_38
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 402
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9b3c3a53d73c470800000000000000
+      internalID: 8413706198192470436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_39
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a640a5c13fe804dd0800000000000000
+      internalID: -2503844218014137238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_40
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 402
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70469a7e6e6f85180800000000000000
+      internalID: -9126273173276761081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_41
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 388
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac7090b6275999b0800000000000000
+      internalID: -5072927681573520212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_42
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c10135ae61308a0800000000000000
+      internalID: -6340198654735803374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_43
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48dcc175bd07b05a0800000000000000
+      internalID: -6554020745345970812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_44
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951901dc3bf96fd40800000000000000
+      internalID: 5617853179779649881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_45
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f94e78a80a03a60800000000000000
+      internalID: 7651792283748310895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_46
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957d889a608e152b0800000000000000
+      internalID: -5597437746533050535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_47
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7de57cbc15439a0800000000000000
+      internalID: -6254284046845683792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_48
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0a5787c6d00ad20800000000000000
+      internalID: 3287642487509065925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_49
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35d33ccf942143a0800000000000000
+      internalID: -6683020103296756417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_50
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f783fe0dc4839f0800000000000000
+      internalID: -488556099319332987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_51
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1627a4619cc988450800000000000000
+      internalID: 6091290883494933089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_52
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cc3fcc35ff44750800000000000000
+      internalID: 6288431715101953075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_53
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedfa44ac6bc8f980800000000000000
+      internalID: -8504824228815897108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_54
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a5a109e10c61820800000000000000
+      internalID: 2888707448503949865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_55
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b805dfd0f107a20800000000000000
+      internalID: 3057978291929516860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_56
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0dabeaccc4220400800000000000000
+      internalID: 288833788101504270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_57
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e197b107311a3c00800000000000000
+      internalID: 881035605054034403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_58
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36b5480ba43b3610800000000000000
+      internalID: 1601932001643181626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_59
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257a4fe874e770c50800000000000000
+      internalID: 6631407822132520786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_60
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871be453d8778b310800000000000000
+      internalID: 1421017130803835256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_61
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f45afd307b43a50800000000000000
+      internalID: 6500021389467406130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_62
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331a0c6aaabfc2c00800000000000000
+      internalID: 877352737791058227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_63
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c686bd0c13e804d30800000000000000
+      internalID: 4413683979163232364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_64
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ee24e8021673de0800000000000000
+      internalID: -1353506370547945939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_65
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afba9f6e8f6dfdb20800000000000000
+      internalID: 3161481827952733178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_66
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 356
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3ce40f97d1bbb10800000000000000
+      internalID: 1998223269228889028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_67
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 356
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c160b716b000330800000000000000
+      internalID: 3674949809238055969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_68
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011fd5bc571aca990800000000000000
+      internalID: -7373340962617167600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_69
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7524095008ab97ee0800000000000000
+      internalID: -1262773161488793001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_70
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 356
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3373307537cdd10800000000000000
+      internalID: 2151721539529552835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_71
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 356
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fea929118c276fb0800000000000000
+      internalID: -4654702756879552778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_72
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 324
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6534d67dd8b53d5d0800000000000000
+      internalID: -3038984658782174378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_73
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 324
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08057bc2b7d8f4eb0800000000000000
+      internalID: -4733409123172396928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_74
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 324
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85c703de190bbeb0800000000000000
+      internalID: -4703155357864180340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_75
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1f9a40845020d30800000000000000
+      internalID: 4396081993141055963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_76
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 324
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d2f3b23c2ddff90800000000000000
+      internalID: -6918141716885197501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_77
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06b3648c3ff33620800000000000000
+      internalID: 2752824432637752847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_78
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca2034a628ed13c0800000000000000
+      internalID: -4387095209327973686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_79
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 335
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7c11f513c742650800000000000000
+      internalID: 6207222737913628587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_80
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 324
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5837bee95ac2b20800000000000000
+      internalID: 3111043544579802600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_81
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 335
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7e7bc9ab6374a30800000000000000
+      internalID: 4199385352667391922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_82
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 324
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc8916fdd6750030800000000000000
+      internalID: 3460302584392813809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_83
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 324
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef882b558526e720800000000000000
+      internalID: 2875026666812903394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_84
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 334
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f07f860e1dda0c0800000000000000
+      internalID: -4562760085692543084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_85
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 324
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec1999d48c9dfaf0800000000000000
+      internalID: -360960300719465239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_86
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 324
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f09f43db98202e0800000000000000
+      internalID: -2161013425453854821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_87
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 334
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bea39f233ff3740800000000000000
+      internalID: 5134089500480957248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_88
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 324
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10055a3b4d00f91b0800000000000000
+      internalID: -5647794494152290303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_89
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 324
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a670c67cbb1cec0800000000000000
+      internalID: -3548348566205928836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_90
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a531a74b60aba8210800000000000000
+      internalID: 1336084777429242714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_91
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2f7a9c003e7a230800000000000000
+      internalID: 3650135615529808618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_92
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 324
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b955cd90dfa5cad0800000000000000
+      internalID: -2682544692494247495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_93
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 324
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf1d57e75c995630800000000000000
+      internalID: 3916333252333084602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_94
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 292
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654205f09c4367420800000000000000
+      internalID: 2627345470767244374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_95
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 292
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6624bf1817a5c30800000000000000
+      internalID: 4348913193259787966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_96
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 292
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fb5028369146dc0800000000000000
+      internalID: -3646761883089387631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_97
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 303
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9c77d6dec32c240800000000000000
+      internalID: 4810474342426593751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_98
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 292
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f1969c0daf84260800000000000000
+      internalID: 7082186188679356204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_99
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 292
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ec037ca2759cd70800000000000000
+      internalID: 9063871566301941322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_100
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 300
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e085c35b4d34bee30800000000000000
+      internalID: 4533792030731294734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_101
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 305
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be4e7bd2c1dcc2d0800000000000000
+      internalID: -3256997795659362636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_102
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e19299cbe68fa670800000000000000
+      internalID: 8552202564657123816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_103
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a16566d3c10f330800000000000000
+      internalID: 3742522340380383813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_104
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 292
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3119d566e5c34d0d0800000000000000
+      internalID: -3399025442615881453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_105
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 306
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f47bc63c8265830800000000000000
+      internalID: 4059476933928767387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_106
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 292
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644861fed395a22d0800000000000000
+      internalID: -3302729254183730106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_107
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 292
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd82136cc09ba8c0800000000000000
+      internalID: -3986933837596553733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_108
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 292
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a0179d723ef6670800000000000000
+      internalID: 8534289579181673099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_109
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 296
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4b0d8e6a6b21e70800000000000000
+      internalID: 9084524226346530046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f0f11ba755e5d00800000000000000
+      internalID: 963301355749838624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_111
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 264
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3ab50ebd5b1d6b0800000000000000
+      internalID: -5273233732707572794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_112
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 264
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cebb005998d77c90800000000000000
+      internalID: -7172025728579682617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_113
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 264
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9532ffa6dd52910800000000000000
+      internalID: 1812097876703271329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_114
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 264
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9075e70b03b206b0800000000000000
+      internalID: -5331502148894756705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_115
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3144a4570f6aca2c0800000000000000
+      internalID: -4418973582667135981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_116
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae87c3c885e903e0800000000000000
+      internalID: -2086884576746565973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_117
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5ecbf4821738890800000000000000
+      internalID: -7456992140044999194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_118
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda0a88de3a0b1910800000000000000
+      internalID: 1809050940356561628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_119
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860c40703c39fbdf0800000000000000
+      internalID: -162248595716390808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_120
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c7146c1db2c7b40800000000000000
+      internalID: 5439270629931056262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_121
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 232
+        width: 13
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d38ebb2f402a3b60800000000000000
+      internalID: 7726523635115918290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_122
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 264
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e2a5d533d2e9470800000000000000
+      internalID: 8403203653352697444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_123
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 264
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b881417a70e35db70800000000000000
+      internalID: 8923106439293311115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_124
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6037714e445ab70800000000000000
+      internalID: 8909603184259040977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_125
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44748c0776b143e0800000000000000
+      internalID: -2071173731186346930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_126
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ede7b63bce27500800000000000000
+      internalID: 392636372881432069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_127
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 264
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f869ef0fdc327e9f0800000000000000
+      internalID: -439343071226849649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_128
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be7b62ac605a59f0800000000000000
+      internalID: -478981982849892688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_129
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266025e7061b88000800000000000000
+      internalID: 38475624826930786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_130
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c37cc9c33e3e21f0800000000000000
+      internalID: -1067847669490355256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_131
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 232
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce85310f50ab9930800000000000000
+      internalID: 4151087811454668484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_132
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9740c7b823ec32390800000000000000
+      internalID: -7844199409465424775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_133
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 232
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93292b6bf1e36730800000000000000
+      internalID: 3991282164731290525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_134
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48a06cba50e1f9e0800000000000000
+      internalID: -1589242513172944820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_135
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 232
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc5028ac892680a0800000000000000
+      internalID: -6879765696669000497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_136
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8006560bdb6520f0800000000000000
+      internalID: -1142388342020243315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_137
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06a2cdfaf38d3d40800000000000000
+      internalID: 5565749828522255882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_138
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 232
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6dfe9a049956bf0800000000000000
+      internalID: -331690494533839192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_139
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4dc5b2b60e277d0800000000000000
+      internalID: -2922026457316404041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_140
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 232
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8a40dbc3ff2d5a0800000000000000
+      internalID: -6497850676007884600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_141
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647adbd07b065e5e0800000000000000
+      internalID: -1880990930031499450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_142
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef4d3a9f7b710150800000000000000
+      internalID: 5837082380027645931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_143
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8eaf60fb0ba25c0800000000000000
+      internalID: -4239381764713551630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_144
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 200
+        width: 9
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34f5b312a9c79490800000000000000
+      internalID: -7739495736660331461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_145
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fe74d933d7748f0800000000000000
+      internalID: -556338368321425649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_146
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d2f777d2df2e380800000000000000
+      internalID: -8943307538284204660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_147
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13c7f41d3d51a200800000000000000
+      internalID: 189535176252441370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_148
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c44cc9b24a66ac0800000000000000
+      internalID: -3862219123202962305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_149
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 210
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d508d08fcb4aa50800000000000000
+      internalID: 6531553133158489375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_150
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc88ca76c553c660800000000000000
+      internalID: 7404856523279076532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_151
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 210
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9c749ea6724cf20800000000000000
+      internalID: 3441919355351714292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_152
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 200
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b84eae8c4247a80800000000000000
+      internalID: -8470104553824154738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_153
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdee03b1626558b0800000000000000
+      internalID: -5164113225954955780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_154
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59eda4fa0392db5d0800000000000000
+      internalID: -3045232483956498795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_155
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07f2c00ee37ad840800000000000000
+      internalID: 5249635781705922316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_156
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b57dc737c7805560800000000000000
+      internalID: 7300484285672027576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_157
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47190ca22da56ef00800000000000000
+      internalID: 1145703013919265140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_158
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baba44497fb66c460800000000000000
+      internalID: 7261610160270125995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_159
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5d6f9c635d7ae50800000000000000
+      internalID: 6820654591969252791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_160
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 200
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0d0a704f62abec0800000000000000
+      internalID: -3550482526686359317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_161
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bedc87d201d6adc0800000000000000
+      internalID: -3627982639663882576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_162
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ede9c3cffec0940800000000000000
+      internalID: 5263845931117108748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_163
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb374f44a8add7fd0800000000000000
+      internalID: -2342475943765576769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_164
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510774fab296847f0800000000000000
+      internalID: -628136511672979435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_165
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4df51620ed3617f0800000000000000
+      internalID: -642257863932773044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_166
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76adc74f833d7fc0800000000000000
+      internalID: -3495581045291637125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_167
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e5c8c240b7c6c20800000000000000
+      internalID: 3201068693011062307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_168
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff6758d7c4e13ad0800000000000000
+      internalID: -2724144752603205640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_169
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b651ca4078ceb1b00800000000000000
+      internalID: 800493423431521643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_170
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c31f535641aa450800000000000000
+      internalID: 6100711070156012698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_171
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5775b91837dce110800000000000000
+      internalID: 1291643829097953114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_172
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335bf1b2538e4fa70800000000000000
+      internalID: 8859961681999017267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_173
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1faee123dda3eb720800000000000000
+      internalID: 2863791134757284593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_174
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f5a7ce35ecc6f20800000000000000
+      internalID: 3417333077112413988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_175
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0566a5948d3fe81b0800000000000000
+      internalID: -5652312372034247088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_176
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ce84560af022140800000000000000
+      internalID: 4693330943241940087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_177
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6c5154b16cafcf0800000000000000
+      internalID: -217643811548576059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_178
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41a8493960af0c20800000000000000
+      internalID: 3174932636112560462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_179
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fd8a81ed9b7ed10800000000000000
+      internalID: 2154895310267670303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_180
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 168
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e68867a8e7049b0800000000000000
+      internalID: -5097935645024162195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_181
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 168
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844e27f8d7081f280800000000000000
+      internalID: -9011280102625713080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_182
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 136
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03da40f0b1b489310800000000000000
+      internalID: 1411961062768815408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_183
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 136
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7629fcd84afa8d730800000000000000
+      internalID: 4024159388344226407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_184
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 146
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f0f26be2b756b40800000000000000
+      internalID: 5432883966047620954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_185
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 133
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b21ecdfa4a06830800000000000000
+      internalID: 4062427939120163629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_186
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 133
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35a9837564b3baf0800000000000000
+      internalID: -381763195573263046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_187
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07c0fae10cbf1070800000000000000
+      internalID: 8079382972948596491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_188
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1af9359de859bfb0800000000000000
+      internalID: -4631572964339746274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_189
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced605906c7d9d400800000000000000
+      internalID: 349547691657686508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_190
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c1fd633e7446d60800000000000000
+      internalID: 7882504289008950396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_191
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57520202306662220800000000000000
+      internalID: 2460766410014467445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_192
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4203a4f09ca6b7cf0800000000000000
+      internalID: -253491542238810076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_193
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 142
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb73870f5d426b360800000000000000
+      internalID: 7184970756797249467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_194
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 142
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbfefb0325944d20800000000000000
+      internalID: 3261896007880735684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_195
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 136
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f736266d4d858940800000000000000
+      internalID: 5297795900237035510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_196
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 136
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb137dcba02271c0800000000000000
+      internalID: -4507504354786075657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_197
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 136
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe8164b10a3796b0800000000000000
+      internalID: -5289695458327687492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_198
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 136
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cbfb127e1634450800000000000000
+      internalID: 6071804367957113898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_199
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 136
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b8aa1addab07a00800000000000000
+      internalID: 752306598833720076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_200
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 133
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add1b04f83d0ec7f0800000000000000
+      internalID: -590519962875257382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_201
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 133
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98313976a9d3a6a20800000000000000
+      internalID: 3056323030496252809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_202
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 136
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1f6096ac1ff0950800000000000000
+      internalID: 6417613845673996740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_203
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 136
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff9dfb55f83ec570800000000000000
+      internalID: 8488784974101454836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_204
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 104
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7e7d9c63b6cffb0800000000000000
+      internalID: -4612694035275454548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_205
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 104
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9639f764c0b2de0800000000000000
+      internalID: -1356977365794461273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_206
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 108
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c22274205c2e1fb0800000000000000
+      internalID: -4675250640443530556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_207
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 111
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f628f9b6e99c788c0800000000000000
+      internalID: -3997004462020394385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_208
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 103
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3644db684a998ab30800000000000000
+      internalID: 4298854776239375459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_209
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 105
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651388c8ac2ce2e60800000000000000
+      internalID: 7939497368297681238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_210
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 108
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d5d37f0a671fcc0800000000000000
+      internalID: -3679028986870145664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_211
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 113
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9220758ed783f260800000000000000
+      internalID: 7130192024848835231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_212
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 109
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6e32356bf883d90800000000000000
+      internalID: -7117781197817387321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_213
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 113
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11f9cbd1439f4f40800000000000000
+      internalID: 5714948363226050842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_214
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7895456128384d00800000000000000
+      internalID: 957076636900366462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_215
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 104
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab3ddb09335a0430800000000000000
+      internalID: 3749901144216648616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_216
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 112
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8aee1759a8aa0a0800000000000000
+      internalID: -6869525907134043923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_217
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 106
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11feb38934218a10800000000000000
+      internalID: 1909847546423865631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_218
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45cf5552ed6d3f80800000000000000
+      internalID: -8125217333844130485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_219
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 104
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3303499784dad900800000000000000
+      internalID: 710113570121253692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_220
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23fe8ad7010a19070800000000000000
+      internalID: 8111440396559118130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_221
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6054cc7c19285320800000000000000
+      internalID: 2546830791607079018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_222
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c8d4a9edde47430800000000000000
+      internalID: 3779907527597984793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_223
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62436a783b39b3920800000000000000
+      internalID: 2971130778465219622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_224
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fe6e339fb7c2d20800000000000000
+      internalID: 3255112940929871732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_225
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b719abbfb77099630800000000000000
+      internalID: 3934183978570518907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_226
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 41
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb5f3dff3bc705e0800000000000000
+      internalID: -1943361238494913585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_227
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 41
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8e9e020d2b83db0800000000000000
+      internalID: -4811899594870232925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_228
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 41
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b18a82704ca1e0a0800000000000000
+      internalID: -6854007765081620045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_229
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1716913b7ca347a0800000000000000
+      internalID: -6394077400823097572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_230
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f64f187d843a9f0800000000000000
+      internalID: -458442646626209913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_231
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece4ac5c7e1f39910800000000000000
+      internalID: 1843082650282774222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_232
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147a7167aa5f995e0800000000000000
+      internalID: -1902219255112816831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_233
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d765d8360accf89c0800000000000000
+      internalID: -3922691761179371907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_234
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db25e900749b7fad0800000000000000
+      internalID: -2668460539589537091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_235
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f739b1c1fb10c6bd0800000000000000
+      internalID: -2635729761596632193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_236
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d912e4851c8ce70800000000000000
+      internalID: 9135764429133159698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_237
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3700172500c8b1170800000000000000
+      internalID: 8150261883668070515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_238
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 5
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba96517d916ad380800000000000000
+      internalID: -8945730380978808140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_239
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 5
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb782c0b6ffe2a50800000000000000
+      internalID: 6498412147572767687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_240
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 5
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a623a03c5eb1f10800000000000000
+      internalID: 2241637865399413399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_241
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 5
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d175e36d1fee860800000000000000
+      internalID: 7561246726872833363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_242
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 13
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76db2863f29162840800000000000000
+      internalID: 5198870510414511463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_243
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 5
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6d0926a4a57b100800000000000000
+      internalID: 123666790303717055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_244
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 13
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a1dad6d7b9d8a10800000000000000
+      internalID: 1913356379715607135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_245
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 5
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7729e75f4d397b0800000000000000
+      internalID: -5218593392336668716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Paper_246
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 5
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3336b41bdd3179000800000000000000
+      internalID: 42524564366517043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UI_Paper_0: 2413051354164591845
+      UI_Paper_1: -5790778681826699177
+      UI_Paper_10: -6093769356489211793
+      UI_Paper_100: 4533792030731294734
+      UI_Paper_101: -3256997795659362636
+      UI_Paper_102: 8552202564657123816
+      UI_Paper_103: 3742522340380383813
+      UI_Paper_104: -3399025442615881453
+      UI_Paper_105: 4059476933928767387
+      UI_Paper_106: -3302729254183730106
+      UI_Paper_107: -3986933837596553733
+      UI_Paper_108: 8534289579181673099
+      UI_Paper_109: 9084524226346530046
+      UI_Paper_11: 5472846559780511011
+      UI_Paper_110: 963301355749838624
+      UI_Paper_111: -5273233732707572794
+      UI_Paper_112: -7172025728579682617
+      UI_Paper_113: 1812097876703271329
+      UI_Paper_114: -5331502148894756705
+      UI_Paper_115: -4418973582667135981
+      UI_Paper_116: -2086884576746565973
+      UI_Paper_117: -7456992140044999194
+      UI_Paper_118: 1809050940356561628
+      UI_Paper_119: -162248595716390808
+      UI_Paper_12: 5816087736391459772
+      UI_Paper_120: 5439270629931056262
+      UI_Paper_121: 7726523635115918290
+      UI_Paper_122: 8403203653352697444
+      UI_Paper_123: 8923106439293311115
+      UI_Paper_124: 8909603184259040977
+      UI_Paper_125: -2071173731186346930
+      UI_Paper_126: 392636372881432069
+      UI_Paper_127: -439343071226849649
+      UI_Paper_128: -478981982849892688
+      UI_Paper_129: 38475624826930786
+      UI_Paper_13: -5008313866462072808
+      UI_Paper_130: -1067847669490355256
+      UI_Paper_131: 4151087811454668484
+      UI_Paper_132: -7844199409465424775
+      UI_Paper_133: 3991282164731290525
+      UI_Paper_134: -1589242513172944820
+      UI_Paper_135: -6879765696669000497
+      UI_Paper_136: -1142388342020243315
+      UI_Paper_137: 5565749828522255882
+      UI_Paper_138: -331690494533839192
+      UI_Paper_139: -2922026457316404041
+      UI_Paper_14: -6026808451782828520
+      UI_Paper_140: -6497850676007884600
+      UI_Paper_141: -1880990930031499450
+      UI_Paper_142: 5837082380027645931
+      UI_Paper_143: -4239381764713551630
+      UI_Paper_144: -7739495736660331461
+      UI_Paper_145: -556338368321425649
+      UI_Paper_146: -8943307538284204660
+      UI_Paper_147: 189535176252441370
+      UI_Paper_148: -3862219123202962305
+      UI_Paper_149: 6531553133158489375
+      UI_Paper_15: 8100960415996421394
+      UI_Paper_150: 7404856523279076532
+      UI_Paper_151: 3441919355351714292
+      UI_Paper_152: -8470104553824154738
+      UI_Paper_153: -5164113225954955780
+      UI_Paper_154: -3045232483956498795
+      UI_Paper_155: 5249635781705922316
+      UI_Paper_156: 7300484285672027576
+      UI_Paper_157: 1145703013919265140
+      UI_Paper_158: 7261610160270125995
+      UI_Paper_159: 6820654591969252791
+      UI_Paper_16: 3013694456839163036
+      UI_Paper_160: -3550482526686359317
+      UI_Paper_161: -3627982639663882576
+      UI_Paper_162: 5263845931117108748
+      UI_Paper_163: -2342475943765576769
+      UI_Paper_164: -628136511672979435
+      UI_Paper_165: -642257863932773044
+      UI_Paper_166: -3495581045291637125
+      UI_Paper_167: 3201068693011062307
+      UI_Paper_168: -2724144752603205640
+      UI_Paper_169: 800493423431521643
+      UI_Paper_17: -5942100047135987093
+      UI_Paper_170: 6100711070156012698
+      UI_Paper_171: 1291643829097953114
+      UI_Paper_172: 8859961681999017267
+      UI_Paper_173: 2863791134757284593
+      UI_Paper_174: 3417333077112413988
+      UI_Paper_175: -5652312372034247088
+      UI_Paper_176: 4693330943241940087
+      UI_Paper_177: -217643811548576059
+      UI_Paper_178: 3174932636112560462
+      UI_Paper_179: 2154895310267670303
+      UI_Paper_18: -7296661394169008085
+      UI_Paper_180: -5097935645024162195
+      UI_Paper_181: -9011280102625713080
+      UI_Paper_182: 1411961062768815408
+      UI_Paper_183: 4024159388344226407
+      UI_Paper_184: 5432883966047620954
+      UI_Paper_185: 4062427939120163629
+      UI_Paper_186: -381763195573263046
+      UI_Paper_187: 8079382972948596491
+      UI_Paper_188: -4631572964339746274
+      UI_Paper_189: 349547691657686508
+      UI_Paper_19: -4256389340929142715
+      UI_Paper_190: 7882504289008950396
+      UI_Paper_191: 2460766410014467445
+      UI_Paper_192: -253491542238810076
+      UI_Paper_193: 7184970756797249467
+      UI_Paper_194: 3261896007880735684
+      UI_Paper_195: 5297795900237035510
+      UI_Paper_196: -4507504354786075657
+      UI_Paper_197: -5289695458327687492
+      UI_Paper_198: 6071804367957113898
+      UI_Paper_199: 752306598833720076
+      UI_Paper_2: -8601631999932837875
+      UI_Paper_20: 4920817717434755768
+      UI_Paper_200: -590519962875257382
+      UI_Paper_201: 3056323030496252809
+      UI_Paper_202: 6417613845673996740
+      UI_Paper_203: 8488784974101454836
+      UI_Paper_204: -4612694035275454548
+      UI_Paper_205: -1356977365794461273
+      UI_Paper_206: -4675250640443530556
+      UI_Paper_207: -3997004462020394385
+      UI_Paper_208: 4298854776239375459
+      UI_Paper_209: 7939497368297681238
+      UI_Paper_21: 6129356961464722994
+      UI_Paper_210: -3679028986870145664
+      UI_Paper_211: 7130192024848835231
+      UI_Paper_212: -7117781197817387321
+      UI_Paper_213: 5714948363226050842
+      UI_Paper_214: 957076636900366462
+      UI_Paper_215: 3749901144216648616
+      UI_Paper_216: -6869525907134043923
+      UI_Paper_217: 1909847546423865631
+      UI_Paper_218: -8125217333844130485
+      UI_Paper_219: 710113570121253692
+      UI_Paper_22: -731564677879995656
+      UI_Paper_220: 8111440396559118130
+      UI_Paper_221: 2546830791607079018
+      UI_Paper_222: 3779907527597984793
+      UI_Paper_223: 2971130778465219622
+      UI_Paper_224: 3255112940929871732
+      UI_Paper_225: 3934183978570518907
+      UI_Paper_226: -1943361238494913585
+      UI_Paper_227: -4811899594870232925
+      UI_Paper_228: -6854007765081620045
+      UI_Paper_229: -6394077400823097572
+      UI_Paper_23: 8028165538461014602
+      UI_Paper_230: -458442646626209913
+      UI_Paper_231: 1843082650282774222
+      UI_Paper_232: -1902219255112816831
+      UI_Paper_233: -3922691761179371907
+      UI_Paper_234: -2668460539589537091
+      UI_Paper_235: -2635729761596632193
+      UI_Paper_236: 9135764429133159698
+      UI_Paper_237: 8150261883668070515
+      UI_Paper_238: -8945730380978808140
+      UI_Paper_239: 6498412147572767687
+      UI_Paper_24: 9014518158750091957
+      UI_Paper_240: 2241637865399413399
+      UI_Paper_241: 7561246726872833363
+      UI_Paper_242: 5198870510414511463
+      UI_Paper_243: 123666790303717055
+      UI_Paper_244: 1913356379715607135
+      UI_Paper_245: -5218593392336668716
+      UI_Paper_246: 42524564366517043
+      UI_Paper_25: -1983291881849137510
+      UI_Paper_26: 7322733548718000352
+      UI_Paper_27: -3041511974632753366
+      UI_Paper_28: -7027329512894571690
+      UI_Paper_29: -2137040074339074181
+      UI_Paper_3: 2953639182156185569
+      UI_Paper_30: -7827879964471179404
+      UI_Paper_31: -1206486901478283964
+      UI_Paper_32: -5862374803451540339
+      UI_Paper_33: -3217885872779720355
+      UI_Paper_34: 6945655914313455275
+      UI_Paper_35: -25525351332516811
+      UI_Paper_36: 7559753839840474752
+      UI_Paper_37: -420854722997994565
+      UI_Paper_38: 8413706198192470436
+      UI_Paper_39: -2503844218014137238
+      UI_Paper_4: 7656871463667783973
+      UI_Paper_40: -9126273173276761081
+      UI_Paper_41: -5072927681573520212
+      UI_Paper_42: -6340198654735803374
+      UI_Paper_43: -6554020745345970812
+      UI_Paper_44: 5617853179779649881
+      UI_Paper_45: 7651792283748310895
+      UI_Paper_46: -5597437746533050535
+      UI_Paper_47: -6254284046845683792
+      UI_Paper_48: 3287642487509065925
+      UI_Paper_49: -6683020103296756417
+      UI_Paper_5: 3649633435463239931
+      UI_Paper_50: -488556099319332987
+      UI_Paper_51: 6091290883494933089
+      UI_Paper_52: 6288431715101953075
+      UI_Paper_53: -8504824228815897108
+      UI_Paper_54: 2888707448503949865
+      UI_Paper_55: 3057978291929516860
+      UI_Paper_56: 288833788101504270
+      UI_Paper_57: 881035605054034403
+      UI_Paper_58: 1601932001643181626
+      UI_Paper_59: 6631407822132520786
+      UI_Paper_6: 7415855667781668843
+      UI_Paper_60: 1421017130803835256
+      UI_Paper_61: 6500021389467406130
+      UI_Paper_62: 877352737791058227
+      UI_Paper_63: 4413683979163232364
+      UI_Paper_64: -1353506370547945939
+      UI_Paper_65: 3161481827952733178
+      UI_Paper_66: 1998223269228889028
+      UI_Paper_67: 3674949809238055969
+      UI_Paper_68: -7373340962617167600
+      UI_Paper_69: -1262773161488793001
+      UI_Paper_7: -4647826948127815738
+      UI_Paper_70: 2151721539529552835
+      UI_Paper_71: -4654702756879552778
+      UI_Paper_72: -3038984658782174378
+      UI_Paper_73: -4733409123172396928
+      UI_Paper_74: -4703155357864180340
+      UI_Paper_75: 4396081993141055963
+      UI_Paper_76: -6918141716885197501
+      UI_Paper_77: 2752824432637752847
+      UI_Paper_78: -4387095209327973686
+      UI_Paper_79: 6207222737913628587
+      UI_Paper_8: -5988110336159246167
+      UI_Paper_80: 3111043544579802600
+      UI_Paper_81: 4199385352667391922
+      UI_Paper_82: 3460302584392813809
+      UI_Paper_83: 2875026666812903394
+      UI_Paper_84: -4562760085692543084
+      UI_Paper_85: -360960300719465239
+      UI_Paper_86: -2161013425453854821
+      UI_Paper_87: 5134089500480957248
+      UI_Paper_88: -5647794494152290303
+      UI_Paper_89: -3548348566205928836
+      UI_Paper_9: 1985822854420930237
+      UI_Paper_90: 1336084777429242714
+      UI_Paper_91: 3650135615529808618
+      UI_Paper_92: -2682544692494247495
+      UI_Paper_93: 3916333252333084602
+      UI_Paper_94: 2627345470767244374
+      UI_Paper_95: 4348913193259787966
+      UI_Paper_96: -3646761883089387631
+      UI_Paper_97: 4810474342426593751
+      UI_Paper_98: 7082186188679356204
+      UI_Paper_99: 9063871566301941322
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

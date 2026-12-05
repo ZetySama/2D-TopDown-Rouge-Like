@@ -1,0 +1,496 @@
+{
+    "items": [
+        {
+            "path": "Assets/_Project/Audio/UI/UiHover_1.mp3",
+            "hash": "bfcf6eda7ae43af8bb91015ca10e8dd90fba5f8a"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiHover_2.mp3",
+            "hash": "0565c1d5e33166d88e7cb9ce0a976bb368c96145"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiHover_3.mp3",
+            "hash": "a3e3d1fee6ec2c8d556a06ca452190b6ab2b7f10"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiClick_1.mp3",
+            "hash": "f64e721cf98b3534a9fb96b38e7c19ab2ec907b9"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiClick_2.mp3",
+            "hash": "cef77c0bfb26e7022678f47282c04cf3e2ab9fb4"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiClick_3.mp3",
+            "hash": "409e3b08ff181cd0c36ae51d322671c6df99f1f1"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiBack_1.mp3",
+            "hash": "59ca10fef2320d6999ec7788b62fc69b305bd8c1"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiBack_2.mp3",
+            "hash": "93bbfef9c78e954e079a29b89c760bd12fe739d4"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiBack_3.mp3",
+            "hash": "3e4918a388cf6cae28d254303abe0e1d7c3bc925"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiError_1.mp3",
+            "hash": "906369192f88ce6827fcee6d9dc409190752d4b8"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiError_2.mp3",
+            "hash": "05504cf3fd5e4cd07dc71c5ca943f63bbfe073f0"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiError_3.mp3",
+            "hash": "b288c3da0be21f049b8fe201bd46289cb3d761a8"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiSave_1.mp3",
+            "hash": "728253c2dee4fec7ed6f9f2f89b86abdda3c6633"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiSave_2.mp3",
+            "hash": "7fb323704b5c4128f79ebf1066a73e5307bbf8de"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/UiSave_3.mp3",
+            "hash": "67893ff8d8d393601a460afa9f32d3cd9665c4c3"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/CardReveal_1.mp3",
+            "hash": "22b75a7e9707f33130db8d7f206e239db36021e3"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/CardReveal_2.mp3",
+            "hash": "02b3fa20e7eebb8d6bbd263bc53d2cb0d7ea9c31"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/CardReveal_3.mp3",
+            "hash": "1574b1f13605487b8ed0babb4947558f4f044fbb"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/CardReveal_4.mp3",
+            "hash": "0b9e384e086ec0647c415bcecd084446e66983d9"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/CardSelect_1.mp3",
+            "hash": "38245c4b36caf7ce7fa2624e63c610a9916e6cca"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/CardSelect_2.mp3",
+            "hash": "02342f2ccfa541bdf998fc59727662dcb6a6dffb"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/CardSelect_3.mp3",
+            "hash": "a2163ddf1caea3a8097bbf9506099733efaa8a09"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/Purchase_1.mp3",
+            "hash": "34d457713f575347b900fb8ecc987f59ea3cf5bb"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/Purchase_2.mp3",
+            "hash": "6431a1d6bbae6bb062afdee0f06b43459eaf5269"
+        },
+        {
+            "path": "Assets/_Project/Audio/UI/Purchase_3.mp3",
+            "hash": "15e2ece443833eba9730465d219f098dad6c0346"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing1_1.mp3",
+            "hash": "9f86da07b01be1cb1ebd834c64a670e339ecb9a7"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing1_2.mp3",
+            "hash": "8923b8ecc88a44729504967aef9b8200f6acdaa4"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing1_3.mp3",
+            "hash": "28acad72b808386c5e85957869ff9e23fa4c31a3"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing1_4.mp3",
+            "hash": "3328d2929bcf5f79fae4f34ad4278d53c23e77f8"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing2_1.mp3",
+            "hash": "516abbf2f2ca3d253173cf4d20ba10f36bb6346b"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing2_2.mp3",
+            "hash": "4fb210d058e7cd31e4291a0a9c3bd5b1856e9d00"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing2_3.mp3",
+            "hash": "19848635de3a1158afaeff78c2c35f09af8bf5bd"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing2_4.mp3",
+            "hash": "afd0c26a3510eac9807eb767a53e44178180aaf6"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing3_1.mp3",
+            "hash": "a5492642fc2c6224ff89d458be5f301345e759ba"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing3_2.mp3",
+            "hash": "1f84029323f6ee5d79fdb6243f05f8b43f3dc05d"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing3_3.mp3",
+            "hash": "b019a26f6cb4af39852c87a58a6dd042f94c237b"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordSwing3_4.mp3",
+            "hash": "6499b712aa48be378ff2b3341d167f0361baa0aa"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordHit_1.mp3",
+            "hash": "e5e872af9de0ed10d48f91ef24b72a1f2158927c"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordHit_2.mp3",
+            "hash": "16a9d47e7d175875ff3029be8fc50d82e91aadbd"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordHit_3.mp3",
+            "hash": "406ef861bfc519f294c0f4c589e72a3b17a439ca"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordHit_4.mp3",
+            "hash": "69483a1bf201acbcbb95149568704f03bd14f699"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordHeavyHit_1.mp3",
+            "hash": "0e2531c1473a36803644a392f0c79477ab519134"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordHeavyHit_2.mp3",
+            "hash": "14911a6d85da3b911a88c96c0c57fe5574756dc9"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordHeavyHit_3.mp3",
+            "hash": "c0fd0f10a3def929aa8cc1b75b6d297258a7af1c"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/SwordHeavyHit_4.mp3",
+            "hash": "13c140eedbc1302210fe13860216731087585a46"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Dash_1.mp3",
+            "hash": "ff31b14fb4c1424a5f9332a1315c2ace401f1ea8"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Dash_2.mp3",
+            "hash": "ca8600dd57f585755ad75f0f079be7fe6e6784a9"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Dash_3.mp3",
+            "hash": "c316ec264d34ae6c2ff36522c99eaa24fcedbe98"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Dash_4.mp3",
+            "hash": "4b90e65ac6dd433b338ed926d3b1113daecbdf81"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/PlayerHurt_1.mp3",
+            "hash": "669434ec21d711b665784da7694286bd4c2b3c04"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/PlayerHurt_2.mp3",
+            "hash": "198070e81123ca786c65b66c1030836128f0b707"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/PlayerHurt_3.mp3",
+            "hash": "bc1d1c2570a33a6a9a914a921711e87579d3c2a4"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/PlayerHurt_4.mp3",
+            "hash": "8d8dcb43248268c587766803c7d63cdda7befeb6"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/PlayerDeath_1.mp3",
+            "hash": "c8d05d01bd3176d1e59ddfc7697771382df154ad"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/PlayerDeath_2.mp3",
+            "hash": "9226883953eae814fbba175599c59faf6e2a2b54"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/PlayerDeath_3.mp3",
+            "hash": "803886e13cc565ff478116ec3e51e9daaaca405e"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Footstep_1.mp3",
+            "hash": "73142a57c5c1af82929f32dd40d7f3335cad8552"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Footstep_2.mp3",
+            "hash": "eaaf3fdaadbb0a3379c5594967f39eb105d93293"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Footstep_3.mp3",
+            "hash": "f94b8501892159dcfe0e53a8549c88bcdafab72b"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Footstep_4.mp3",
+            "hash": "23c6446ce1e52286638b4ca59f0ffe4425fcd3ab"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/LowHealthHeartbeat_1.mp3",
+            "hash": "358037b7dd91dab40b173754926efda2ab689e63"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/HitFlesh_1.mp3",
+            "hash": "7ed83993012e9372471bd9ca368be0f839573c44"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/HitFlesh_2.mp3",
+            "hash": "cbed8a3f8882adb3f97cade2f79d06f3bf8d5d56"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/HitFlesh_3.mp3",
+            "hash": "d9cbbdf5f6aa20547d5d8eacb6b85c324dee8746"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/HitFlesh_4.mp3",
+            "hash": "4bbbb6cd7884b66641371284e6dc585cdb58bf51"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/HitCrit_1.mp3",
+            "hash": "775c5360b19de7088e95a3577d17dcb25cbf8fc6"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/HitCrit_2.mp3",
+            "hash": "377eb0d0df27d5a4a481231276a3c5e141e6f011"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/HitCrit_3.mp3",
+            "hash": "271b79561756b2db7940ff26b6d37fe349242386"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/HitCrit_4.mp3",
+            "hash": "e7dc4f9379fdca552841f634ed06c37b957232a6"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyTelegraph_1.mp3",
+            "hash": "5466ad3029f3869da5c00a30fcd09b338d4de193"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyTelegraph_2.mp3",
+            "hash": "b7dba77c0c05904d8ff3bb62dbd4cc66c2a2b130"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyTelegraph_3.mp3",
+            "hash": "b8be521bf04519e66e4beca5e8982a5390c87f43"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyAttack_1.mp3",
+            "hash": "916398d857ffc325c7593a87cc520f6083100130"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyAttack_2.mp3",
+            "hash": "9b7aa519c7cb80ec088c57332c980de29bf2a1b6"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyAttack_3.mp3",
+            "hash": "d690164f316c5234a7e4b6bd7d8d20e650c9294f"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyAttack_4.mp3",
+            "hash": "c19e366fa17bdfbd1cff86c1617e8b88cc07fc77"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyHurt_1.mp3",
+            "hash": "231a5348c125c8c4d021415f38e763ee67c239cd"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyHurt_2.mp3",
+            "hash": "7a6cd56c65dc60a77ad84f42b8c537bd1f88316e"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyHurt_3.mp3",
+            "hash": "4f2313137d0940253d5b491191d4ba795843b9fc"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyHurt_4.mp3",
+            "hash": "7e4527af0ae8b633349b0aca4a9c79f8531955ac"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyDeath_1.mp3",
+            "hash": "85b3925716a51ce339475d0b915c49ff331c04ab"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyDeath_2.mp3",
+            "hash": "744fc3ebbda15f89b02f1744c3197480e9525f65"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyDeath_3.mp3",
+            "hash": "f8241af6b5a01d155ed1fc0bf14f6ea84fc41296"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/EnemyDeath_4.mp3",
+            "hash": "edcf285bcf96cdb47c0921503eb44646214b42ec"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Explosion_1.mp3",
+            "hash": "30209c1a0fade018dc38845c225f8c367c2b5e9c"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Explosion_2.mp3",
+            "hash": "f3ff99208ff59cd5fd5e7c0ee5137d617fd6b269"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Explosion_3.mp3",
+            "hash": "53db903787d046c75e83058a653b28921adfeea3"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/DoorLock_1.mp3",
+            "hash": "bb760fbe725efc15e206e9b2575afad35fe54f7f"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/DoorLock_2.mp3",
+            "hash": "28e68bdf336930c687a95cfaeb3f4d2adc008707"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/DoorLock_3.mp3",
+            "hash": "f1b3608f6f7e8c8ccb83d62c393bed79c46c1533"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/DoorOpen_1.mp3",
+            "hash": "572f56dc2c3a334bfcc42e590567cd2b0c761bc2"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/DoorOpen_2.mp3",
+            "hash": "d51d53682b5df4b1f2d6f6b28429812429ac6a01"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/DoorOpen_3.mp3",
+            "hash": "d22af2b9511a5f471375171a9159b202e12b7d6f"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/RoomCleared_1.mp3",
+            "hash": "df983c030bc6c0d80297cdd841087bf92b944f9a"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/RoomCleared_2.mp3",
+            "hash": "abbe056de506277301278602d03ce364468894c6"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/RoomCleared_3.mp3",
+            "hash": "adc4183ca55463fd6d81eefa836d17286d7b4fd8"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/ChestOpen_1.mp3",
+            "hash": "28d86ce818a550e6531c2a1175a7300208ffbffc"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/ChestOpen_2.mp3",
+            "hash": "0eddba2b4aad8ba375034825c45fb480230949de"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/ChestOpen_3.mp3",
+            "hash": "2951734c8800d8c59594811a5277cea1f2764088"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/GoldPickup_1.mp3",
+            "hash": "531a1e3ea978d2ad26e047c2bfd0772455c8b0da"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/GoldPickup_2.mp3",
+            "hash": "b717f44ff3a609554712adc288825e2a7be9ecff"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/GoldPickup_3.mp3",
+            "hash": "60046640c7d8da94a994636dd34eb744cd508963"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/GoldPickup_4.mp3",
+            "hash": "02cd585ae8679a9b2ea0fa5e86f1a6407b8a96a4"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Heal_1.mp3",
+            "hash": "5603cda30761aec41222812e38c8ec804a2e903c"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Heal_2.mp3",
+            "hash": "21924cf2e08df1229c6ac33d1fb29a6a65172556"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/Heal_3.mp3",
+            "hash": "413d5752d6499821fec087f3674e2a90c751ca9e"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/RewardAppear_1.mp3",
+            "hash": "044ff46e5e783836ab2af2f75bce64ac321c8e1a"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/RewardAppear_2.mp3",
+            "hash": "a0accef62fbf45ae24511c0949f13e6437df55fe"
+        },
+        {
+            "path": "Assets/_Project/Audio/SFX/RewardAppear_3.mp3",
+            "hash": "5b6d0b34f9bc375ddc11a6e785ea97c72117de73"
+        },
+        {
+            "path": "Assets/_Project/Audio/Voice/voice_grumhal_intro_1.mp3",
+            "hash": "d07de397cbf2fa9b8b1bb6c04a4346b3af33569d"
+        },
+        {
+            "path": "Assets/_Project/Audio/Voice/voice_grumhal_repeat_1.mp3",
+            "hash": "80954f7ee8d78dffeb2e38221a96753ed4557bef"
+        },
+        {
+            "path": "Assets/_Project/Audio/Voice/voice_grumhal_phase2_1.mp3",
+            "hash": "f6e7d327aa1a390d9dcb380b6db1ae8bc4a32a7a"
+        },
+        {
+            "path": "Assets/_Project/Audio/Voice/voice_grumhal_phase3_1.mp3",
+            "hash": "ba7ed47ab871b425f975e6cae89a67d49bed51af"
+        },
+        {
+            "path": "Assets/_Project/Audio/Voice/voice_grumhal_playerdied_1.mp3",
+            "hash": "bc1c09d8bd15fd39d1e07f3ac8cd870c8f21ab67"
+        },
+        {
+            "path": "Assets/_Project/Audio/Voice/voice_grumhal_defeat_1.mp3",
+            "hash": "165b0175539ea10d4ec589020af98699da469b19"
+        },
+        {
+            "path": "Assets/_Project/Audio/Voice/voice_vharok_intro_1.mp3",
+            "hash": "c1270ef68e32afdaf4da1e4828f6cebb3c3f0699"
+        },
+        {
+            "path": "Assets/_Project/Audio/Voice/voice_vharok_repeat_1.mp3",
+            "hash": "50d82b0c765337d38e07de31a5f64105919f5c07"
+        },
+        {
+            "path": "Assets/_Project/Audio/Voice/voice_vharok_phase2_1.mp3",
+            "hash": "dd560f2e21eb6f6723a400f2a2eedce0e3ffccd3"
+        },
+        {
+            "path": "Assets/_Project/Audio/Voice/voice_vharok_phase3_1.mp3",
+            "hash": "ad79403b1420bec4d8e6e3eca85f6c459be32c89"
+        },
+        {
+            "path": "Assets/_Project/Audio/Ambience/amb_hub_fire_1.mp3",
+            "hash": "8bebc754623b25f26ddd3961a8b1fa46cc6d88e0"
+        },
+        {
+            "path": "Assets/_Project/Audio/Ambience/amb_forest_1.mp3",
+            "hash": "9d10f10de54eee5937914b5e8ea09c7168a7f3a1"
+        },
+        {
+            "path": "Assets/_Project/Audio/Ambience/amb_crypt_1.mp3",
+            "hash": "b631e496f639e71b7be752825664711417f538b7"
+        },
+        {
+            "path": "Assets/_Project/Audio/Ambience/amb_lava_1.mp3",
+            "hash": "1979fb14df4be4c86b9a55741e148813291692f3"
+        }
+    ]
+}

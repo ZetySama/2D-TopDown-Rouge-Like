@@ -1,0 +1,3627 @@
+fileFormatVersion: 2
+guid: 90fd1a24e4d66e740b0d2f6eff3a7aba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4590708873968582195
+    second: Freebies_Icons_Skills_0
+  - first:
+      213: 7127973733696220479
+    second: Freebies_Icons_Skills_1
+  - first:
+      213: 1678551287396840620
+    second: Freebies_Icons_Skills_2
+  - first:
+      213: -8237072552839377190
+    second: Freebies_Icons_Skills_3
+  - first:
+      213: -2119562974530191132
+    second: Freebies_Icons_Skills_4
+  - first:
+      213: -7233481953816866982
+    second: Freebies_Icons_Skills_5
+  - first:
+      213: 4581232079313933763
+    second: Freebies_Icons_Skills_6
+  - first:
+      213: 5598364037098723161
+    second: Freebies_Icons_Skills_7
+  - first:
+      213: -6052518730668901231
+    second: Freebies_Icons_Skills_8
+  - first:
+      213: 1650865981484554614
+    second: Freebies_Icons_Skills_9
+  - first:
+      213: 7354362450458730623
+    second: Freebies_Icons_Skills_10
+  - first:
+      213: 2999266403380956359
+    second: Freebies_Icons_Skills_11
+  - first:
+      213: 3152787099583949535
+    second: Freebies_Icons_Skills_12
+  - first:
+      213: 3394175669263034433
+    second: Freebies_Icons_Skills_13
+  - first:
+      213: -7911290240440424177
+    second: Freebies_Icons_Skills_14
+  - first:
+      213: 5341066493948904945
+    second: Freebies_Icons_Skills_15
+  - first:
+      213: 3527477767343895995
+    second: Freebies_Icons_Skills_16
+  - first:
+      213: 2718541690129076068
+    second: Freebies_Icons_Skills_17
+  - first:
+      213: 5707800792414609255
+    second: Freebies_Icons_Skills_18
+  - first:
+      213: -4087677476808358700
+    second: Freebies_Icons_Skills_19
+  - first:
+      213: 6163381485614395722
+    second: Freebies_Icons_Skills_20
+  - first:
+      213: 1802544231802535287
+    second: Freebies_Icons_Skills_21
+  - first:
+      213: -8746365872777176635
+    second: Freebies_Icons_Skills_22
+  - first:
+      213: -2727016210038411013
+    second: Freebies_Icons_Skills_23
+  - first:
+      213: -2117905501212877220
+    second: Freebies_Icons_Skills_24
+  - first:
+      213: 7883120640700568866
+    second: Freebies_Icons_Skills_25
+  - first:
+      213: -7820737438199182802
+    second: Freebies_Icons_Skills_26
+  - first:
+      213: -1987546720508305995
+    second: Freebies_Icons_Skills_27
+  - first:
+      213: -7433569466916275447
+    second: Freebies_Icons_Skills_28
+  - first:
+      213: 1978415654172463887
+    second: Freebies_Icons_Skills_29
+  - first:
+      213: -726675032010169598
+    second: Freebies_Icons_Skills_30
+  - first:
+      213: 6780778137638988564
+    second: Freebies_Icons_Skills_31
+  - first:
+      213: -4106920325421296163
+    second: Freebies_Icons_Skills_32
+  - first:
+      213: 5936963922622809692
+    second: Freebies_Icons_Skills_33
+  - first:
+      213: -3362729715061583208
+    second: Freebies_Icons_Skills_34
+  - first:
+      213: -281859152121177968
+    second: Freebies_Icons_Skills_35
+  - first:
+      213: -7126582241162856808
+    second: Freebies_Icons_Skills_36
+  - first:
+      213: 8763790857563033698
+    second: Freebies_Icons_Skills_37
+  - first:
+      213: -2451954911217001430
+    second: Freebies_Icons_Skills_38
+  - first:
+      213: -6576896934793422162
+    second: Freebies_Icons_Skills_39
+  - first:
+      213: 8978126173617079141
+    second: Freebies_Icons_Skills_40
+  - first:
+      213: 3497664599971277732
+    second: Freebies_Icons_Skills_41
+  - first:
+      213: 5909821630201962517
+    second: Freebies_Icons_Skills_42
+  - first:
+      213: -7770070267619824341
+    second: Freebies_Icons_Skills_43
+  - first:
+      213: -4082581638652742106
+    second: Freebies_Icons_Skills_44
+  - first:
+      213: -7328848046358866113
+    second: Freebies_Icons_Skills_45
+  - first:
+      213: 3104457669088919435
+    second: Freebies_Icons_Skills_46
+  - first:
+      213: -5729181176925290874
+    second: Freebies_Icons_Skills_47
+  - first:
+      213: -8981827195626445118
+    second: Freebies_Icons_Skills_48
+  - first:
+      213: 2262898852725290203
+    second: Freebies_Icons_Skills_49
+  - first:
+      213: -4598119246620693208
+    second: Freebies_Icons_Skills_50
+  - first:
+      213: -8714715453133125645
+    second: Freebies_Icons_Skills_51
+  - first:
+      213: -6954172844695521923
+    second: Freebies_Icons_Skills_52
+  - first:
+      213: 7374811963298522083
+    second: Freebies_Icons_Skills_53
+  - first:
+      213: 5057348175097519632
+    second: Freebies_Icons_Skills_54
+  - first:
+      213: 8859713868523180020
+    second: Freebies_Icons_Skills_55
+  - first:
+      213: 588935076966612303
+    second: Freebies_Icons_Skills_56
+  - first:
+      213: -2097660864727611767
+    second: Freebies_Icons_Skills_57
+  - first:
+      213: -9178995160902742934
+    second: Freebies_Icons_Skills_58
+  - first:
+      213: 1638065025878388334
+    second: Freebies_Icons_Skills_59
+  - first:
+      213: -7639703328448875195
+    second: Freebies_Icons_Skills_60
+  - first:
+      213: 839996497358915357
+    second: Freebies_Icons_Skills_61
+  - first:
+      213: 3577702482536502251
+    second: Freebies_Icons_Skills_62
+  - first:
+      213: -1062761472231725493
+    second: Freebies_Icons_Skills_63
+  - first:
+      213: 9046152724086676776
+    second: Freebies_Icons_Skills_64
+  - first:
+      213: 4184261573965866526
+    second: Freebies_Icons_Skills_65
+  - first:
+      213: 7557123507672264672
+    second: Freebies_Icons_Skills_66
+  - first:
+      213: 1714369763843423089
+    second: Freebies_Icons_Skills_67
+  - first:
+      213: -9041326113917214348
+    second: Freebies_Icons_Skills_68
+  - first:
+      213: -3394447811182120470
+    second: Freebies_Icons_Skills_69
+  - first:
+      213: 1882879734417047837
+    second: Freebies_Icons_Skills_70
+  - first:
+      213: -1458115034106455256
+    second: Freebies_Icons_Skills_71
+  - first:
+      213: 37018156417364323
+    second: Freebies_Icons_Skills_72
+  - first:
+      213: -2393046101316513428
+    second: Freebies_Icons_Skills_73
+  - first:
+      213: -8668481515448507648
+    second: Freebies_Icons_Skills_74
+  - first:
+      213: 7986335124892618756
+    second: Freebies_Icons_Skills_75
+  - first:
+      213: 2803364911694944871
+    second: Freebies_Icons_Skills_76
+  - first:
+      213: 6374809900364698380
+    second: Freebies_Icons_Skills_77
+  - first:
+      213: -8987947903969625068
+    second: Freebies_Icons_Skills_78
+  - first:
+      213: -1216503147738604937
+    second: Freebies_Icons_Skills_79
+  - first:
+      213: -3484746649798094088
+    second: Freebies_Icons_Skills_80
+  - first:
+      213: -812825906760944804
+    second: Freebies_Icons_Skills_81
+  - first:
+      213: -8878200198552378103
+    second: Freebies_Icons_Skills_82
+  - first:
+      213: -5112650071977213321
+    second: Freebies_Icons_Skills_83
+  - first:
+      213: -4305890745660703554
+    second: Freebies_Icons_Skills_84
+  - first:
+      213: 1726592939616303669
+    second: Freebies_Icons_Skills_85
+  - first:
+      213: 8911691775086355062
+    second: Freebies_Icons_Skills_86
+  - first:
+      213: -6632858029872168382
+    second: Freebies_Icons_Skills_87
+  - first:
+      213: 502776095857919996
+    second: Freebies_Icons_Skills_88
+  - first:
+      213: 1413636302930087640
+    second: Freebies_Icons_Skills_89
+  - first:
+      213: -376200238553099369
+    second: Freebies_Icons_Skills_90
+  - first:
+      213: 1185637904889095493
+    second: Freebies_Icons_Skills_91
+  - first:
+      213: 4870493948813263191
+    second: Freebies_Icons_Skills_92
+  - first:
+      213: -7135220155022096311
+    second: Freebies_Icons_Skills_93
+  - first:
+      213: 3860306754042382449
+    second: Freebies_Icons_Skills_94
+  - first:
+      213: -1900186041344815296
+    second: Freebies_Icons_Skills_95
+  - first:
+      213: 3367293999156234848
+    second: Freebies_Icons_Skills_96
+  - first:
+      213: -584118697417646620
+    second: Freebies_Icons_Skills_97
+  - first:
+      213: 2608809572590336718
+    second: Freebies_Icons_Skills_98
+  - first:
+      213: -882828579314174745
+    second: Freebies_Icons_Skills_99
+  - first:
+      213: 5646234148046635926
+    second: Freebies_Icons_Skills_100
+  - first:
+      213: 4365260940368217187
+    second: Freebies_Icons_Skills_101
+  - first:
+      213: 2559246651055277136
+    second: Freebies_Icons_Skills_102
+  - first:
+      213: -6053401645930151219
+    second: Freebies_Icons_Skills_103
+  - first:
+      213: 7915318185645843683
+    second: Freebies_Icons_Skills_104
+  - first:
+      213: -6121185029535389559
+    second: Freebies_Icons_Skills_105
+  - first:
+      213: -8341508332444311247
+    second: Freebies_Icons_Skills_106
+  - first:
+      213: -7404868799819611071
+    second: Freebies_Icons_Skills_107
+  - first:
+      213: -8939720772489544887
+    second: Freebies_Icons_Skills_108
+  - first:
+      213: -8123426407416682424
+    second: Freebies_Icons_Skills_109
+  - first:
+      213: 5967568312579628367
+    second: Freebies_Icons_Skills_110
+  - first:
+      213: -28705545829191633
+    second: Freebies_Icons_Skills_111
+  - first:
+      213: 7899573491573721622
+    second: Freebies_Icons_Skills_112
+  - first:
+      213: 5518675106488436625
+    second: Freebies_Icons_Skills_113
+  - first:
+      213: -4884041057082076939
+    second: Freebies_Icons_Skills_114
+  - first:
+      213: 4074781780009211859
+    second: Freebies_Icons_Skills_115
+  - first:
+      213: -2221712647470436584
+    second: Freebies_Icons_Skills_116
+  - first:
+      213: -6584121890574159784
+    second: Freebies_Icons_Skills_117
+  - first:
+      213: -8412570603674902386
+    second: Freebies_Icons_Skills_118
+  - first:
+      213: 8086114882231708501
+    second: Freebies_Icons_Skills_119
+  - first:
+      213: 970651512153985452
+    second: Freebies_Icons_Skills_120
+  - first:
+      213: -6882377496901753284
+    second: Freebies_Icons_Skills_121
+  - first:
+      213: 8916928992551150255
+    second: Freebies_Icons_Skills_122
+  - first:
+      213: -7856519547975088369
+    second: Freebies_Icons_Skills_123
+  - first:
+      213: 2401690264204624344
+    second: Freebies_Icons_Skills_124
+  - first:
+      213: 7769952752920147657
+    second: Freebies_Icons_Skills_125
+  - first:
+      213: -5213218580918583957
+    second: Freebies_Icons_Skills_126
+  - first:
+      213: -4609401514140608082
+    second: Freebies_Icons_Skills_127
+  - first:
+      213: -4527686813943560071
+    second: Freebies_Icons_Skills_128
+  - first:
+      213: -6413629869848177023
+    second: Freebies_Icons_Skills_129
+  - first:
+      213: 1379116412369483185
+    second: Freebies_Icons_Skills_130
+  - first:
+      213: 2841585043162026062
+    second: Freebies_Icons_Skills_131
+  - first:
+      213: -2164071104194560422
+    second: Freebies_Icons_Skills_132
+  - first:
+      213: -2767907089450052706
+    second: Freebies_Icons_Skills_133
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 245
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e7124f56975bf30800000000000000
+      internalID: 4590708873968582195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_1
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 232
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d274d5856abe260800000000000000
+      internalID: 7127973733696220479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_2
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 244
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca43096a0896b4710800000000000000
+      internalID: 1678551287396840620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_3
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 225
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade83e2b72a00bd80800000000000000
+      internalID: -8237072552839377190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_4
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 225
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0ce0064bcc592e0800000000000000
+      internalID: -2119562974530191132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_5
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 225
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f0c85dc728d9b90800000000000000
+      internalID: -7233481953816866982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_6
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 225
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c59121cd4ec39f30800000000000000
+      internalID: 4581232079313933763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_7
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 225
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957579a2e6261bd40800000000000000
+      internalID: 5598364037098723161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_8
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 227
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cf4163842210ca0800000000000000
+      internalID: -6052518730668901231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_9
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 225
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679d92e0ddd09e610800000000000000
+      internalID: 1650865981484554614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_10
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 225
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7060110fa1ff0660800000000000000
+      internalID: 7354362450458730623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_11
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 229
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc094037e88f9920800000000000000
+      internalID: 2999266403380956359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 230
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdaa223b923f0cb20800000000000000
+      internalID: 3152787099583949535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_13
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 234
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14862bfb9c88a1f20800000000000000
+      internalID: 3394175669263034433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_14
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 227
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09a88f2173753290800000000000000
+      internalID: -7911290240440424177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 193
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5c0959da74f1a40800000000000000
+      internalID: 5341066493948904945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_16
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 193
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5fe9b075e14f030800000000000000
+      internalID: 3527477767343895995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_17
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 193
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fcb3383433ab520800000000000000
+      internalID: 2718541690129076068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_18
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 212
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fd098549e263f40800000000000000
+      internalID: 5707800792414609255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_19
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 200
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d409760ef6a547c0800000000000000
+      internalID: -4087677476808358700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_20
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 216
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41f3416ecab88550800000000000000
+      internalID: 6163381485614395722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_21
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 212
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77df484bd6ce30910800000000000000
+      internalID: 1802544231802535287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_22
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 193
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c95485349aae9680800000000000000
+      internalID: -8746365872777176635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_23
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 193
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0bdef8431b72ad0800000000000000
+      internalID: -2727016210038411013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_24
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 193
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e5c54fa20bb92e0800000000000000
+      internalID: -2117905501212877220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_25
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 193
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225d186c478766d60800000000000000
+      internalID: 7883120640700568866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_26
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 193
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a0a8a6cb8277390800000000000000
+      internalID: -7820737438199182802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_27
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 194
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd1c95c9c0da64e0800000000000000
+      internalID: -1987546720508305995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_28
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 199
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bf34f54f7a6d890800000000000000
+      internalID: -7433569466916275447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_29
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 205
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03950d2e8eb47b10800000000000000
+      internalID: 1978415654172463887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_30
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 194
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20363e198e45ae5f0800000000000000
+      internalID: -726675032010169598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_31
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 169
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41be4b24ac92a1e50800000000000000
+      internalID: 6780778137638988564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_32
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 184
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd59e6239b94107c0800000000000000
+      internalID: -4106920325421296163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_33
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 176
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c560e347b35546250800000000000000
+      internalID: 5936963922622809692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_34
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 161
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8929a12042f2551d0800000000000000
+      internalID: -3362729715061583208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_35
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 161
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098df113892a61cf0800000000000000
+      internalID: -281859152121177968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_36
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 161
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89671ecb53b491d90800000000000000
+      internalID: -7126582241162856808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_37
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 161
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2605cd63a5d3f9970800000000000000
+      internalID: 8763790857563033698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_38
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 161
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cd2afcff7e8fdd0800000000000000
+      internalID: -2451954911217001430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_39
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 161
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa584d651b2ab4a0800000000000000
+      internalID: -6576896934793422162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_40
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 179
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563451fcf26b89c70800000000000000
+      internalID: 8978126173617079141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_41
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 161
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab2fb81c633a8030800000000000000
+      internalID: 3497664599971277732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_42
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 178
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510ab1a0677e30250800000000000000
+      internalID: 5909821630201962517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_43
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 161
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d22ba524a2b2490800000000000000
+      internalID: -7770070267619824341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_44
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 179
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626329d41a1c757c0800000000000000
+      internalID: -4082581638652742106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_45
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 177
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37d6ff1883ba4a90800000000000000
+      internalID: -7328848046358866113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_46
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 163
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f384a4dcf351b20800000000000000
+      internalID: 3104457669088919435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_47
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e7387f21cdd70b0800000000000000
+      internalID: -5729181176925290874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_48
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 129
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c62ebad0c32a5380800000000000000
+      internalID: -8981827195626445118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_49
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 149
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd47457648e676f10800000000000000
+      internalID: 2262898852725290203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_50
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 129
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d694638e23030c0800000000000000
+      internalID: -4598119246620693208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_51
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 147
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f78469c77c1f0780800000000000000
+      internalID: -8714715453133125645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_52
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 129
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75714d74a0dd7f90800000000000000
+      internalID: -6954172844695521923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_53
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 146
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3a5bd3868985660800000000000000
+      internalID: 7374811963298522083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_54
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 129
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e582ace5f4f2640800000000000000
+      internalID: 5057348175097519632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_55
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 147
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff0de892d604fa70800000000000000
+      internalID: 8859713868523180020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_56
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 129
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4dbc5a05515c2800800000000000000
+      internalID: 588935076966612303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_57
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 149
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9860ca2be8c93e2e0800000000000000
+      internalID: -2097660864727611767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_58
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 129
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ccc579888ad9080800000000000000
+      internalID: -9178995160902742934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_59
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 147
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ee87256739bb610800000000000000
+      internalID: 1638065025878388334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_60
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 129
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5457f66bc425af590800000000000000
+      internalID: -7639703328448875195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_61
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 146
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1786a52d5448ab00800000000000000
+      internalID: 839996497358915357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_62
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 129
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be31f9fc37d86a130800000000000000
+      internalID: 3577702482536502251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_63
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 129
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4628ae52105041f0800000000000000
+      internalID: -1062761472231725493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_64
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 142
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d5e1759f36a8d70800000000000000
+      internalID: 9046152724086676776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_65
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 149
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e166d8b7bbb711a30800000000000000
+      internalID: 4184261573965866526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_66
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 97
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef2f867acb40e860800000000000000
+      internalID: 7557123507672264672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_67
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 115
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bbe83973aaac710800000000000000
+      internalID: 1714369763843423089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_68
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 97
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47160896dc1c68280800000000000000
+      internalID: -9041326113917214348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_69
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 114
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae133e543bf74e0d0800000000000000
+      internalID: -3394447811182120470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_70
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 97
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11c5bc7425512a10800000000000000
+      internalID: 1882879734417047837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_71
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 115
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b9d661a1cb3cbe0800000000000000
+      internalID: -1458115034106455256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_72
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 97
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3613f7f21d3838000800000000000000
+      internalID: 37018156417364323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_73
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 110
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6155efef313aced0800000000000000
+      internalID: -2393046101316513428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_74
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 117
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003e6a14dfd53b780800000000000000
+      internalID: -8668481515448507648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_75
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 97
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40013709b7925de60800000000000000
+      internalID: 7986335124892618756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_76
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 115
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a1f59c88d87e620800000000000000
+      internalID: 2803364911694944871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_77
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 97
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0391e544dfd77850800000000000000
+      internalID: 6374809900364698380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_78
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 114
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c7c246005644380800000000000000
+      internalID: -8987947903969625068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_79
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 97
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a55ea15dc1e1fe0800000000000000
+      internalID: -1216503147738604937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_80
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 97
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f25d8e8261b3afc0800000000000000
+      internalID: -3484746649798094088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_81
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 110
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c537743f42348b4f0800000000000000
+      internalID: -812825906760944804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_82
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 117
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905ab7845fb4ac480800000000000000
+      internalID: -8878200198552378103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_83
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 97
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7724ce6f8d73c09b0800000000000000
+      internalID: -5112650071977213321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_84
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 115
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc704f2e276e34c0800000000000000
+      internalID: -4305890745660703554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_85
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 104
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53af685712716f710800000000000000
+      internalID: 1726592939616303669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_86
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 104
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672eac90470bcab70800000000000000
+      internalID: 8911691775086355062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_87
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 104
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2424fd3a3ca53f3a0800000000000000
+      internalID: -6632858029872168382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_88
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 104
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf74b2302383af600800000000000000
+      internalID: 502776095857919996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_89
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 65
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de8ebd4abe3e9310800000000000000
+      internalID: 1413636302930087640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_90
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 82
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79310a050e777caf0800000000000000
+      internalID: -376200238553099369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_91
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 65
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5452729846b347010800000000000000
+      internalID: 1185637904889095493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_92
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 83
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75144b30178779340800000000000000
+      internalID: 4870493948813263191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_93
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 65
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94843b1b21b9afc90800000000000000
+      internalID: -7135220155022096311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_94
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 78
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178ccbe3a80929530800000000000000
+      internalID: 3860306754042382449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_95
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 85
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f8c7eecde21a5e0800000000000000
+      internalID: -1900186041344815296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_96
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 67
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a03023d080bbe20800000000000000
+      internalID: 3367293999156234848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_97
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 65
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edd1c5b32bc4e7f0800000000000000
+      internalID: -584118697417646620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_98
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 65
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecab2e4fb7a543420800000000000000
+      internalID: 2608809572590336718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_99
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 65
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e47a64a5109fb3f0800000000000000
+      internalID: -882828579314174745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_100
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 65
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6930009ea047b5e40800000000000000
+      internalID: 5646234148046635926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_101
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 65
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364098672b5849c30800000000000000
+      internalID: 4365260940368217187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_102
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 72
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05402c80545448320800000000000000
+      internalID: 2559246651055277136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_103
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 72
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2819b764ffdfba0800000000000000
+      internalID: -6053401645930151219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_104
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 76
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e42c93e3fbd8dd60800000000000000
+      internalID: 7915318185645843683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_105
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 39
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988aa16a5ae2d0ba0800000000000000
+      internalID: -6121185029535389559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_106
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 44
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13122b9ed520d3c80800000000000000
+      internalID: -8341508332444311247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_107
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 33
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144016a2f0f9c3990800000000000000
+      internalID: -7404868799819611071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_108
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 34
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b7494725bbfe380800000000000000
+      internalID: -8939720772489544887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_109
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 33
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848a6e2e8bac34f80800000000000000
+      internalID: -8123426407416682424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_110
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 33
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d9f2443cf01d250800000000000000
+      internalID: 5967568312579628367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_111
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 33
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2074c945740a9ff0800000000000000
+      internalID: -28705545829191633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_112
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 33
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a0852ac3ce0ad60800000000000000
+      internalID: 7899573491573721622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_113
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 33
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197c80925c5469c40800000000000000
+      internalID: 5518675106488436625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_114
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 44
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0133c0986683cb0800000000000000
+      internalID: -4884041057082076939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_115
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 39
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7dea690788c8830800000000000000
+      internalID: 4074781780009211859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_116
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 39
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f28864e14ea21e0800000000000000
+      internalID: -2221712647470436584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_117
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 44
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8503472560080a4a0800000000000000
+      internalID: -6584121890574159784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_118
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 39
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8060109b9b804b80800000000000000
+      internalID: -8412570603674902386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_119
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bab60b4a6a73070800000000000000
+      internalID: 8086114882231708501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_120
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 2
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca152a65862787d00800000000000000
+      internalID: 970651512153985452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_121
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3667078122ec70a0800000000000000
+      internalID: -6882377496901753284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_122
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2a460ccab4fbb70800000000000000
+      internalID: 8916928992551150255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_123
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f074804c81908f290800000000000000
+      internalID: -7856519547975088369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_124
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d14e621294845120800000000000000
+      internalID: 2401690264204624344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_125
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6bf5f9cda64db60800000000000000
+      internalID: 7769952752920147657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_126
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 12
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6db1eb425de6a7b0800000000000000
+      internalID: -5213218580918583957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_127
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 7
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9508a9ebd1800c0800000000000000
+      internalID: -4609401514140608082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_128
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 4
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9788ca8d4dc6a21c0800000000000000
+      internalID: -4527686813943560071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_129
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 7
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1865dde3d953ef6a0800000000000000
+      internalID: -6413629869848177023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_130
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 12
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5b137f11b932310800000000000000
+      internalID: 1379116412369483185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_131
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 7
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e405cb89a865f6720800000000000000
+      internalID: 2841585043162026062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_132
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 4
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ebbc5ebcca7f1e0800000000000000
+      internalID: -2164071104194560422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Freebies_Icons_Skills_133
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e935b0aca2b6699d0800000000000000
+      internalID: -2767907089450052706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Freebies_Icons_Skills_0: 4590708873968582195
+      Freebies_Icons_Skills_1: 7127973733696220479
+      Freebies_Icons_Skills_10: 7354362450458730623
+      Freebies_Icons_Skills_100: 5646234148046635926
+      Freebies_Icons_Skills_101: 4365260940368217187
+      Freebies_Icons_Skills_102: 2559246651055277136
+      Freebies_Icons_Skills_103: -6053401645930151219
+      Freebies_Icons_Skills_104: 7915318185645843683
+      Freebies_Icons_Skills_105: -6121185029535389559
+      Freebies_Icons_Skills_106: -8341508332444311247
+      Freebies_Icons_Skills_107: -7404868799819611071
+      Freebies_Icons_Skills_108: -8939720772489544887
+      Freebies_Icons_Skills_109: -8123426407416682424
+      Freebies_Icons_Skills_11: 2999266403380956359
+      Freebies_Icons_Skills_110: 5967568312579628367
+      Freebies_Icons_Skills_111: -28705545829191633
+      Freebies_Icons_Skills_112: 7899573491573721622
+      Freebies_Icons_Skills_113: 5518675106488436625
+      Freebies_Icons_Skills_114: -4884041057082076939
+      Freebies_Icons_Skills_115: 4074781780009211859
+      Freebies_Icons_Skills_116: -2221712647470436584
+      Freebies_Icons_Skills_117: -6584121890574159784
+      Freebies_Icons_Skills_118: -8412570603674902386
+      Freebies_Icons_Skills_119: 8086114882231708501
+      Freebies_Icons_Skills_12: 3152787099583949535
+      Freebies_Icons_Skills_120: 970651512153985452
+      Freebies_Icons_Skills_121: -6882377496901753284
+      Freebies_Icons_Skills_122: 8916928992551150255
+      Freebies_Icons_Skills_123: -7856519547975088369
+      Freebies_Icons_Skills_124: 2401690264204624344
+      Freebies_Icons_Skills_125: 7769952752920147657
+      Freebies_Icons_Skills_126: -5213218580918583957
+      Freebies_Icons_Skills_127: -4609401514140608082
+      Freebies_Icons_Skills_128: -4527686813943560071
+      Freebies_Icons_Skills_129: -6413629869848177023
+      Freebies_Icons_Skills_13: 3394175669263034433
+      Freebies_Icons_Skills_130: 1379116412369483185
+      Freebies_Icons_Skills_131: 2841585043162026062
+      Freebies_Icons_Skills_132: -2164071104194560422
+      Freebies_Icons_Skills_133: -2767907089450052706
+      Freebies_Icons_Skills_14: -7911290240440424177
+      Freebies_Icons_Skills_15: 5341066493948904945
+      Freebies_Icons_Skills_16: 3527477767343895995
+      Freebies_Icons_Skills_17: 2718541690129076068
+      Freebies_Icons_Skills_18: 5707800792414609255
+      Freebies_Icons_Skills_19: -4087677476808358700
+      Freebies_Icons_Skills_2: 1678551287396840620
+      Freebies_Icons_Skills_20: 6163381485614395722
+      Freebies_Icons_Skills_21: 1802544231802535287
+      Freebies_Icons_Skills_22: -8746365872777176635
+      Freebies_Icons_Skills_23: -2727016210038411013
+      Freebies_Icons_Skills_24: -2117905501212877220
+      Freebies_Icons_Skills_25: 7883120640700568866
+      Freebies_Icons_Skills_26: -7820737438199182802
+      Freebies_Icons_Skills_27: -1987546720508305995
+      Freebies_Icons_Skills_28: -7433569466916275447
+      Freebies_Icons_Skills_29: 1978415654172463887
+      Freebies_Icons_Skills_3: -8237072552839377190
+      Freebies_Icons_Skills_30: -726675032010169598
+      Freebies_Icons_Skills_31: 6780778137638988564
+      Freebies_Icons_Skills_32: -4106920325421296163
+      Freebies_Icons_Skills_33: 5936963922622809692
+      Freebies_Icons_Skills_34: -3362729715061583208
+      Freebies_Icons_Skills_35: -281859152121177968
+      Freebies_Icons_Skills_36: -7126582241162856808
+      Freebies_Icons_Skills_37: 8763790857563033698
+      Freebies_Icons_Skills_38: -2451954911217001430
+      Freebies_Icons_Skills_39: -6576896934793422162
+      Freebies_Icons_Skills_4: -2119562974530191132
+      Freebies_Icons_Skills_40: 8978126173617079141
+      Freebies_Icons_Skills_41: 3497664599971277732
+      Freebies_Icons_Skills_42: 5909821630201962517
+      Freebies_Icons_Skills_43: -7770070267619824341
+      Freebies_Icons_Skills_44: -4082581638652742106
+      Freebies_Icons_Skills_45: -7328848046358866113
+      Freebies_Icons_Skills_46: 3104457669088919435
+      Freebies_Icons_Skills_47: -5729181176925290874
+      Freebies_Icons_Skills_48: -8981827195626445118
+      Freebies_Icons_Skills_49: 2262898852725290203
+      Freebies_Icons_Skills_5: -7233481953816866982
+      Freebies_Icons_Skills_50: -4598119246620693208
+      Freebies_Icons_Skills_51: -8714715453133125645
+      Freebies_Icons_Skills_52: -6954172844695521923
+      Freebies_Icons_Skills_53: 7374811963298522083
+      Freebies_Icons_Skills_54: 5057348175097519632
+      Freebies_Icons_Skills_55: 8859713868523180020
+      Freebies_Icons_Skills_56: 588935076966612303
+      Freebies_Icons_Skills_57: -2097660864727611767
+      Freebies_Icons_Skills_58: -9178995160902742934
+      Freebies_Icons_Skills_59: 1638065025878388334
+      Freebies_Icons_Skills_6: 4581232079313933763
+      Freebies_Icons_Skills_60: -7639703328448875195
+      Freebies_Icons_Skills_61: 839996497358915357
+      Freebies_Icons_Skills_62: 3577702482536502251
+      Freebies_Icons_Skills_63: -1062761472231725493
+      Freebies_Icons_Skills_64: 9046152724086676776
+      Freebies_Icons_Skills_65: 4184261573965866526
+      Freebies_Icons_Skills_66: 7557123507672264672
+      Freebies_Icons_Skills_67: 1714369763843423089
+      Freebies_Icons_Skills_68: -9041326113917214348
+      Freebies_Icons_Skills_69: -3394447811182120470
+      Freebies_Icons_Skills_7: 5598364037098723161
+      Freebies_Icons_Skills_70: 1882879734417047837
+      Freebies_Icons_Skills_71: -1458115034106455256
+      Freebies_Icons_Skills_72: 37018156417364323
+      Freebies_Icons_Skills_73: -2393046101316513428
+      Freebies_Icons_Skills_74: -8668481515448507648
+      Freebies_Icons_Skills_75: 7986335124892618756
+      Freebies_Icons_Skills_76: 2803364911694944871
+      Freebies_Icons_Skills_77: 6374809900364698380
+      Freebies_Icons_Skills_78: -8987947903969625068
+      Freebies_Icons_Skills_79: -1216503147738604937
+      Freebies_Icons_Skills_8: -6052518730668901231
+      Freebies_Icons_Skills_80: -3484746649798094088
+      Freebies_Icons_Skills_81: -812825906760944804
+      Freebies_Icons_Skills_82: -8878200198552378103
+      Freebies_Icons_Skills_83: -5112650071977213321
+      Freebies_Icons_Skills_84: -4305890745660703554
+      Freebies_Icons_Skills_85: 1726592939616303669
+      Freebies_Icons_Skills_86: 8911691775086355062
+      Freebies_Icons_Skills_87: -6632858029872168382
+      Freebies_Icons_Skills_88: 502776095857919996
+      Freebies_Icons_Skills_89: 1413636302930087640
+      Freebies_Icons_Skills_9: 1650865981484554614
+      Freebies_Icons_Skills_90: -376200238553099369
+      Freebies_Icons_Skills_91: 1185637904889095493
+      Freebies_Icons_Skills_92: 4870493948813263191
+      Freebies_Icons_Skills_93: -7135220155022096311
+      Freebies_Icons_Skills_94: 3860306754042382449
+      Freebies_Icons_Skills_95: -1900186041344815296
+      Freebies_Icons_Skills_96: 3367293999156234848
+      Freebies_Icons_Skills_97: -584118697417646620
+      Freebies_Icons_Skills_98: 2608809572590336718
+      Freebies_Icons_Skills_99: -882828579314174745
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

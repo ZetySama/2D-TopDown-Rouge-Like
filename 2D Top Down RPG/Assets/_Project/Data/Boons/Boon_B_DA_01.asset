@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87cd8407fa8a5df4aab9548185c8e995, type: 3}
+  m_Name: Boon_B_DA_01
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.BoonDefinition
+  _id: B_DA_01
+  _sourceId: 14
+  _titleKey: boon.B_DA_01.title
+  _descriptionKey: boon.B_DA_01.desc
+  _defaultTitle: "\u0130kinci Soluk"
+  _icon: {fileID: 21300000, guid: 3c2df4868690e254f945cb9767b06eae, type: 3}
+  _category: 5
+  _element: 0
+  _minRarity: 1
+  _weight: 1
+  _isDuo: 0
+  _prerequisites: []
+  _levels:
+  - _stats:
+    - _stat: 6
+      _kind: 0
+      _value: 1
+      _scaleWithRarity: 0
+    _effects: []
+    _description: "+1 dash \u015Farj\u0131"
+    _displayValue: 1
+    _scaleDisplay: 0
+  - _stats:
+    - _stat: 6
+      _kind: 0
+      _value: 1
+      _scaleWithRarity: 0
+    - _stat: 7
+      _kind: 1
+      _value: -0.15
+      _scaleWithRarity: 0
+    _effects: []
+    _description: "+1 dash \u015Farj\u0131, \u015Farj bekleme -%{0}"
+    _displayValue: 15
+    _scaleDisplay: 0
+  - _stats:
+    - _stat: 6
+      _kind: 0
+      _value: 1
+      _scaleWithRarity: 0
+    - _stat: 7
+      _kind: 1
+      _value: -0.25
+      _scaleWithRarity: 0
+    _effects: []
+    _description: "+1 dash \u015Farj\u0131, \u015Farj bekleme -%{0}"
+    _displayValue: 25
+    _scaleDisplay: 0

@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 418525e8aaa5ed742bbb3e689c8d6c2b, type: 3}
+  m_Name: Biome_Curukorman
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.BiomeDefinition
+  _id: curukorman
+  _displayNameKey: biome.curukorman.name
+  _rooms:
+  - {fileID: 11400000, guid: 82cbd49842aa0ac40b4fb41ddb243495, type: 2}
+  - {fileID: 11400000, guid: c75b5f45d50964c40967e94e8a401109, type: 2}
+  - {fileID: 11400000, guid: a1d773fb37ca87340a363534bb858b8f, type: 2}
+  - {fileID: 11400000, guid: e672e233e7a5c994dad51c25d82ecb73, type: 2}
+  - {fileID: 11400000, guid: 21e8bf5767bac8e4ebf54032e0141c14, type: 2}
+  - {fileID: 11400000, guid: 664626207c3d75841b7a3c0a7a3231f4, type: 2}
+  - {fileID: 11400000, guid: ea52c013d831af64f9752d9d55900f7e, type: 2}
+  - {fileID: 11400000, guid: 9d5db3d4b1f2e3d42a4835a5f8c13158, type: 2}
+  - {fileID: 11400000, guid: 6bb1bf330175cf240aea2de5178f856f, type: 2}
+  _bossRoom: {fileID: 11400000, guid: fe0875f72bfaea9448d7e7e88684bcd9, type: 2}
+  _graph:
+    MinRooms: 6
+    MaxRooms: 8
+    BranchChance: 0.55
+    MaxWidth: 3
+    MinWideLayers: 2
+    MinTreasure: 1
+    MaxTreasure: 2
+    ShopChance: 0.8
+    FountainChance: 0.8
+    EventChance: 0.35
+    MaxEvents: 1
+    EliteMinLayer: 3
+    EliteChance: 0.25
+    MaxElites: 2
+    MiniBossChance: 0.3
+    MiniBossMinLayer: 2
+    WeaponChanceInTreasure: 0.5
+    BossHeartChanceInMiniBoss: 0.5
+    CombatBoonWeight: 50
+    CombatGoldWeight: 25
+    CombatHealWeight: 15
+    CombatEmberWeight: 10
+  _globalLightColor: {r: 1, g: 0.9, b: 0.74, a: 1}
+  _globalLightIntensity: 0.8
+  _music: 3
+  _bossMusic: 5

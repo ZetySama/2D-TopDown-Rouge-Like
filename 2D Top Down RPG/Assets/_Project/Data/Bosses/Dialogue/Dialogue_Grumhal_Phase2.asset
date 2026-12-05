@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec102da6e486c4a48a22212fcf68145a, type: 3}
+  m_Name: Dialogue_Grumhal_Phase2
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.DialogueDefinition
+  _id: Dialogue_Grumhal_Phase2
+  _speakerKey: speaker.grumhal
+  _defaultSpeaker: GRUMHAL
+  _speakerColor: {r: 1, g: 0.62, b: 0.25, a: 1}
+  _portrait: {fileID: 21300000, guid: 8fb2da0b41b15b047b29519aeda0a4a8, type: 3}
+  _lines:
+  - TextKey: dialogue.grumhal.phase2
+    DefaultText: "Kabu\u011Fumu \xE7atlatan sen misin? Bu kabuk a\u011Fa\xE7lardan
+      eski, solucan."
+    Voice: {fileID: 8300000, guid: 723ab47518f5f9149a95da48c0475853, type: 3}
+    Hold: 2.8
+  _conditions:
+    Encounter: 0
+    MinDeathCount: 0
+    WeaponId: 
+    MinCurseLevel: 0

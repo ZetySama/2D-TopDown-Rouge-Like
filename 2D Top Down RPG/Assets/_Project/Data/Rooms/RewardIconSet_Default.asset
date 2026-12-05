@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10220ead8462b2946909568669c73669, type: 3}
+  m_Name: RewardIconSet_Default
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.RewardIconSet
+  _entries:
+  - Type: 1
+    Icon: {fileID: 21300000, guid: d06ab26f4686fa948b31c6e98d4dfed9, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Type: 2
+    Icon: {fileID: 21300000, guid: 8da19ddff81990e498f03ff4f239c5ad, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Type: 3
+    Icon: {fileID: 21300000, guid: 442e1c29d8774e54a9d3ca87840eb6bd, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Type: 4
+    Icon: {fileID: 21300000, guid: 62642988d354d92469ebf033496cc6c8, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Type: 5
+    Icon: {fileID: 21300000, guid: e8587e81a0d571443b66ad1ea3dce8c4, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  - Type: 6
+    Icon: {fileID: 21300000, guid: 3247252349346964f8f50784544e5dae, type: 3}
+    Tint: {r: 0.62, g: 0.38, b: 0.55, a: 1}
+  - Type: 7
+    Icon: {fileID: 21300000, guid: 37d6219efcae1d143a0a13905795ebf9, type: 3}
+    Tint: {r: 1, g: 1, b: 1, a: 1}
+  _fallbackTint: {r: 1, g: 1, b: 1, a: 1}

@@ -11,16 +11,16 @@ TagManager:
   - Camera
   - Water
   - UI
-  - Weapon
   - Player
-  - Tiles
-  - Foreground
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Enemy
+  - PlayerHurtbox
+  - EnemyHurtbox
+  - PlayerHitbox
+  - EnemyHitbox
+  - Projectile
+  - Walls
+  - Interactable
+  - Pickup
   - 
   - 
   - 
@@ -41,5 +41,33 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 143337951
+    locked: 0
+  - name: Ground
+    uniqueID: 150666398
+    locked: 0
+  - name: GroundDetail
+    uniqueID: 1663795458
+    locked: 0
+  - name: Shadows
+    uniqueID: 1097663221
+    locked: 0
+  - name: Entities
+    uniqueID: 1712597933
+    locked: 0
+  - name: Projectiles
+    uniqueID: 1776631026
+    locked: 0
+  - name: VFX
+    uniqueID: 356393799
+    locked: 0
+  - name: Overhead
+    uniqueID: 1580828476
+    locked: 0
+  - name: UI
+    uniqueID: 558810388
+    locked: 0
   m_RenderingLayers:
   - Default
+  m_MigratedRenderPipelines: []

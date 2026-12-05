@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79c458788a0dbe047a755b9e53a1877b, type: 3}
+  m_Name: FeelSettings_Default
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.FeelSettings
+  _hitstopNormalMs: 60
+  _hitstopLightMs: 45
+  _hitstopHeavyMs: 80
+  _hitstopCritMs: 70
+  _hitstopKillMs: 70
+  _enemyFlashDuration: 0.08
+  _enemyFlashColor: {r: 1, g: 1, b: 1, a: 1}
+  _playerFlashDuration: 0.1
+  _playerFlashColor: {r: 1, g: 0.55, b: 0.55, a: 1}
+  _iFrameBlinkDuration: 0.8
+  _iFrameBlinkFrequency: 8
+  _iFrameBlinkDimAlpha: 0.4
+  _shakeHit: 0.15
+  _shakeHeavy: 0.25
+  _shakeCrit: 0.22
+  _shakePlayerHurt: 0.5
+  _critZoomAmount: 0.03
+  _critZoomDuration: 0.1
+  _damageNormalColor: {r: 1, g: 1, b: 1, a: 1}
+  _damageCritColor: {r: 1, g: 0.76, b: 0.2, a: 1}
+  _damagePlayerColor: {r: 0.886, g: 0.235, b: 0.235, a: 1}
+  _damageFireColor: {r: 1, g: 0.478, b: 0.122, a: 1}
+  _damagePoisonColor: {r: 0.545, g: 0.851, b: 0.212, a: 1}
+  _damageIceColor: {r: 0.498, g: 0.847, b: 0.961, a: 1}
+  _damageLightningColor: {r: 0.965, g: 0.941, b: 0.388, a: 1}
+  _damageRiseDistance: 1.2
+  _damageLifetime: 0.7
+  _damageFadeDuration: 0.25
+  _damageJitterX: 0.3
+  _damageStackWindow: 0.15
+  _damageCritScale: 1.5
+  _damagePunchScale: 0.35
+  _damagePunchDuration: 0.12
+  _damageSpawnHeight: 0.6
+  _damagePoolPrewarm: 12
+  _vignetteColor: {r: 0.886, g: 0.235, b: 0.235, a: 1}
+  _hurtVignetteIntensity: 0.45
+  _hurtVignetteDuration: 0.35
+  _chromaticIntensity: 0.6
+  _chromaticDuration: 0.2
+  _lowHealthThreshold: 0.25
+  _lowHealthVignetteIntensity: 0.25
+  _lowHealthPulseHz: 1
+  _lowHealthPulseFloor: 0.5
+  _lastKillSlowMoScale: 0.25
+  _lastKillSlowMoDuration: 0.3
+  _ghostCount: 4
+  _ghostInterval: 0.04
+  _ghostLifetime: 0.25
+  _ghostColor: {r: 1, g: 0.6, b: 0.3, a: 0.5}
+  _screenShake: 1
+  _flashes: 1
+  _damageNumbersEnabled: 1
+  _vignette: 1

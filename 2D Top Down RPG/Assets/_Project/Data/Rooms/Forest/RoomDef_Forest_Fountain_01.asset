@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd0d9e20b3504fc439fd74ac0487a32b, type: 3}
+  m_Name: RoomDef_Forest_Fountain_01
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.RoomDefinition
+  _id: forest_fountain_01
+  _type: 4
+  _prefab: {fileID: 4710277698291534272, guid: 7d07193bd4a12a24585cc114c4069c3a, type: 3}
+  _biomeId: curukorman
+  _weight: 1
+  _minDepth: 0
+  _maxDepth: -1
+  _allowedRewards: 

@@ -1,0 +1,5863 @@
+fileFormatVersion: 2
+guid: 431e2f0b949c92a46afa94d402a3d9e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3163707148028371201
+    second: UI_Gold_Icons_Free_0
+  - first:
+      213: -372828986523428525
+    second: UI_Gold_Icons_Free_1
+  - first:
+      213: 3534110490737985003
+    second: UI_Gold_Icons_Free_2
+  - first:
+      213: -3319642407206193785
+    second: UI_Gold_Icons_Free_3
+  - first:
+      213: -1778917504446451279
+    second: UI_Gold_Icons_Free_4
+  - first:
+      213: -4324704906349448263
+    second: UI_Gold_Icons_Free_5
+  - first:
+      213: 5358627375387695419
+    second: UI_Gold_Icons_Free_6
+  - first:
+      213: 7862694624683593998
+    second: UI_Gold_Icons_Free_7
+  - first:
+      213: 2765702180747353437
+    second: UI_Gold_Icons_Free_8
+  - first:
+      213: 289806880090460483
+    second: UI_Gold_Icons_Free_9
+  - first:
+      213: 7303526660146988929
+    second: UI_Gold_Icons_Free_10
+  - first:
+      213: 73049176555411475
+    second: UI_Gold_Icons_Free_11
+  - first:
+      213: -1918620920340676414
+    second: UI_Gold_Icons_Free_12
+  - first:
+      213: -8533397228544333230
+    second: UI_Gold_Icons_Free_13
+  - first:
+      213: 7717712728676629200
+    second: UI_Gold_Icons_Free_14
+  - first:
+      213: 8857139840109223736
+    second: UI_Gold_Icons_Free_15
+  - first:
+      213: -1018194153365663135
+    second: UI_Gold_Icons_Free_16
+  - first:
+      213: 153316606872435750
+    second: UI_Gold_Icons_Free_17
+  - first:
+      213: 1675952687439100523
+    second: UI_Gold_Icons_Free_18
+  - first:
+      213: -7107788319740465595
+    second: UI_Gold_Icons_Free_19
+  - first:
+      213: 2574466941777096337
+    second: UI_Gold_Icons_Free_20
+  - first:
+      213: -1210364866601453910
+    second: UI_Gold_Icons_Free_21
+  - first:
+      213: 2864312823438190062
+    second: UI_Gold_Icons_Free_22
+  - first:
+      213: 5682719289280846753
+    second: UI_Gold_Icons_Free_23
+  - first:
+      213: -6524442336192897070
+    second: UI_Gold_Icons_Free_24
+  - first:
+      213: 2318898876876274432
+    second: UI_Gold_Icons_Free_25
+  - first:
+      213: -8944108110988864719
+    second: UI_Gold_Icons_Free_26
+  - first:
+      213: -4241395897228007241
+    second: UI_Gold_Icons_Free_27
+  - first:
+      213: 8785658330684759660
+    second: UI_Gold_Icons_Free_28
+  - first:
+      213: -410454547635782013
+    second: UI_Gold_Icons_Free_29
+  - first:
+      213: 756881215363250634
+    second: UI_Gold_Icons_Free_30
+  - first:
+      213: 8358037532194509241
+    second: UI_Gold_Icons_Free_31
+  - first:
+      213: 1751130806847295292
+    second: UI_Gold_Icons_Free_32
+  - first:
+      213: -3590968434594480799
+    second: UI_Gold_Icons_Free_33
+  - first:
+      213: -1021899171718625987
+    second: UI_Gold_Icons_Free_34
+  - first:
+      213: -1025258617738079195
+    second: UI_Gold_Icons_Free_35
+  - first:
+      213: 4126700771640430243
+    second: UI_Gold_Icons_Free_36
+  - first:
+      213: -1085973122496107256
+    second: UI_Gold_Icons_Free_37
+  - first:
+      213: -3378214079674545023
+    second: UI_Gold_Icons_Free_38
+  - first:
+      213: 6975707541770412754
+    second: UI_Gold_Icons_Free_39
+  - first:
+      213: 6702639259981779744
+    second: UI_Gold_Icons_Free_40
+  - first:
+      213: 1411711100973207808
+    second: UI_Gold_Icons_Free_41
+  - first:
+      213: 3825749922354234219
+    second: UI_Gold_Icons_Free_42
+  - first:
+      213: 5632145753701499664
+    second: UI_Gold_Icons_Free_43
+  - first:
+      213: 4788889891513103565
+    second: UI_Gold_Icons_Free_44
+  - first:
+      213: 4175071769272457038
+    second: UI_Gold_Icons_Free_45
+  - first:
+      213: 2731349701429119886
+    second: UI_Gold_Icons_Free_46
+  - first:
+      213: -5526179903667836686
+    second: UI_Gold_Icons_Free_47
+  - first:
+      213: -2787475933021079585
+    second: UI_Gold_Icons_Free_48
+  - first:
+      213: 6867721643441266858
+    second: UI_Gold_Icons_Free_49
+  - first:
+      213: 6118431275597207026
+    second: UI_Gold_Icons_Free_50
+  - first:
+      213: 3755629089959514055
+    second: UI_Gold_Icons_Free_51
+  - first:
+      213: 8734778338235859442
+    second: UI_Gold_Icons_Free_52
+  - first:
+      213: 8707361033560789262
+    second: UI_Gold_Icons_Free_53
+  - first:
+      213: -2861615078043956763
+    second: UI_Gold_Icons_Free_54
+  - first:
+      213: -7123226234169095395
+    second: UI_Gold_Icons_Free_55
+  - first:
+      213: 8457123289301599381
+    second: UI_Gold_Icons_Free_56
+  - first:
+      213: 8861182385959337864
+    second: UI_Gold_Icons_Free_57
+  - first:
+      213: -3878303990276939591
+    second: UI_Gold_Icons_Free_58
+  - first:
+      213: 567889778950348388
+    second: UI_Gold_Icons_Free_59
+  - first:
+      213: 5204085069638402820
+    second: UI_Gold_Icons_Free_60
+  - first:
+      213: -6843686947353975934
+    second: UI_Gold_Icons_Free_61
+  - first:
+      213: 4744752870424191473
+    second: UI_Gold_Icons_Free_62
+  - first:
+      213: -3622643287813623844
+    second: UI_Gold_Icons_Free_63
+  - first:
+      213: 3581274312301009946
+    second: UI_Gold_Icons_Free_64
+  - first:
+      213: 1154264362434611038
+    second: UI_Gold_Icons_Free_65
+  - first:
+      213: -5954220817077680538
+    second: UI_Gold_Icons_Free_66
+  - first:
+      213: 211228672150939898
+    second: UI_Gold_Icons_Free_67
+  - first:
+      213: -4372511221236927079
+    second: UI_Gold_Icons_Free_68
+  - first:
+      213: 606520516781073973
+    second: UI_Gold_Icons_Free_69
+  - first:
+      213: -5984950458177064058
+    second: UI_Gold_Icons_Free_70
+  - first:
+      213: 3032982094799326478
+    second: UI_Gold_Icons_Free_71
+  - first:
+      213: 1008885670321153048
+    second: UI_Gold_Icons_Free_72
+  - first:
+      213: 6936905909142521625
+    second: UI_Gold_Icons_Free_73
+  - first:
+      213: -7279578565408050692
+    second: UI_Gold_Icons_Free_74
+  - first:
+      213: -6501186700122243754
+    second: UI_Gold_Icons_Free_75
+  - first:
+      213: -5576786882630692743
+    second: UI_Gold_Icons_Free_76
+  - first:
+      213: 678408547906744844
+    second: UI_Gold_Icons_Free_77
+  - first:
+      213: 3730387918426910373
+    second: UI_Gold_Icons_Free_78
+  - first:
+      213: 953022142066133327
+    second: UI_Gold_Icons_Free_79
+  - first:
+      213: -6497193314143856573
+    second: UI_Gold_Icons_Free_80
+  - first:
+      213: 8466073522630769007
+    second: UI_Gold_Icons_Free_81
+  - first:
+      213: 7325433264977576152
+    second: UI_Gold_Icons_Free_82
+  - first:
+      213: -4385348015152878403
+    second: UI_Gold_Icons_Free_83
+  - first:
+      213: -6127083248022743392
+    second: UI_Gold_Icons_Free_84
+  - first:
+      213: -3676744719647025591
+    second: UI_Gold_Icons_Free_85
+  - first:
+      213: 6819912285251121129
+    second: UI_Gold_Icons_Free_86
+  - first:
+      213: 6513451818975756099
+    second: UI_Gold_Icons_Free_87
+  - first:
+      213: -6742937128935974830
+    second: UI_Gold_Icons_Free_88
+  - first:
+      213: -675476556603497247
+    second: UI_Gold_Icons_Free_89
+  - first:
+      213: -7311633266932559973
+    second: UI_Gold_Icons_Free_90
+  - first:
+      213: 5617059839624001450
+    second: UI_Gold_Icons_Free_91
+  - first:
+      213: -3848606968689183727
+    second: UI_Gold_Icons_Free_92
+  - first:
+      213: 7593167564007399932
+    second: UI_Gold_Icons_Free_93
+  - first:
+      213: -5108687637389017596
+    second: UI_Gold_Icons_Free_94
+  - first:
+      213: -3000258525073665664
+    second: UI_Gold_Icons_Free_95
+  - first:
+      213: -8055641994772582111
+    second: UI_Gold_Icons_Free_96
+  - first:
+      213: 1181400714147453835
+    second: UI_Gold_Icons_Free_97
+  - first:
+      213: -189768231476544533
+    second: UI_Gold_Icons_Free_98
+  - first:
+      213: -8209645272537847259
+    second: UI_Gold_Icons_Free_99
+  - first:
+      213: 8289859765044818931
+    second: UI_Gold_Icons_Free_100
+  - first:
+      213: 5619414043591852417
+    second: UI_Gold_Icons_Free_101
+  - first:
+      213: 7303857283169642414
+    second: UI_Gold_Icons_Free_102
+  - first:
+      213: 5822266146210851046
+    second: UI_Gold_Icons_Free_103
+  - first:
+      213: 7805187353825945856
+    second: UI_Gold_Icons_Free_104
+  - first:
+      213: 4437878502679769789
+    second: UI_Gold_Icons_Free_105
+  - first:
+      213: 1450310413232206908
+    second: UI_Gold_Icons_Free_106
+  - first:
+      213: 8278288001120079142
+    second: UI_Gold_Icons_Free_107
+  - first:
+      213: 1721185809105831926
+    second: UI_Gold_Icons_Free_108
+  - first:
+      213: 7808725395615390151
+    second: UI_Gold_Icons_Free_109
+  - first:
+      213: 2378602645999642651
+    second: UI_Gold_Icons_Free_110
+  - first:
+      213: -4919847221661448069
+    second: UI_Gold_Icons_Free_111
+  - first:
+      213: 6392082749724474946
+    second: UI_Gold_Icons_Free_112
+  - first:
+      213: 2958235704438510091
+    second: UI_Gold_Icons_Free_113
+  - first:
+      213: 4707701160951007378
+    second: UI_Gold_Icons_Free_114
+  - first:
+      213: -5560716948180532624
+    second: UI_Gold_Icons_Free_115
+  - first:
+      213: -3716943319466559328
+    second: UI_Gold_Icons_Free_116
+  - first:
+      213: -5157186940934839126
+    second: UI_Gold_Icons_Free_117
+  - first:
+      213: 708760219123530582
+    second: UI_Gold_Icons_Free_118
+  - first:
+      213: -3495339692343517985
+    second: UI_Gold_Icons_Free_119
+  - first:
+      213: 4280704968925731485
+    second: UI_Gold_Icons_Free_120
+  - first:
+      213: 1689628317609326299
+    second: UI_Gold_Icons_Free_121
+  - first:
+      213: -6988800269445861939
+    second: UI_Gold_Icons_Free_122
+  - first:
+      213: 7947568335428108279
+    second: UI_Gold_Icons_Free_123
+  - first:
+      213: -588474880512238222
+    second: UI_Gold_Icons_Free_124
+  - first:
+      213: 8878441320548836355
+    second: UI_Gold_Icons_Free_125
+  - first:
+      213: -1202633338663641002
+    second: UI_Gold_Icons_Free_126
+  - first:
+      213: 5869177426055470258
+    second: UI_Gold_Icons_Free_127
+  - first:
+      213: -629632978857963038
+    second: UI_Gold_Icons_Free_128
+  - first:
+      213: 4986783128962350903
+    second: UI_Gold_Icons_Free_129
+  - first:
+      213: -604846214502970506
+    second: UI_Gold_Icons_Free_130
+  - first:
+      213: -820779250523757442
+    second: UI_Gold_Icons_Free_131
+  - first:
+      213: 3621313962623776171
+    second: UI_Gold_Icons_Free_132
+  - first:
+      213: -8903172598992855980
+    second: UI_Gold_Icons_Free_133
+  - first:
+      213: -1588536108604477775
+    second: UI_Gold_Icons_Free_134
+  - first:
+      213: -5180036723902573355
+    second: UI_Gold_Icons_Free_135
+  - first:
+      213: 626687341076415260
+    second: UI_Gold_Icons_Free_136
+  - first:
+      213: -3260862113130647158
+    second: UI_Gold_Icons_Free_137
+  - first:
+      213: 7788953411916026713
+    second: UI_Gold_Icons_Free_138
+  - first:
+      213: -8293999686552645806
+    second: UI_Gold_Icons_Free_139
+  - first:
+      213: -688136141396538206
+    second: UI_Gold_Icons_Free_140
+  - first:
+      213: 5895499324500829507
+    second: UI_Gold_Icons_Free_141
+  - first:
+      213: 3887435846202363439
+    second: UI_Gold_Icons_Free_142
+  - first:
+      213: 5503354054152232567
+    second: UI_Gold_Icons_Free_143
+  - first:
+      213: 4480598114222945247
+    second: UI_Gold_Icons_Free_144
+  - first:
+      213: -2720178146520171092
+    second: UI_Gold_Icons_Free_145
+  - first:
+      213: 8355871742282628103
+    second: UI_Gold_Icons_Free_146
+  - first:
+      213: 6607295490422342227
+    second: UI_Gold_Icons_Free_147
+  - first:
+      213: 4179878337292735386
+    second: UI_Gold_Icons_Free_148
+  - first:
+      213: 4790332671017636517
+    second: UI_Gold_Icons_Free_149
+  - first:
+      213: -1479198043640544773
+    second: UI_Gold_Icons_Free_150
+  - first:
+      213: -8649036874649069196
+    second: UI_Gold_Icons_Free_151
+  - first:
+      213: -7608301712156671886
+    second: UI_Gold_Icons_Free_152
+  - first:
+      213: 7183027431266266385
+    second: UI_Gold_Icons_Free_153
+  - first:
+      213: 3757336411843115353
+    second: UI_Gold_Icons_Free_154
+  - first:
+      213: -3756012800728932777
+    second: UI_Gold_Icons_Free_155
+  - first:
+      213: 4869712668713787685
+    second: UI_Gold_Icons_Free_156
+  - first:
+      213: 259518188008965205
+    second: UI_Gold_Icons_Free_157
+  - first:
+      213: -2312666299872122018
+    second: UI_Gold_Icons_Free_158
+  - first:
+      213: 4487225819958564576
+    second: UI_Gold_Icons_Free_159
+  - first:
+      213: -7740348057407350096
+    second: UI_Gold_Icons_Free_160
+  - first:
+      213: 2935400672524653954
+    second: UI_Gold_Icons_Free_161
+  - first:
+      213: 3885376177628669400
+    second: UI_Gold_Icons_Free_162
+  - first:
+      213: -8668158678621101246
+    second: UI_Gold_Icons_Free_163
+  - first:
+      213: -1280360108684785030
+    second: UI_Gold_Icons_Free_164
+  - first:
+      213: -6632761381500721253
+    second: UI_Gold_Icons_Free_165
+  - first:
+      213: -763885719738931519
+    second: UI_Gold_Icons_Free_166
+  - first:
+      213: -1981974818049647541
+    second: UI_Gold_Icons_Free_167
+  - first:
+      213: -4189514288490899605
+    second: UI_Gold_Icons_Free_168
+  - first:
+      213: 4038581227196545086
+    second: UI_Gold_Icons_Free_169
+  - first:
+      213: -7505798052300970684
+    second: UI_Gold_Icons_Free_170
+  - first:
+      213: 8248663894399190633
+    second: UI_Gold_Icons_Free_171
+  - first:
+      213: -8161843340099465967
+    second: UI_Gold_Icons_Free_172
+  - first:
+      213: 2792606487350259358
+    second: UI_Gold_Icons_Free_173
+  - first:
+      213: -5224723579266405706
+    second: UI_Gold_Icons_Free_174
+  - first:
+      213: 8477718040442686433
+    second: UI_Gold_Icons_Free_175
+  - first:
+      213: 6572199765994139806
+    second: UI_Gold_Icons_Free_176
+  - first:
+      213: 5151607148891158514
+    second: UI_Gold_Icons_Free_177
+  - first:
+      213: 4888017210770397869
+    second: UI_Gold_Icons_Free_178
+  - first:
+      213: -9160057432517824927
+    second: UI_Gold_Icons_Free_179
+  - first:
+      213: 922683146562723345
+    second: UI_Gold_Icons_Free_180
+  - first:
+      213: 7766340858694849628
+    second: UI_Gold_Icons_Free_181
+  - first:
+      213: -1200525402407636102
+    second: UI_Gold_Icons_Free_182
+  - first:
+      213: 7398124581092629636
+    second: UI_Gold_Icons_Free_183
+  - first:
+      213: 8831428752061433575
+    second: UI_Gold_Icons_Free_184
+  - first:
+      213: -1018929147212690134
+    second: UI_Gold_Icons_Free_185
+  - first:
+      213: 7320435355265654696
+    second: UI_Gold_Icons_Free_186
+  - first:
+      213: -6005621040908231841
+    second: UI_Gold_Icons_Free_187
+  - first:
+      213: 4229183874151452865
+    second: UI_Gold_Icons_Free_188
+  - first:
+      213: -1196768706854970032
+    second: UI_Gold_Icons_Free_189
+  - first:
+      213: 4606743247853753981
+    second: UI_Gold_Icons_Free_190
+  - first:
+      213: 4282877450598216
+    second: UI_Gold_Icons_Free_191
+  - first:
+      213: 778441446685906070
+    second: UI_Gold_Icons_Free_192
+  - first:
+      213: 5849139521897217205
+    second: UI_Gold_Icons_Free_193
+  - first:
+      213: -159512605609503754
+    second: UI_Gold_Icons_Free_194
+  - first:
+      213: -5407940630729915649
+    second: UI_Gold_Icons_Free_195
+  - first:
+      213: 5931486893395506473
+    second: UI_Gold_Icons_Free_196
+  - first:
+      213: 2487641088121923748
+    second: UI_Gold_Icons_Free_197
+  - first:
+      213: 2004604132531522898
+    second: UI_Gold_Icons_Free_198
+  - first:
+      213: -5589086256880737564
+    second: UI_Gold_Icons_Free_199
+  - first:
+      213: 5263941067674206595
+    second: UI_Gold_Icons_Free_200
+  - first:
+      213: -5347532350195439860
+    second: UI_Gold_Icons_Free_201
+  - first:
+      213: -8430779242922144806
+    second: UI_Gold_Icons_Free_202
+  - first:
+      213: -5171815132450851443
+    second: UI_Gold_Icons_Free_203
+  - first:
+      213: -3971483240706636735
+    second: UI_Gold_Icons_Free_204
+  - first:
+      213: 2375395864002808486
+    second: UI_Gold_Icons_Free_205
+  - first:
+      213: -7341438557798530084
+    second: UI_Gold_Icons_Free_206
+  - first:
+      213: 2754961922413664604
+    second: UI_Gold_Icons_Free_207
+  - first:
+      213: -5385267005779082340
+    second: UI_Gold_Icons_Free_208
+  - first:
+      213: -8938820945343474965
+    second: UI_Gold_Icons_Free_209
+  - first:
+      213: -5251440085331174080
+    second: UI_Gold_Icons_Free_210
+  - first:
+      213: 3500719969656341774
+    second: UI_Gold_Icons_Free_211
+  - first:
+      213: -1736222664927585280
+    second: UI_Gold_Icons_Free_212
+  - first:
+      213: 7155927360161966575
+    second: UI_Gold_Icons_Free_213
+  - first:
+      213: -1901633955350347231
+    second: UI_Gold_Icons_Free_214
+  - first:
+      213: -1954168158520814446
+    second: UI_Gold_Icons_Free_215
+  - first:
+      213: -2001799846733976111
+    second: UI_Gold_Icons_Free_216
+  - first:
+      213: -6988357810818482874
+    second: UI_Gold_Icons_Free_217
+  - first:
+      213: -8899913767865346110
+    second: UI_Gold_Icons_Free_218
+  - first:
+      213: -4531320819794678668
+    second: UI_Gold_Icons_Free_219
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 351
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101689b93eeb7eb20800000000000000
+      internalID: 3163707148028371201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_1
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3595d48130273daf0800000000000000
+      internalID: -372828986523428525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_2
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 356
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be54b6d44ceab0130800000000000000
+      internalID: 3534110490737985003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_3
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785f621a1d24ee1d0800000000000000
+      internalID: -3319642407206193785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_4
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 356
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1bebe64f30057e0800000000000000
+      internalID: -1778917504446451279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_5
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3f6aa0dcf8bf3c0800000000000000
+      internalID: -4324704906349448263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_6
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 356
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39daa9e43bad5a40800000000000000
+      internalID: 5358627375387695419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 324
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0193a15a17ed1d60800000000000000
+      internalID: 7862694624683593998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_8
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d18f5ea7fb16620800000000000000
+      internalID: 2765702180747353437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_9
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 356
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341914d62d9950400800000000000000
+      internalID: 289806880090460483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_10
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18708a93dc65b5560800000000000000
+      internalID: 7303526660146988929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_11
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 324
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31858bbc6d5830100800000000000000
+      internalID: 73049176555411475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_12
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c006703070bf55e0800000000000000
+      internalID: -1918620920340676414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_13
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25aef49be68439980800000000000000
+      internalID: -8533397228544333230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_14
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0daf74726d2da1b60800000000000000
+      internalID: 7717712728676629200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 324
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f9ba7e1c1eaea70800000000000000
+      internalID: 8857139840109223736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_16
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1629248efc5aed1f0800000000000000
+      internalID: -1018194153365663135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_17
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cbcc244a0b02200800000000000000
+      internalID: 153316606872435750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_18
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a3b23f61e224710800000000000000
+      internalID: 1675952687439100523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_19
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ee23f8e201c5d90800000000000000
+      internalID: -7107788319740465595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_20
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e2c9e1b085ab320800000000000000
+      internalID: 2574466941777096337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_21
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 324
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa67b9d019be33fe0800000000000000
+      internalID: -1210364866601453910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_22
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 324
+        width: 13
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee521ae465510c720800000000000000
+      internalID: 2864312823438190062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_23
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab58d3d5131dde40800000000000000
+      internalID: 5682719289280846753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_24
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfd3b163468475a0800000000000000
+      internalID: -6524442336192897070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_25
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b33421e326e2020800000000000000
+      internalID: 2318898876876274432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_26
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 324
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13391db9f0520e380800000000000000
+      internalID: -8944108110988864719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_27
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8ece147e88325c0800000000000000
+      internalID: -4241395897228007241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_28
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e9a6e04bdece970800000000000000
+      internalID: 8785658330684759660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_29
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38eb9bb73c5cd4af0800000000000000
+      internalID: -410454547635782013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_30
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac974ea847bf08a00800000000000000
+      internalID: 756881215363250634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_31
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b116dd4ad6bdf370800000000000000
+      internalID: 8358037532194509241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_32
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f4061e0344d4810800000000000000
+      internalID: 1751130806847295292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_33
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 324
+        width: 13
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16dfa580c315a2ec0800000000000000
+      internalID: -3590968434594480799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_34
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3502791e1c71d1f0800000000000000
+      internalID: -1021899171718625987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_35
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52450de18bc85c1f0800000000000000
+      internalID: -1025258617738079195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_36
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae45f3dc7cf44930800000000000000
+      internalID: 4126700771640430243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_37
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d6ff5e239dde0f0800000000000000
+      internalID: -1085973122496107256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_38
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 306
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c86cd613c2e11d0800000000000000
+      internalID: -3378214079674545023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_39
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d22d34ec01bec060800000000000000
+      internalID: 6975707541770412754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_40
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 306
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0231dc415ee840d50800000000000000
+      internalID: 6702639259981779744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_41
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 292
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001dbfa44c7679310800000000000000
+      internalID: 1411711100973207808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_42
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b630761e84bc71530800000000000000
+      internalID: 3825749922354234219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_43
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0134a9cf8b6692e40800000000000000
+      internalID: 5632145753701499664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_44
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4f814dbfd857240800000000000000
+      internalID: 4788889891513103565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_45
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e471f3757a5d0f930800000000000000
+      internalID: 4175071769272457038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_46
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b4d070514b7e520800000000000000
+      internalID: 2731349701429119886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_47
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8e9f418a01f43b0800000000000000
+      internalID: -5526179903667836686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_48
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7f3585865e059d0800000000000000
+      internalID: -2787475933021079585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_49
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0249da27c0f4f50800000000000000
+      internalID: 6867721643441266858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_50
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f59c9c04d809e450800000000000000
+      internalID: 6118431275597207026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_51
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf092752ccae1430800000000000000
+      internalID: 3755629089959514055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_52
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1435aae9a283970800000000000000
+      internalID: 8734778338235859442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_53
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e011878f9b2c6d870800000000000000
+      internalID: 8707361033560789262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_54
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9c94d7f308948d0800000000000000
+      internalID: -2861615078043956763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_55
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b8b910b77352d90800000000000000
+      internalID: -7123226234169095395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_56
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5944188e2dcbd5570800000000000000
+      internalID: 8457123289301599381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_57
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ffd057e6e39fa70800000000000000
+      internalID: 8861182385959337864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_58
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b02098a11f7d2ac0800000000000000
+      internalID: -3878303990276939591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_59
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e19e1cebc81e700800000000000000
+      internalID: 567889778950348388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_60
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40306b46ccf983840800000000000000
+      internalID: 5204085069638402820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_61
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2832df41bf65601a0800000000000000
+      internalID: -6843686947353975934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_62
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f126acc89fb8d140800000000000000
+      internalID: 4744752870424191473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_63
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf6ae19f19c9bdc0800000000000000
+      internalID: -3622643287813623844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_64
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cdeeb330e33b130800000000000000
+      internalID: 3581274312301009946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_65
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57cec37255c40010800000000000000
+      internalID: 1154264362434611038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_66
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 260
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66649d3b6bb5e5da0800000000000000
+      internalID: -5954220817077680538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_67
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 260
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af82fe1bb5f6ee200800000000000000
+      internalID: 211228672150939898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_68
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99573c9f538b153c0800000000000000
+      internalID: -4372511221236927079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_69
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536e8bf423bca6800800000000000000
+      internalID: 606520516781073973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_70
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 260
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6837b06944f21fca0800000000000000
+      internalID: -5984950458177064058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_71
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 260
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d42a25521571a20800000000000000
+      internalID: 3032982094799326478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_72
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 228
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814697efb28400e00800000000000000
+      internalID: 1008885670321153048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_73
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 228
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9178fbacb27d44060800000000000000
+      internalID: 6936905909142521625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_74
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 228
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf13e461dddb9fa90800000000000000
+      internalID: -7279578565408050692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_75
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 228
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d38b8142527c5a0800000000000000
+      internalID: -6501186700122243754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_76
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 228
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9705db890e54b92b0800000000000000
+      internalID: -5576786882630692743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_77
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 228
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02f19edaf03a6900800000000000000
+      internalID: 678408547906744844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_78
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 228
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aeae302c0005c330800000000000000
+      internalID: 3730387918426910373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_79
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 239
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f490fe0c690d93d00800000000000000
+      internalID: 953022142066133327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_80
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 228
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3489969ba1555d5a0800000000000000
+      internalID: -6497193314143856573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_81
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 239
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f693fbe73098d7570800000000000000
+      internalID: 8466073522630769007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_82
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 228
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d081d02eba29a560800000000000000
+      internalID: 7325433264977576152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_83
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 228
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc295cf63d1423c0800000000000000
+      internalID: -4385348015152878403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_84
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 238
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a69b54af3a38faa0800000000000000
+      internalID: -6127083248022743392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_85
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 228
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94655af582499fcc0800000000000000
+      internalID: -3676744719647025591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_86
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 228
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef27b9071235ae50800000000000000
+      internalID: 6819912285251121129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_87
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 238
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ffbab6bed646a50800000000000000
+      internalID: 6513451818975756099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_88
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 228
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2589af628664c62a0800000000000000
+      internalID: -6742937128935974830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_89
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 228
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e46b8d86a930a6f0800000000000000
+      internalID: -675476556603497247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_90
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 228
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f4e8c484cd78a90800000000000000
+      internalID: -7311633266932559973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_91
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 228
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7b6e6e92ec3fd40800000000000000
+      internalID: 5617059839624001450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_92
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 228
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114303f4a50079ac0800000000000000
+      internalID: -3848606968689183727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_93
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 228
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1edac4ba9506960800000000000000
+      internalID: 7593167564007399932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_94
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 196
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e7ff829ab4a19b0800000000000000
+      internalID: -5108687637389017596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_95
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 196
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08195aa74c0fc56d0800000000000000
+      internalID: -3000258525073665664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_96
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 196
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1217cdf494c943090800000000000000
+      internalID: -8055641994772582111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_97
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 207
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bd620b0bd256010800000000000000
+      internalID: 1181400714147453835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_98
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 196
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebbf258ccecd5df0800000000000000
+      internalID: -189768231476544533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_99
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 196
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52aaa660f1b711e80800000000000000
+      internalID: -8209645272537847259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_100
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 204
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3bc45e88f7b0370800000000000000
+      internalID: 8289859765044818931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_101
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 209
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181422abc4b2cfd40800000000000000
+      internalID: 5619414043591852417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_102
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 196
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7e97560838c5560800000000000000
+      internalID: 7303857283169642414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_103
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 196
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e82ea85638dcc050800000000000000
+      internalID: 5822266146210851046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_104
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 196
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009aa2e6b88915c60800000000000000
+      internalID: 7805187353825945856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_105
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 210
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2f19c3cf2869d30800000000000000
+      internalID: 4437878502679769789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_106
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 196
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3471c203a9802410800000000000000
+      internalID: 1450310413232206908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_107
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 196
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d0427a31362e270800000000000000
+      internalID: 8278288001120079142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_108
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 196
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f74238cf51e2e710800000000000000
+      internalID: 1721185809105831926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_109
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 200
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c91a3aff5a2e5c60800000000000000
+      internalID: 7808725395615390151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 159
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18ec90118e720120800000000000000
+      internalID: 2378602645999642651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_111
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 168
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b784da3b40139bbb0800000000000000
+      internalID: -4919847221661448069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_112
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 168
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24eba38e46d35b850800000000000000
+      internalID: 6392082749724474946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_113
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 168
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b025fe423b3cd0920800000000000000
+      internalID: 2958235704438510091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_114
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 168
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298cd2f634d155140800000000000000
+      internalID: 4707701160951007378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_115
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0728437c56d54d2b0800000000000000
+      internalID: -5560716948180532624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_116
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a83fe08eb3ca6cc0800000000000000
+      internalID: -3716943319466559328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_117
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4ab491dcdfd68b0800000000000000
+      internalID: -5157186940934839126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_118
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b39c30aa506d900800000000000000
+      internalID: 708760219123530582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_119
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc9a84a11f0e7fc0800000000000000
+      internalID: -3495339692343517985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_120
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a51153d7e186b30800000000000000
+      internalID: 4280704968925731485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_121
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 136
+        width: 13
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd67b89b004c27710800000000000000
+      internalID: 1689628317609326299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_122
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd6685ee2bc20f90800000000000000
+      internalID: -6988800269445861939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_123
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffb5550b4f6b4e60800000000000000
+      internalID: 7947568335428108279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_124
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27dd3dbc63155d7f0800000000000000
+      internalID: -588474880512238222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_125
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304a67e475f863b70800000000000000
+      internalID: 8878441320548836355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_126
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65069eda9536f4fe0800000000000000
+      internalID: -1202633338663641002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_127
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc17c3d5c1837150800000000000000
+      internalID: 5869177426055470258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_128
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1dc4444281347f0800000000000000
+      internalID: -629632978857963038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_129
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f36bda5dc943540800000000000000
+      internalID: 4986783128962350903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_130
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b8fc092972b97f0800000000000000
+      internalID: -604846214502970506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_131
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 136
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74258dce910c94f0800000000000000
+      internalID: -820779250523757442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_132
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba53a5accdd714230800000000000000
+      internalID: 3621313962623776171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_133
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 136
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c1a0731b3917480800000000000000
+      internalID: -8903172598992855980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_134
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1beafbd53d264f9e0800000000000000
+      internalID: -1588536108604477775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_135
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 136
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d41f4c6b00dc18b0800000000000000
+      internalID: -5180036723902573355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_136
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13081ef0d072b800800000000000000
+      internalID: 626687341076415260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_137
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8171555f271fb2d0800000000000000
+      internalID: -3260862113130647158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_138
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 136
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95352594cdbe71c60800000000000000
+      internalID: 7788953411916026713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_139
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f04d38a3bc5ec80800000000000000
+      internalID: -8293999686552645806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_140
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 136
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac83f643df3376f0800000000000000
+      internalID: -688136141396538206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_141
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3456d62666501d150800000000000000
+      internalID: 5895499324500829507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_142
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e030c3e42f2f530800000000000000
+      internalID: 3887435846202363439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_143
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e13feaa57df5c40800000000000000
+      internalID: 5503354054152232567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_144
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 104
+        width: 9
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd33b83ee384e2e30800000000000000
+      internalID: 4480598114222945247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_145
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad72ea436cff3ad0800000000000000
+      internalID: -2720178146520171092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_146
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70cfa7b041506f370800000000000000
+      internalID: 8355871742282628103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_147
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3520aa8dd34d1bb50800000000000000
+      internalID: 6607295490422342227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_148
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a931faaa339e10a30800000000000000
+      internalID: 4179878337292735386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_149
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 114
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a254fb1f2eaa7240800000000000000
+      internalID: 4790332671017636517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_150
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf14a586735d87be0800000000000000
+      internalID: -1479198043640544773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_151
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 114
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479994d79c278f780800000000000000
+      internalID: -8649036874649069196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_152
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 104
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270c7ee37e1e96690800000000000000
+      internalID: -7608301712156671886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_153
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d2384346d3fa360800000000000000
+      internalID: 7183027431266266385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_154
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959bc813f8db42430800000000000000
+      internalID: 3757336411843115353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_155
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e5bb80246ffdbc0800000000000000
+      internalID: -3756012800728932777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_156
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521a7e01fd1b49340800000000000000
+      internalID: 4869712668713787685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_157
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5540701ca6ef99300800000000000000
+      internalID: 259518188008965205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_158
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bea18d042c7efd0800000000000000
+      internalID: -2312666299872122018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_159
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e65791eb14d54e30800000000000000
+      internalID: 4487225819958564576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_160
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 104
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba9950b372c49490800000000000000
+      internalID: -7740348057407350096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_161
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2855647fb53acb820800000000000000
+      internalID: 2935400672524653954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_162
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d562564c01abe530800000000000000
+      internalID: 3885376177628669400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_163
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243e1109b9384b780800000000000000
+      internalID: -8668158678621101246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_164
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a4349c34f3b3ee0800000000000000
+      internalID: -1280360108684785030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_165
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9768b75aa2b3f3a0800000000000000
+      internalID: -6632761381500721253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_166
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6a7f13cf12665f0800000000000000
+      internalID: -763885719738931519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_167
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c9168676c9e74e0800000000000000
+      internalID: -1981974818049647541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_168
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67931d93fadbd5c0800000000000000
+      internalID: -4189514288490899605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_169
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e387c939a3ceb0830800000000000000
+      internalID: 4038581227196545086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_170
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44528c8507c06d790800000000000000
+      internalID: -7505798052300970684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_171
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9660141db14297270800000000000000
+      internalID: 8248663894399190633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_172
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dcbf8b9be4bbe80800000000000000
+      internalID: -8161843340099465967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_173
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ea6fbedc451c620800000000000000
+      internalID: 2792606487350259358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_174
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bae730269d0e77b0800000000000000
+      internalID: -5224723579266405706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_175
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebc18214a7e6a570800000000000000
+      internalID: 8477718040442686433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_176
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 72
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e907cfcbdd4253b50800000000000000
+      internalID: 6572199765994139806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_177
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 72
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f73504586f2e7740800000000000000
+      internalID: 5151607148891158514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_178
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa17ff51c9b5d340800000000000000
+      internalID: 4888017210770397869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_179
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e29941c40f0e080800000000000000
+      internalID: -9160057432517824927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_180
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 72
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e5c17ee670ecc00800000000000000
+      internalID: 922683146562723345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_181
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 72
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54db17fcd597cb60800000000000000
+      internalID: 7766340858694849628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_182
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 40
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73f8a5d180e65fe0800000000000000
+      internalID: -1200525402407636102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_183
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 40
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c9c1c0c1b6ba660800000000000000
+      internalID: 7398124581092629636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_184
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 50
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e60bc9b8a98f8a70800000000000000
+      internalID: 8831428752061433575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_185
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 37
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d8811d6590cd1f0800000000000000
+      internalID: -1018929147212690134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_186
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 37
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afd1d79b29679560800000000000000
+      internalID: 7320435355265654696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_187
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b9d018b7fb7aca0800000000000000
+      internalID: -6005621040908231841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_188
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c09b9c835411ba30800000000000000
+      internalID: 4229183874151452865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_189
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d1b9da339346fe0800000000000000
+      internalID: -1196768706854970032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_190
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7690cb83907eef30800000000000000
+      internalID: 4606743247853753981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_191
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8473f0d11473f0000800000000000000
+      internalID: 4282877450598216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_192
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69497241f549dca00800000000000000
+      internalID: 778441446685906070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_193
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 46
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcb164b7615c2150800000000000000
+      internalID: 5849139521897217205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_194
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 46
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3d27d512c49cdf0800000000000000
+      internalID: -159512605609503754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_195
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 40
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff201fa16a223f4b0800000000000000
+      internalID: -5407940630729915649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_196
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 40
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92579b637efd05250800000000000000
+      internalID: 5931486893395506473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_197
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 40
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a86c2ab360e58220800000000000000
+      internalID: 2487641088121923748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_198
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 40
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d42d276d8c1db10800000000000000
+      internalID: 2004604132531522898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_199
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 40
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e22b9f59a39f62b0800000000000000
+      internalID: -5589086256880737564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_200
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 37
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381cf41f2864d0940800000000000000
+      internalID: 5263941067674206595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_201
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 37
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07e0b1f8afb9c5b0800000000000000
+      internalID: -5347532350195439860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_202
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 40
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb83ed52fadffa80800000000000000
+      internalID: -8430779242922144806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_203
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 40
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85f64ad9850a38b0800000000000000
+      internalID: -5171815132450851443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_204
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 8
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144834ec80572e8c0800000000000000
+      internalID: -3971483240706636735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_205
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 8
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aac1d2f3f917f020800000000000000
+      internalID: 2375395864002808486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_206
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 12
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3001e3788fd1a90800000000000000
+      internalID: -7341438557798530084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_207
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 15
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c599133a5479b3620800000000000000
+      internalID: 2754961922413664604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_208
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 7
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9308ebc030b345b0800000000000000
+      internalID: -5385267005779082340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_209
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 9
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be21bf9c5bde2f380800000000000000
+      internalID: -8938820945343474965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_210
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 12
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d9692d0132f17b0800000000000000
+      internalID: -5251440085331174080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_211
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e058b79c34e059030800000000000000
+      internalID: 3500719969656341774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_212
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 13
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c52066fa2b7e7e0800000000000000
+      internalID: -1736222664927585280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_213
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 17
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9e3f43506fe4360800000000000000
+      internalID: 7155927360161966575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_214
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 18
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122858e2ef90c95e0800000000000000
+      internalID: -1901633955350347231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_215
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294dcf7d96661e4e0800000000000000
+      internalID: -1954168158520814446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_216
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 16
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd6df735ad2834e0800000000000000
+      internalID: -2001799846733976111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_217
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 10
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d76d2d89d540f90800000000000000
+      internalID: -6988357810818482874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_218
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 6
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c717c6f4972d7480800000000000000
+      internalID: -8899913767865346110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gold_Icons_Free_219
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 8
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c6ecce8b38d11c0800000000000000
+      internalID: -4531320819794678668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UI_Gold_Icons_Free_0: 3163707148028371201
+      UI_Gold_Icons_Free_1: -372828986523428525
+      UI_Gold_Icons_Free_10: 7303526660146988929
+      UI_Gold_Icons_Free_100: 8289859765044818931
+      UI_Gold_Icons_Free_101: 5619414043591852417
+      UI_Gold_Icons_Free_102: 7303857283169642414
+      UI_Gold_Icons_Free_103: 5822266146210851046
+      UI_Gold_Icons_Free_104: 7805187353825945856
+      UI_Gold_Icons_Free_105: 4437878502679769789
+      UI_Gold_Icons_Free_106: 1450310413232206908
+      UI_Gold_Icons_Free_107: 8278288001120079142
+      UI_Gold_Icons_Free_108: 1721185809105831926
+      UI_Gold_Icons_Free_109: 7808725395615390151
+      UI_Gold_Icons_Free_11: 73049176555411475
+      UI_Gold_Icons_Free_110: 2378602645999642651
+      UI_Gold_Icons_Free_111: -4919847221661448069
+      UI_Gold_Icons_Free_112: 6392082749724474946
+      UI_Gold_Icons_Free_113: 2958235704438510091
+      UI_Gold_Icons_Free_114: 4707701160951007378
+      UI_Gold_Icons_Free_115: -5560716948180532624
+      UI_Gold_Icons_Free_116: -3716943319466559328
+      UI_Gold_Icons_Free_117: -5157186940934839126
+      UI_Gold_Icons_Free_118: 708760219123530582
+      UI_Gold_Icons_Free_119: -3495339692343517985
+      UI_Gold_Icons_Free_12: -1918620920340676414
+      UI_Gold_Icons_Free_120: 4280704968925731485
+      UI_Gold_Icons_Free_121: 1689628317609326299
+      UI_Gold_Icons_Free_122: -6988800269445861939
+      UI_Gold_Icons_Free_123: 7947568335428108279
+      UI_Gold_Icons_Free_124: -588474880512238222
+      UI_Gold_Icons_Free_125: 8878441320548836355
+      UI_Gold_Icons_Free_126: -1202633338663641002
+      UI_Gold_Icons_Free_127: 5869177426055470258
+      UI_Gold_Icons_Free_128: -629632978857963038
+      UI_Gold_Icons_Free_129: 4986783128962350903
+      UI_Gold_Icons_Free_13: -8533397228544333230
+      UI_Gold_Icons_Free_130: -604846214502970506
+      UI_Gold_Icons_Free_131: -820779250523757442
+      UI_Gold_Icons_Free_132: 3621313962623776171
+      UI_Gold_Icons_Free_133: -8903172598992855980
+      UI_Gold_Icons_Free_134: -1588536108604477775
+      UI_Gold_Icons_Free_135: -5180036723902573355
+      UI_Gold_Icons_Free_136: 626687341076415260
+      UI_Gold_Icons_Free_137: -3260862113130647158
+      UI_Gold_Icons_Free_138: 7788953411916026713
+      UI_Gold_Icons_Free_139: -8293999686552645806
+      UI_Gold_Icons_Free_14: 7717712728676629200
+      UI_Gold_Icons_Free_140: -688136141396538206
+      UI_Gold_Icons_Free_141: 5895499324500829507
+      UI_Gold_Icons_Free_142: 3887435846202363439
+      UI_Gold_Icons_Free_143: 5503354054152232567
+      UI_Gold_Icons_Free_144: 4480598114222945247
+      UI_Gold_Icons_Free_145: -2720178146520171092
+      UI_Gold_Icons_Free_146: 8355871742282628103
+      UI_Gold_Icons_Free_147: 6607295490422342227
+      UI_Gold_Icons_Free_148: 4179878337292735386
+      UI_Gold_Icons_Free_149: 4790332671017636517
+      UI_Gold_Icons_Free_15: 8857139840109223736
+      UI_Gold_Icons_Free_150: -1479198043640544773
+      UI_Gold_Icons_Free_151: -8649036874649069196
+      UI_Gold_Icons_Free_152: -7608301712156671886
+      UI_Gold_Icons_Free_153: 7183027431266266385
+      UI_Gold_Icons_Free_154: 3757336411843115353
+      UI_Gold_Icons_Free_155: -3756012800728932777
+      UI_Gold_Icons_Free_156: 4869712668713787685
+      UI_Gold_Icons_Free_157: 259518188008965205
+      UI_Gold_Icons_Free_158: -2312666299872122018
+      UI_Gold_Icons_Free_159: 4487225819958564576
+      UI_Gold_Icons_Free_16: -1018194153365663135
+      UI_Gold_Icons_Free_160: -7740348057407350096
+      UI_Gold_Icons_Free_161: 2935400672524653954
+      UI_Gold_Icons_Free_162: 3885376177628669400
+      UI_Gold_Icons_Free_163: -8668158678621101246
+      UI_Gold_Icons_Free_164: -1280360108684785030
+      UI_Gold_Icons_Free_165: -6632761381500721253
+      UI_Gold_Icons_Free_166: -763885719738931519
+      UI_Gold_Icons_Free_167: -1981974818049647541
+      UI_Gold_Icons_Free_168: -4189514288490899605
+      UI_Gold_Icons_Free_169: 4038581227196545086
+      UI_Gold_Icons_Free_17: 153316606872435750
+      UI_Gold_Icons_Free_170: -7505798052300970684
+      UI_Gold_Icons_Free_171: 8248663894399190633
+      UI_Gold_Icons_Free_172: -8161843340099465967
+      UI_Gold_Icons_Free_173: 2792606487350259358
+      UI_Gold_Icons_Free_174: -5224723579266405706
+      UI_Gold_Icons_Free_175: 8477718040442686433
+      UI_Gold_Icons_Free_176: 6572199765994139806
+      UI_Gold_Icons_Free_177: 5151607148891158514
+      UI_Gold_Icons_Free_178: 4888017210770397869
+      UI_Gold_Icons_Free_179: -9160057432517824927
+      UI_Gold_Icons_Free_18: 1675952687439100523
+      UI_Gold_Icons_Free_180: 922683146562723345
+      UI_Gold_Icons_Free_181: 7766340858694849628
+      UI_Gold_Icons_Free_182: -1200525402407636102
+      UI_Gold_Icons_Free_183: 7398124581092629636
+      UI_Gold_Icons_Free_184: 8831428752061433575
+      UI_Gold_Icons_Free_185: -1018929147212690134
+      UI_Gold_Icons_Free_186: 7320435355265654696
+      UI_Gold_Icons_Free_187: -6005621040908231841
+      UI_Gold_Icons_Free_188: 4229183874151452865
+      UI_Gold_Icons_Free_189: -1196768706854970032
+      UI_Gold_Icons_Free_19: -7107788319740465595
+      UI_Gold_Icons_Free_190: 4606743247853753981
+      UI_Gold_Icons_Free_191: 4282877450598216
+      UI_Gold_Icons_Free_192: 778441446685906070
+      UI_Gold_Icons_Free_193: 5849139521897217205
+      UI_Gold_Icons_Free_194: -159512605609503754
+      UI_Gold_Icons_Free_195: -5407940630729915649
+      UI_Gold_Icons_Free_196: 5931486893395506473
+      UI_Gold_Icons_Free_197: 2487641088121923748
+      UI_Gold_Icons_Free_198: 2004604132531522898
+      UI_Gold_Icons_Free_199: -5589086256880737564
+      UI_Gold_Icons_Free_2: 3534110490737985003
+      UI_Gold_Icons_Free_20: 2574466941777096337
+      UI_Gold_Icons_Free_200: 5263941067674206595
+      UI_Gold_Icons_Free_201: -5347532350195439860
+      UI_Gold_Icons_Free_202: -8430779242922144806
+      UI_Gold_Icons_Free_203: -5171815132450851443
+      UI_Gold_Icons_Free_204: -3971483240706636735
+      UI_Gold_Icons_Free_205: 2375395864002808486
+      UI_Gold_Icons_Free_206: -7341438557798530084
+      UI_Gold_Icons_Free_207: 2754961922413664604
+      UI_Gold_Icons_Free_208: -5385267005779082340
+      UI_Gold_Icons_Free_209: -8938820945343474965
+      UI_Gold_Icons_Free_21: -1210364866601453910
+      UI_Gold_Icons_Free_210: -5251440085331174080
+      UI_Gold_Icons_Free_211: 3500719969656341774
+      UI_Gold_Icons_Free_212: -1736222664927585280
+      UI_Gold_Icons_Free_213: 7155927360161966575
+      UI_Gold_Icons_Free_214: -1901633955350347231
+      UI_Gold_Icons_Free_215: -1954168158520814446
+      UI_Gold_Icons_Free_216: -2001799846733976111
+      UI_Gold_Icons_Free_217: -6988357810818482874
+      UI_Gold_Icons_Free_218: -8899913767865346110
+      UI_Gold_Icons_Free_219: -4531320819794678668
+      UI_Gold_Icons_Free_22: 2864312823438190062
+      UI_Gold_Icons_Free_23: 5682719289280846753
+      UI_Gold_Icons_Free_24: -6524442336192897070
+      UI_Gold_Icons_Free_25: 2318898876876274432
+      UI_Gold_Icons_Free_26: -8944108110988864719
+      UI_Gold_Icons_Free_27: -4241395897228007241
+      UI_Gold_Icons_Free_28: 8785658330684759660
+      UI_Gold_Icons_Free_29: -410454547635782013
+      UI_Gold_Icons_Free_3: -3319642407206193785
+      UI_Gold_Icons_Free_30: 756881215363250634
+      UI_Gold_Icons_Free_31: 8358037532194509241
+      UI_Gold_Icons_Free_32: 1751130806847295292
+      UI_Gold_Icons_Free_33: -3590968434594480799
+      UI_Gold_Icons_Free_34: -1021899171718625987
+      UI_Gold_Icons_Free_35: -1025258617738079195
+      UI_Gold_Icons_Free_36: 4126700771640430243
+      UI_Gold_Icons_Free_37: -1085973122496107256
+      UI_Gold_Icons_Free_38: -3378214079674545023
+      UI_Gold_Icons_Free_39: 6975707541770412754
+      UI_Gold_Icons_Free_4: -1778917504446451279
+      UI_Gold_Icons_Free_40: 6702639259981779744
+      UI_Gold_Icons_Free_41: 1411711100973207808
+      UI_Gold_Icons_Free_42: 3825749922354234219
+      UI_Gold_Icons_Free_43: 5632145753701499664
+      UI_Gold_Icons_Free_44: 4788889891513103565
+      UI_Gold_Icons_Free_45: 4175071769272457038
+      UI_Gold_Icons_Free_46: 2731349701429119886
+      UI_Gold_Icons_Free_47: -5526179903667836686
+      UI_Gold_Icons_Free_48: -2787475933021079585
+      UI_Gold_Icons_Free_49: 6867721643441266858
+      UI_Gold_Icons_Free_5: -4324704906349448263
+      UI_Gold_Icons_Free_50: 6118431275597207026
+      UI_Gold_Icons_Free_51: 3755629089959514055
+      UI_Gold_Icons_Free_52: 8734778338235859442
+      UI_Gold_Icons_Free_53: 8707361033560789262
+      UI_Gold_Icons_Free_54: -2861615078043956763
+      UI_Gold_Icons_Free_55: -7123226234169095395
+      UI_Gold_Icons_Free_56: 8457123289301599381
+      UI_Gold_Icons_Free_57: 8861182385959337864
+      UI_Gold_Icons_Free_58: -3878303990276939591
+      UI_Gold_Icons_Free_59: 567889778950348388
+      UI_Gold_Icons_Free_6: 5358627375387695419
+      UI_Gold_Icons_Free_60: 5204085069638402820
+      UI_Gold_Icons_Free_61: -6843686947353975934
+      UI_Gold_Icons_Free_62: 4744752870424191473
+      UI_Gold_Icons_Free_63: -3622643287813623844
+      UI_Gold_Icons_Free_64: 3581274312301009946
+      UI_Gold_Icons_Free_65: 1154264362434611038
+      UI_Gold_Icons_Free_66: -5954220817077680538
+      UI_Gold_Icons_Free_67: 211228672150939898
+      UI_Gold_Icons_Free_68: -4372511221236927079
+      UI_Gold_Icons_Free_69: 606520516781073973
+      UI_Gold_Icons_Free_7: 7862694624683593998
+      UI_Gold_Icons_Free_70: -5984950458177064058
+      UI_Gold_Icons_Free_71: 3032982094799326478
+      UI_Gold_Icons_Free_72: 1008885670321153048
+      UI_Gold_Icons_Free_73: 6936905909142521625
+      UI_Gold_Icons_Free_74: -7279578565408050692
+      UI_Gold_Icons_Free_75: -6501186700122243754
+      UI_Gold_Icons_Free_76: -5576786882630692743
+      UI_Gold_Icons_Free_77: 678408547906744844
+      UI_Gold_Icons_Free_78: 3730387918426910373
+      UI_Gold_Icons_Free_79: 953022142066133327
+      UI_Gold_Icons_Free_8: 2765702180747353437
+      UI_Gold_Icons_Free_80: -6497193314143856573
+      UI_Gold_Icons_Free_81: 8466073522630769007
+      UI_Gold_Icons_Free_82: 7325433264977576152
+      UI_Gold_Icons_Free_83: -4385348015152878403
+      UI_Gold_Icons_Free_84: -6127083248022743392
+      UI_Gold_Icons_Free_85: -3676744719647025591
+      UI_Gold_Icons_Free_86: 6819912285251121129
+      UI_Gold_Icons_Free_87: 6513451818975756099
+      UI_Gold_Icons_Free_88: -6742937128935974830
+      UI_Gold_Icons_Free_89: -675476556603497247
+      UI_Gold_Icons_Free_9: 289806880090460483
+      UI_Gold_Icons_Free_90: -7311633266932559973
+      UI_Gold_Icons_Free_91: 5617059839624001450
+      UI_Gold_Icons_Free_92: -3848606968689183727
+      UI_Gold_Icons_Free_93: 7593167564007399932
+      UI_Gold_Icons_Free_94: -5108687637389017596
+      UI_Gold_Icons_Free_95: -3000258525073665664
+      UI_Gold_Icons_Free_96: -8055641994772582111
+      UI_Gold_Icons_Free_97: 1181400714147453835
+      UI_Gold_Icons_Free_98: -189768231476544533
+      UI_Gold_Icons_Free_99: -8209645272537847259
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

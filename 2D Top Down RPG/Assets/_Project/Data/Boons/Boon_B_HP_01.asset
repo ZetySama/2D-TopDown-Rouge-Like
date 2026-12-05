@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87cd8407fa8a5df4aab9548185c8e995, type: 3}
+  m_Name: Boon_B_HP_01
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.BoonDefinition
+  _id: B_HP_01
+  _sourceId: 8
+  _titleKey: boon.B_HP_01.title
+  _descriptionKey: boon.B_HP_01.desc
+  _defaultTitle: "Kal\u0131n Deri"
+  _icon: {fileID: 21300000, guid: 718486b3d21ca4c44b3df77a487b3324, type: 3}
+  _category: 3
+  _element: 0
+  _minRarity: 0
+  _weight: 1
+  _isDuo: 0
+  _prerequisites: []
+  _levels:
+  - _stats:
+    - _stat: 0
+      _kind: 0
+      _value: 10
+      _scaleWithRarity: 1
+    _effects: []
+    _description: "+{0} maks can (ve \u015Fifa)"
+    _displayValue: 10
+    _scaleDisplay: 1
+  - _stats:
+    - _stat: 0
+      _kind: 0
+      _value: 20
+      _scaleWithRarity: 1
+    _effects: []
+    _description: "+{0} maks can (ve \u015Fifa)"
+    _displayValue: 20
+    _scaleDisplay: 1
+  - _stats:
+    - _stat: 0
+      _kind: 0
+      _value: 30
+      _scaleWithRarity: 1
+    _effects: []
+    _description: "+{0} maks can (ve \u015Fifa)"
+    _displayValue: 30
+    _scaleDisplay: 1

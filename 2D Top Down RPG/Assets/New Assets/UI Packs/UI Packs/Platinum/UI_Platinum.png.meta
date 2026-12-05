@@ -1,0 +1,6565 @@
+fileFormatVersion: 2
+guid: d78cbf2fe737c9244a16042d627f3ca4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5433893795993907851
+    second: UI_Platinum_0
+  - first:
+      213: -6878508216971393283
+    second: UI_Platinum_1
+  - first:
+      213: 6411314421420278235
+    second: UI_Platinum_2
+  - first:
+      213: -4434581955767110063
+    second: UI_Platinum_3
+  - first:
+      213: 5204002853938924572
+    second: UI_Platinum_4
+  - first:
+      213: -5223182056144101249
+    second: UI_Platinum_5
+  - first:
+      213: -7722505822756439878
+    second: UI_Platinum_6
+  - first:
+      213: 333953373342695506
+    second: UI_Platinum_7
+  - first:
+      213: 9126273446227192345
+    second: UI_Platinum_8
+  - first:
+      213: -2924428766502646951
+    second: UI_Platinum_9
+  - first:
+      213: 8697291588101158864
+    second: UI_Platinum_10
+  - first:
+      213: 8615764685254959024
+    second: UI_Platinum_11
+  - first:
+      213: -7138208404053663407
+    second: UI_Platinum_12
+  - first:
+      213: -2459857903521445491
+    second: UI_Platinum_13
+  - first:
+      213: 1002533499773531977
+    second: UI_Platinum_14
+  - first:
+      213: 5179975254295903737
+    second: UI_Platinum_15
+  - first:
+      213: 6364741750380641671
+    second: UI_Platinum_16
+  - first:
+      213: -1755711407583860220
+    second: UI_Platinum_17
+  - first:
+      213: -2856443559700167626
+    second: UI_Platinum_18
+  - first:
+      213: 7426186037320582928
+    second: UI_Platinum_19
+  - first:
+      213: -3535008004029523423
+    second: UI_Platinum_20
+  - first:
+      213: 6855737846700580687
+    second: UI_Platinum_21
+  - first:
+      213: 899784780020794953
+    second: UI_Platinum_22
+  - first:
+      213: -6551289794141354869
+    second: UI_Platinum_23
+  - first:
+      213: -4351926507024122716
+    second: UI_Platinum_24
+  - first:
+      213: 4559835619027843536
+    second: UI_Platinum_25
+  - first:
+      213: 5324768545781522317
+    second: UI_Platinum_26
+  - first:
+      213: 7513222814109933592
+    second: UI_Platinum_27
+  - first:
+      213: -7157312482295025995
+    second: UI_Platinum_28
+  - first:
+      213: 4794572499988510067
+    second: UI_Platinum_29
+  - first:
+      213: 6496591760039121321
+    second: UI_Platinum_30
+  - first:
+      213: -4934139177620161100
+    second: UI_Platinum_31
+  - first:
+      213: 1193830233730287312
+    second: UI_Platinum_32
+  - first:
+      213: -5304843043440811737
+    second: UI_Platinum_33
+  - first:
+      213: -4984762875560648225
+    second: UI_Platinum_34
+  - first:
+      213: -778985220050104382
+    second: UI_Platinum_35
+  - first:
+      213: 6520732761914309482
+    second: UI_Platinum_36
+  - first:
+      213: 4198750095824258568
+    second: UI_Platinum_37
+  - first:
+      213: 5291417963623944592
+    second: UI_Platinum_38
+  - first:
+      213: 3197434023879132796
+    second: UI_Platinum_39
+  - first:
+      213: 298872070527016118
+    second: UI_Platinum_40
+  - first:
+      213: -5813148673045863954
+    second: UI_Platinum_41
+  - first:
+      213: -8897959158833925676
+    second: UI_Platinum_42
+  - first:
+      213: -2215237608238755907
+    second: UI_Platinum_43
+  - first:
+      213: 6534267372404024084
+    second: UI_Platinum_44
+  - first:
+      213: 707698713260915933
+    second: UI_Platinum_45
+  - first:
+      213: -7328172292555043871
+    second: UI_Platinum_46
+  - first:
+      213: 1448206722700732398
+    second: UI_Platinum_47
+  - first:
+      213: -8669656323625584243
+    second: UI_Platinum_48
+  - first:
+      213: 4962149752145522174
+    second: UI_Platinum_49
+  - first:
+      213: -2265887297258343395
+    second: UI_Platinum_50
+  - first:
+      213: 2615724424681351897
+    second: UI_Platinum_51
+  - first:
+      213: -4039457301433083722
+    second: UI_Platinum_52
+  - first:
+      213: -3958363944651768888
+    second: UI_Platinum_53
+  - first:
+      213: 1989649886042769091
+    second: UI_Platinum_54
+  - first:
+      213: 2630607569660273461
+    second: UI_Platinum_55
+  - first:
+      213: -1061564169427929353
+    second: UI_Platinum_56
+  - first:
+      213: 8333481248632570973
+    second: UI_Platinum_57
+  - first:
+      213: -7680624306309785000
+    second: UI_Platinum_58
+  - first:
+      213: 6156524096018297893
+    second: UI_Platinum_59
+  - first:
+      213: -8681251297470499023
+    second: UI_Platinum_60
+  - first:
+      213: 1687458753285749780
+    second: UI_Platinum_61
+  - first:
+      213: -1226873075859542452
+    second: UI_Platinum_62
+  - first:
+      213: -7177564333705075111
+    second: UI_Platinum_63
+  - first:
+      213: -1271848057677945827
+    second: UI_Platinum_64
+  - first:
+      213: 7765311188226616929
+    second: UI_Platinum_65
+  - first:
+      213: 1341541610579821648
+    second: UI_Platinum_66
+  - first:
+      213: 7944309117699995347
+    second: UI_Platinum_67
+  - first:
+      213: -889813439238023497
+    second: UI_Platinum_68
+  - first:
+      213: -5598777116967382961
+    second: UI_Platinum_69
+  - first:
+      213: 5232713138087161401
+    second: UI_Platinum_70
+  - first:
+      213: 433110819052983176
+    second: UI_Platinum_71
+  - first:
+      213: -4177433240265213602
+    second: UI_Platinum_72
+  - first:
+      213: 8203764053503524840
+    second: UI_Platinum_73
+  - first:
+      213: -4385827408357277573
+    second: UI_Platinum_74
+  - first:
+      213: 949334134953736116
+    second: UI_Platinum_75
+  - first:
+      213: -7345978450524501874
+    second: UI_Platinum_76
+  - first:
+      213: -8472347301627710264
+    second: UI_Platinum_77
+  - first:
+      213: 6502300169779745763
+    second: UI_Platinum_78
+  - first:
+      213: -2412814090098755006
+    second: UI_Platinum_79
+  - first:
+      213: -3820654284557731413
+    second: UI_Platinum_80
+  - first:
+      213: 9163603566123705745
+    second: UI_Platinum_81
+  - first:
+      213: 6841187596691803309
+    second: UI_Platinum_82
+  - first:
+      213: -832993635009220205
+    second: UI_Platinum_83
+  - first:
+      213: -1895319652283327988
+    second: UI_Platinum_84
+  - first:
+      213: 1144184879510624677
+    second: UI_Platinum_85
+  - first:
+      213: 2748055283525338136
+    second: UI_Platinum_86
+  - first:
+      213: 5212911394505137086
+    second: UI_Platinum_87
+  - first:
+      213: 8813363445464412567
+    second: UI_Platinum_88
+  - first:
+      213: 7110104419177006744
+    second: UI_Platinum_89
+  - first:
+      213: 3224638318482877180
+    second: UI_Platinum_90
+  - first:
+      213: 859970918826422662
+    second: UI_Platinum_91
+  - first:
+      213: 7858246292483884346
+    second: UI_Platinum_92
+  - first:
+      213: -7459614250146399256
+    second: UI_Platinum_93
+  - first:
+      213: -8071240941629542749
+    second: UI_Platinum_94
+  - first:
+      213: 3046044822974101687
+    second: UI_Platinum_95
+  - first:
+      213: -5100674888595277789
+    second: UI_Platinum_96
+  - first:
+      213: -106601780972750499
+    second: UI_Platinum_97
+  - first:
+      213: 7361008255377457261
+    second: UI_Platinum_98
+  - first:
+      213: 341546000117680932
+    second: UI_Platinum_99
+  - first:
+      213: -1610264986108905906
+    second: UI_Platinum_100
+  - first:
+      213: 571828516313294507
+    second: UI_Platinum_101
+  - first:
+      213: 8825859874778434754
+    second: UI_Platinum_102
+  - first:
+      213: 3311208174111836465
+    second: UI_Platinum_103
+  - first:
+      213: 433528110336598406
+    second: UI_Platinum_104
+  - first:
+      213: 4914829232393959562
+    second: UI_Platinum_105
+  - first:
+      213: -8107419755901813903
+    second: UI_Platinum_106
+  - first:
+      213: -5643370442562881677
+    second: UI_Platinum_107
+  - first:
+      213: 2827569711474279281
+    second: UI_Platinum_108
+  - first:
+      213: 2099777149678198281
+    second: UI_Platinum_109
+  - first:
+      213: -5107831029406511419
+    second: UI_Platinum_110
+  - first:
+      213: -6616458852622138985
+    second: UI_Platinum_111
+  - first:
+      213: 2728815983672053950
+    second: UI_Platinum_112
+  - first:
+      213: -5195215843888952967
+    second: UI_Platinum_113
+  - first:
+      213: 1285064314677253212
+    second: UI_Platinum_114
+  - first:
+      213: -1709511786502362896
+    second: UI_Platinum_115
+  - first:
+      213: 3587971977703661990
+    second: UI_Platinum_116
+  - first:
+      213: -2101972668890113566
+    second: UI_Platinum_117
+  - first:
+      213: -4170709779594709179
+    second: UI_Platinum_118
+  - first:
+      213: -5110459832106851107
+    second: UI_Platinum_119
+  - first:
+      213: 3112107312797364745
+    second: UI_Platinum_120
+  - first:
+      213: -3338756756654367472
+    second: UI_Platinum_121
+  - first:
+      213: 4371220259158185579
+    second: UI_Platinum_122
+  - first:
+      213: 8061093082282696836
+    second: UI_Platinum_123
+  - first:
+      213: -9118379963934300271
+    second: UI_Platinum_124
+  - first:
+      213: -2676013221931861365
+    second: UI_Platinum_125
+  - first:
+      213: -740112788541633997
+    second: UI_Platinum_126
+  - first:
+      213: 1235778765127152396
+    second: UI_Platinum_127
+  - first:
+      213: -8659005968400735125
+    second: UI_Platinum_128
+  - first:
+      213: -7159471806854890923
+    second: UI_Platinum_129
+  - first:
+      213: -2292584821091769460
+    second: UI_Platinum_130
+  - first:
+      213: 8881045826293846487
+    second: UI_Platinum_131
+  - first:
+      213: -2392856049963458761
+    second: UI_Platinum_132
+  - first:
+      213: -2959506438659727435
+    second: UI_Platinum_133
+  - first:
+      213: -8896369956486361056
+    second: UI_Platinum_134
+  - first:
+      213: 782231658850770868
+    second: UI_Platinum_135
+  - first:
+      213: 8093514204950660470
+    second: UI_Platinum_136
+  - first:
+      213: -6614541132934840951
+    second: UI_Platinum_137
+  - first:
+      213: -7231398692518022476
+    second: UI_Platinum_138
+  - first:
+      213: -7349462113830153625
+    second: UI_Platinum_139
+  - first:
+      213: 959916150435943993
+    second: UI_Platinum_140
+  - first:
+      213: 3012911535455359978
+    second: UI_Platinum_141
+  - first:
+      213: 2209571456545000694
+    second: UI_Platinum_142
+  - first:
+      213: 8207478701692189486
+    second: UI_Platinum_143
+  - first:
+      213: -3705199695114132545
+    second: UI_Platinum_144
+  - first:
+      213: -6503962848204963469
+    second: UI_Platinum_145
+  - first:
+      213: -2910645901187862077
+    second: UI_Platinum_146
+  - first:
+      213: 8874964729367887142
+    second: UI_Platinum_147
+  - first:
+      213: 3840628700597766129
+    second: UI_Platinum_148
+  - first:
+      213: 2662754702074310777
+    second: UI_Platinum_149
+  - first:
+      213: -6195576834650410372
+    second: UI_Platinum_150
+  - first:
+      213: -2352739513852967170
+    second: UI_Platinum_151
+  - first:
+      213: -625312412488198405
+    second: UI_Platinum_152
+  - first:
+      213: 3989940306197151392
+    second: UI_Platinum_153
+  - first:
+      213: -2457664352066802144
+    second: UI_Platinum_154
+  - first:
+      213: -7894498081633046207
+    second: UI_Platinum_155
+  - first:
+      213: 3315390298329253883
+    second: UI_Platinum_156
+  - first:
+      213: 4122204656103629713
+    second: UI_Platinum_157
+  - first:
+      213: -8400314373035769752
+    second: UI_Platinum_158
+  - first:
+      213: -1117665985794345868
+    second: UI_Platinum_159
+  - first:
+      213: -7530257704203082130
+    second: UI_Platinum_160
+  - first:
+      213: -6155802170972340030
+    second: UI_Platinum_161
+  - first:
+      213: -2393269156901862445
+    second: UI_Platinum_162
+  - first:
+      213: 5071601891350207084
+    second: UI_Platinum_163
+  - first:
+      213: 4422193358127739538
+    second: UI_Platinum_164
+  - first:
+      213: -1593761997481509951
+    second: UI_Platinum_165
+  - first:
+      213: -1659174190242464914
+    second: UI_Platinum_166
+  - first:
+      213: 3808115158867135913
+    second: UI_Platinum_167
+  - first:
+      213: -7022964733438221870
+    second: UI_Platinum_168
+  - first:
+      213: 7652316989679706327
+    second: UI_Platinum_169
+  - first:
+      213: 8925213265188641391
+    second: UI_Platinum_170
+  - first:
+      213: 5308429918635211218
+    second: UI_Platinum_171
+  - first:
+      213: 1203575666061097353
+    second: UI_Platinum_172
+  - first:
+      213: -6555055950280492880
+    second: UI_Platinum_173
+  - first:
+      213: -8542442565761624296
+    second: UI_Platinum_174
+  - first:
+      213: 3537890163206700295
+    second: UI_Platinum_175
+  - first:
+      213: -8825632519427880508
+    second: UI_Platinum_176
+  - first:
+      213: -2279748008271174692
+    second: UI_Platinum_177
+  - first:
+      213: 4608156487093422022
+    second: UI_Platinum_178
+  - first:
+      213: -1974998562773317321
+    second: UI_Platinum_179
+  - first:
+      213: -3162128141503574574
+    second: UI_Platinum_180
+  - first:
+      213: -2569236284530075532
+    second: UI_Platinum_181
+  - first:
+      213: -5290334588129486913
+    second: UI_Platinum_182
+  - first:
+      213: -2650896443346382307
+    second: UI_Platinum_183
+  - first:
+      213: -3019727756887482389
+    second: UI_Platinum_184
+  - first:
+      213: 2302488380245307010
+    second: UI_Platinum_185
+  - first:
+      213: 670644775595150275
+    second: UI_Platinum_186
+  - first:
+      213: -8023125207445960763
+    second: UI_Platinum_187
+  - first:
+      213: -9042870773562968207
+    second: UI_Platinum_188
+  - first:
+      213: -7079670366269673029
+    second: UI_Platinum_189
+  - first:
+      213: 5527609062364467218
+    second: UI_Platinum_190
+  - first:
+      213: -3442161579222251531
+    second: UI_Platinum_191
+  - first:
+      213: 5764130596436090203
+    second: UI_Platinum_192
+  - first:
+      213: 9026817183195892198
+    second: UI_Platinum_193
+  - first:
+      213: 1620855888595702378
+    second: UI_Platinum_194
+  - first:
+      213: -2233407104957256507
+    second: UI_Platinum_195
+  - first:
+      213: -4165725054550915357
+    second: UI_Platinum_196
+  - first:
+      213: 5784303395966057352
+    second: UI_Platinum_197
+  - first:
+      213: 4553406614911570751
+    second: UI_Platinum_198
+  - first:
+      213: 7713078539092811320
+    second: UI_Platinum_199
+  - first:
+      213: 6541188076821460045
+    second: UI_Platinum_200
+  - first:
+      213: -5680555529670758929
+    second: UI_Platinum_201
+  - first:
+      213: 9059856760718388586
+    second: UI_Platinum_202
+  - first:
+      213: 5688498818567640765
+    second: UI_Platinum_203
+  - first:
+      213: 6277222849040467674
+    second: UI_Platinum_204
+  - first:
+      213: 1471086569308260436
+    second: UI_Platinum_205
+  - first:
+      213: 5880512292537632644
+    second: UI_Platinum_206
+  - first:
+      213: -5466341708087053065
+    second: UI_Platinum_207
+  - first:
+      213: 4969810241886618733
+    second: UI_Platinum_208
+  - first:
+      213: -7119870415982587866
+    second: UI_Platinum_209
+  - first:
+      213: -1890047650937971100
+    second: UI_Platinum_210
+  - first:
+      213: 3545191698502834702
+    second: UI_Platinum_211
+  - first:
+      213: -6697262772543559729
+    second: UI_Platinum_212
+  - first:
+      213: -3175114041483916639
+    second: UI_Platinum_213
+  - first:
+      213: -4429516048821604308
+    second: UI_Platinum_214
+  - first:
+      213: 3295241398877016088
+    second: UI_Platinum_215
+  - first:
+      213: 816104769435608758
+    second: UI_Platinum_216
+  - first:
+      213: -8757373808030308219
+    second: UI_Platinum_217
+  - first:
+      213: -7129363724683641787
+    second: UI_Platinum_218
+  - first:
+      213: -4394118390351614369
+    second: UI_Platinum_219
+  - first:
+      213: 7609751973607801533
+    second: UI_Platinum_220
+  - first:
+      213: -4382566263696310930
+    second: UI_Platinum_221
+  - first:
+      213: -3751562854321928786
+    second: UI_Platinum_222
+  - first:
+      213: 7146798206037017745
+    second: UI_Platinum_223
+  - first:
+      213: 7996850897567870509
+    second: UI_Platinum_224
+  - first:
+      213: -3376616493498099001
+    second: UI_Platinum_225
+  - first:
+      213: -3115824456556817707
+    second: UI_Platinum_226
+  - first:
+      213: -2783034426264588480
+    second: UI_Platinum_227
+  - first:
+      213: -823580447612352116
+    second: UI_Platinum_228
+  - first:
+      213: -481001765573728829
+    second: UI_Platinum_229
+  - first:
+      213: -2640648623843206940
+    second: UI_Platinum_230
+  - first:
+      213: 3742369331114245368
+    second: UI_Platinum_231
+  - first:
+      213: -2105623813917296356
+    second: UI_Platinum_232
+  - first:
+      213: -2575229206963555774
+    second: UI_Platinum_233
+  - first:
+      213: -3574508355195103942
+    second: UI_Platinum_234
+  - first:
+      213: 8193350263670823012
+    second: UI_Platinum_235
+  - first:
+      213: -7931855026492592204
+    second: UI_Platinum_236
+  - first:
+      213: 3891245106516659659
+    second: UI_Platinum_237
+  - first:
+      213: -2507300392352442924
+    second: UI_Platinum_238
+  - first:
+      213: 5576777772491794175
+    second: UI_Platinum_239
+  - first:
+      213: 5929212952604965573
+    second: UI_Platinum_240
+  - first:
+      213: -5344006460193476798
+    second: UI_Platinum_241
+  - first:
+      213: 520798385693583511
+    second: UI_Platinum_242
+  - first:
+      213: -6448562948086098012
+    second: UI_Platinum_243
+  - first:
+      213: -1879533889046986555
+    second: UI_Platinum_244
+  - first:
+      213: -8150275677998669561
+    second: UI_Platinum_245
+  - first:
+      213: -7608340077896337088
+    second: UI_Platinum_246
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_Platinum_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 447
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d859ee16ee694b0800000000000000
+      internalID: -5433893795993907851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_1
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df680d67831aa80a0800000000000000
+      internalID: -6878508216971393283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_2
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 452
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd148186f7099f850800000000000000
+      internalID: 6411314421420278235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_3
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156f427e4333572c0800000000000000
+      internalID: -4434581955767110063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_4
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 452
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c062f0605583840800000000000000
+      internalID: 5204002853938924572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_5
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f702652f7978387b0800000000000000
+      internalID: -5223182056144101249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_6
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 452
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab877baaed524d490800000000000000
+      internalID: -7722505822756439878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 420
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25082add2d072a400800000000000000
+      internalID: 333953373342695506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_8
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91aa375a85907ae70800000000000000
+      internalID: 9126273446227192345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_9
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 452
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b0da9f7875a67d0800000000000000
+      internalID: -2924428766502646951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_10
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d733c08e9cf2b870800000000000000
+      internalID: 8697291588101158864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_11
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 420
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf1afc3558519770800000000000000
+      internalID: 8615764685254959024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_12
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1516cafb64dffec90800000000000000
+      internalID: -7138208404053663407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_13
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89caa60544dcddd0800000000000000
+      internalID: -2459857903521445491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_14
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9473e6908e6b9ed00800000000000000
+      internalID: 1002533499773531977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 420
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdfe919c08f2e740800000000000000
+      internalID: 5179975254295903737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_16
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d398e66ea145850800000000000000
+      internalID: 6364741750380641671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_17
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40aecd6e6c572a7e0800000000000000
+      internalID: -1755711407583860220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_18
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6348e1f67bfdb58d0800000000000000
+      internalID: -2856443559700167626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_19
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0178576fadc1f0760800000000000000
+      internalID: 7426186037320582928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_20
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a58a913f021fec0800000000000000
+      internalID: -3535008004029523423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_21
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 420
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f1ac19f39742f50800000000000000
+      internalID: 6855737846700580687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_22
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 420
+        width: 13
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946417b7d7dac7c00800000000000000
+      internalID: 899784780020794953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_23
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 452
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84009774a42515a0800000000000000
+      internalID: -6551289794141354869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_24
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac783c36e9da93c0800000000000000
+      internalID: -4351926507024122716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_25
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 452
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9f352265ac74f30800000000000000
+      internalID: 4559835619027843536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_26
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 420
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f1b72d7c065e940800000000000000
+      internalID: 5324768545781522317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_27
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8102269b754544860800000000000000
+      internalID: 7513222814109933592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_28
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bee55ae73e1cac90800000000000000
+      internalID: -7157312482295025995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_29
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375fba7394eb98240800000000000000
+      internalID: 4794572499988510067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_30
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a19cdb09c7882a50800000000000000
+      internalID: 6496591760039121321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_31
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdbc956f8a668bb0800000000000000
+      internalID: -4934139177620161100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_32
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d68d9bb546519010800000000000000
+      internalID: 1193830233730287312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_33
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 420
+        width: 13
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7212286bb596166b0800000000000000
+      internalID: -5304843043440811737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_34
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd127a8339092dab0800000000000000
+      internalID: -4984762875560648225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_35
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf42a1d11d7035f0800000000000000
+      internalID: -778985220050104382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_36
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b772d06eb4e7a50800000000000000
+      internalID: 6520732761914309482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_37
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8060e3a57f4f44a30800000000000000
+      internalID: 4198750095824258568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_38
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 402
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0911def4a94ee6940800000000000000
+      internalID: 5291417963623944592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_39
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c764012dd419f5c20800000000000000
+      internalID: 3197434023879132796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_40
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 402
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc5c0d809ec52400800000000000000
+      internalID: 298872070527016118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_41
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 388
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1619cc41c835fa0800000000000000
+      internalID: -5813148673045863954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_42
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d135c7d949148480800000000000000
+      internalID: -8897959158833925676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_43
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfc7d3d125e141e0800000000000000
+      internalID: -2215237608238755907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_44
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413219f1e816eaa50800000000000000
+      internalID: 6534267372404024084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_45
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcfaebea3042d900800000000000000
+      internalID: 707698713260915933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_46
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb8561502a1d4a90800000000000000
+      internalID: -7328172292555043871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_47
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7e8e36750191410800000000000000
+      internalID: 1448206722700732398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_48
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89f399e1813fa780800000000000000
+      internalID: -8669656323625584243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_49
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd2de2b8e81dd440800000000000000
+      internalID: 4962149752145522174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_50
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14b8d12283fd80e0800000000000000
+      internalID: -2265887297258343395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_51
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dae17b618bec4420800000000000000
+      internalID: 2615724424681351897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_52
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b819be7cf6f0f7c0800000000000000
+      internalID: -4039457301433083722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_53
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb3153f6f01119c0800000000000000
+      internalID: -3958363944651768888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_54
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6c9fc9708ac9b10800000000000000
+      internalID: 1989649886042769091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_55
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533ed05a5abc18420800000000000000
+      internalID: 2630607569660273461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_56
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f637f623019441f0800000000000000
+      internalID: -1061564169427929353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_57
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d548f1ffa0976a370800000000000000
+      internalID: 8333481248632570973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_58
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a9c2913e0f86590800000000000000
+      internalID: -7680624306309785000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_59
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524bd42fb0e507550800000000000000
+      internalID: 6156524096018297893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_60
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1373f50b0fff58780800000000000000
+      internalID: -8681251297470499023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_61
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c78baabce0b6710800000000000000
+      internalID: 1687458753285749780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_62
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ea6e0107549fee0800000000000000
+      internalID: -1226873075859542452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_63
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956eef0544b246c90800000000000000
+      internalID: -7177564333705075111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_64
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14e5d91eec795ee0800000000000000
+      internalID: -1271848057677945827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_65
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e2d90226de3cb60800000000000000
+      internalID: 7765311188226616929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_66
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 356
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054040eacfc1e9210800000000000000
+      internalID: 1341541610579821648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_67
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 356
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6b7624d0bdf3e60800000000000000
+      internalID: 7944309117699995347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_68
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b659d5346fb6a3f0800000000000000
+      internalID: -889813439238023497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_69
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40d29e20e52d42b0800000000000000
+      internalID: -5598777116967382961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_70
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 356
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e643fffd45e9840800000000000000
+      internalID: 5232713138087161401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_71
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 356
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8831806cef7b20600800000000000000
+      internalID: 433110819052983176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_72
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 324
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e593519d996c606c0800000000000000
+      internalID: -4177433240265213602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_73
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 324
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef3236f0ff99d170800000000000000
+      internalID: 8203764053503524840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_74
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 324
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7041be85396223c0800000000000000
+      internalID: -4385827408357277573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_75
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7f11fad56bc2d00800000000000000
+      internalID: 949334134953736116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_76
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 324
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8800d81587dd0a90800000000000000
+      internalID: -7345978450524501874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_77
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4bdb0840d2c6a80800000000000000
+      internalID: -8472347301627710264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_78
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e31fa2cd8fcc3a50800000000000000
+      internalID: 6502300169779745763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_79
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 335
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a3b926e56f38ed0800000000000000
+      internalID: -2412814090098755006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_80
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 324
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9bc5fbb2f4afac0800000000000000
+      internalID: -3820654284557731413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_81
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 335
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1956e4d74e8ab2f70800000000000000
+      internalID: 9163603566123705745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_82
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 324
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac8f9e7fd7c0fe50800000000000000
+      internalID: 6841187596691803309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_83
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 324
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3913d1dc3bc9074f0800000000000000
+      internalID: -832993635009220205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_84
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 334
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ad5dd61d872b5e0800000000000000
+      internalID: -1895319652283327988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_85
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 324
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a99a94f516f0ef00800000000000000
+      internalID: 1144184879510624677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_86
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 324
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814c9a578bd032620800000000000000
+      internalID: 2748055283525338136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_87
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 334
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb901b4b4bf75840800000000000000
+      internalID: 5212911394505137086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_88
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 324
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791b153cb5b5f4a70800000000000000
+      internalID: 8813363445464412567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_89
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 324
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8960bfc5c4a2ca260800000000000000
+      internalID: 7110104419177006744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_90
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfae84e377730cc20800000000000000
+      internalID: 3224638318482877180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_91
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681b0dd8efa3feb00800000000000000
+      internalID: 859970918826422662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_92
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 324
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3548054e591e0d60800000000000000
+      internalID: 7858246292483884346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_93
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 324
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebf49abc502a7890800000000000000
+      internalID: -7459614250146399256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_94
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 292
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aee49970213dff80800000000000000
+      internalID: -8071240941629542749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_95
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 292
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8f94bb0a9b54a20800000000000000
+      internalID: 3046044822974101687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_96
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 292
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328f58e9633c639b0800000000000000
+      internalID: -5100674888595277789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_97
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 303
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59f1b8be36458ef0800000000000000
+      internalID: -106601780972750499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_98
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 292
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60cd7a020e872660800000000000000
+      internalID: 7361008255377457261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_99
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 292
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b487b074a6db400800000000000000
+      internalID: 341546000117680932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_100
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 300
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46bab4d68037a9e0800000000000000
+      internalID: -1610264986108905906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_101
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 305
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6ea43810b8fe700800000000000000
+      internalID: 571828516313294507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_102
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccca817bc0cb7a70800000000000000
+      internalID: 8825859874778434754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_103
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1394e437a46c3fd20800000000000000
+      internalID: 3311208174111836465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_104
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 292
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68162c8f483340600800000000000000
+      internalID: 433528110336598406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_105
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 306
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a883c80a52bf43440800000000000000
+      internalID: 4914829232393959562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_106
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 292
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bfc7cdfa8ac7f80800000000000000
+      internalID: -8107419755901813903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_107
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 292
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377b91b7b78bea1b0800000000000000
+      internalID: -5643370442562881677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_108
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 292
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1730416ebab8d3720800000000000000
+      internalID: 2827569711474279281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_109
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 296
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e1d0a4138e32d10800000000000000
+      internalID: 2099777149678198281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cec18fbdb65d19b0800000000000000
+      internalID: -5107831029406511419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_111
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 264
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7910872aabd9d24a0800000000000000
+      internalID: -6616458852622138985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_112
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 264
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb05e24eda3bed520800000000000000
+      internalID: 2728815983672053950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_113
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 264
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979848527b2e6e7b0800000000000000
+      internalID: -5195215843888952967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_114
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 264
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c545ed58f2775d110800000000000000
+      internalID: 1285064314677253212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_115
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8ee2a66189648e0800000000000000
+      internalID: -1709511786502362896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_116
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1251bf0890bc130800000000000000
+      internalID: 3587971977703661990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_117
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9993f8efa44d2e0800000000000000
+      internalID: -2101972668890113566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_118
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54772068d89ae16c0800000000000000
+      internalID: -4170709779594709179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_119
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd46e5cebdff319b0800000000000000
+      internalID: -5110459832106851107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_120
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902be22cc1d603b20800000000000000
+      internalID: 3112107312797364745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_121
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 232
+        width: 13
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d5e285b6a5aa1d0800000000000000
+      internalID: -3338756756654367472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_122
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 264
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b665d1e7aa1b9ac30800000000000000
+      internalID: 4371220259158185579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_123
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 264
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480a1d6e271cedf60800000000000000
+      internalID: 8061093082282696836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_124
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19728aaebb1057180800000000000000
+      internalID: -9118379963934300271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_125
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ab08c1724ecdad0800000000000000
+      internalID: -2676013221931861365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_126
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a804117579ab5f0800000000000000
+      internalID: -740112788541633997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_127
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 264
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03ff5c4d3e562110800000000000000
+      internalID: 1235778765127152396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_128
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64ac79f2f705d780800000000000000
+      internalID: -8659005968400735125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_129
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a7dfcf25274ac90800000000000000
+      internalID: -7159471806854890923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_130
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c836f59704a1f20e0800000000000000
+      internalID: -2292584821091769460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_131
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 232
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1d53e0020df3b70800000000000000
+      internalID: 8881045826293846487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_132
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f9847b91edaced0800000000000000
+      internalID: -2392856049963458761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_133
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 232
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf943df298bde6d0800000000000000
+      internalID: -2959506438659727435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_134
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0205c29d8aeb98480800000000000000
+      internalID: -8896369956486361056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_135
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 232
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf5ddd9c8b0bda00800000000000000
+      internalID: 782231658850770868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_136
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67589a2c940f15070800000000000000
+      internalID: 8093514204950660470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_137
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d753b82ed6434a0800000000000000
+      internalID: -6614541132934840951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_138
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 232
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b23d37e339e4ab90800000000000000
+      internalID: -7231398692518022476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_139
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76256f68527710a90800000000000000
+      internalID: -7349462113830153625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_140
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 232
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93615e827ae425d00800000000000000
+      internalID: 959916150435943993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_141
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae35e72141300d920800000000000000
+      internalID: 3012911535455359978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_142
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc053d6889f9ae10800000000000000
+      internalID: 2209571456545000694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_143
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b72f3e462d6e170800000000000000
+      internalID: 8207478701692189486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_144
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 200
+        width: 9
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb326de128c749cc0800000000000000
+      internalID: -3705199695114132545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_145
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371c760cf384db5a0800000000000000
+      internalID: -6503962848204963469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_146
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c130c069fe4b97d0800000000000000
+      internalID: -2910645901187862077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_147
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62df71856653a2b70800000000000000
+      internalID: 8874964729367887142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_148
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7cc456477ac4530800000000000000
+      internalID: 3840628700597766129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_149
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 210
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970f32d2b4104f420800000000000000
+      internalID: 2662754702074310777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_150
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72f508c1b3e40aa0800000000000000
+      internalID: -6195576834650410372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_151
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 210
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6c4c3a0e3695fd0800000000000000
+      internalID: -2352739513852967170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_152
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 200
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf69ff38ca17257f0800000000000000
+      internalID: -625312412488198405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_153
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aef4e1a19d1f5730800000000000000
+      internalID: 3989940306197151392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_154
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02eeae50b4f94edd0800000000000000
+      internalID: -2457664352066802144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_155
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141724452db117290800000000000000
+      internalID: -7894498081633046207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_156
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf701bf19e1a20e20800000000000000
+      internalID: 3315390298329253883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_157
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193a48a5b43053930800000000000000
+      internalID: 4122204656103629713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_158
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8604891a5961c6b80800000000000000
+      internalID: -8400314373035769752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_159
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474f03325b04d70f0800000000000000
+      internalID: -1117665985794345868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_160
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 200
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66a3d9d3862f7790800000000000000
+      internalID: -7530257704203082130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_161
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c08d935a82329aa0800000000000000
+      internalID: -6155802170972340030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_162
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d347f2c16669ced0800000000000000
+      internalID: -2393269156901862445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_163
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ad028bc03f16640800000000000000
+      internalID: 5071601891350207084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_164
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292bb4fed69ce5d30800000000000000
+      internalID: 4422193358127739538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_165
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbf89b48e1d1e9e0800000000000000
+      internalID: -1593761997481509951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_166
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bf91a5ddd69f8e0800000000000000
+      internalID: -1659174190242464914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_167
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad4e0c8f8429d430800000000000000
+      internalID: 3808115158867135913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_168
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1a151c8ca698e90800000000000000
+      internalID: -7022964733438221870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_169
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0ab8622cd723a60800000000000000
+      internalID: 7652316989679706327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_170
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a5c284d2abcdb70800000000000000
+      internalID: 8925213265188641391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_171
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9be4fb2e45ba940800000000000000
+      internalID: 5308429918635211218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_172
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98930e301b5f3b010800000000000000
+      internalID: 1203575666061097353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_173
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b878b8e753c705a0800000000000000
+      internalID: -6555055950280492880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_174
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8171a990fb5237980800000000000000
+      internalID: -8542442565761624296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_175
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70db840eb5c191130800000000000000
+      internalID: 3537890163206700295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_176
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c98d59dbfd058580800000000000000
+      internalID: -8825632519427880508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_177
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3a79dd345bc50e0800000000000000
+      internalID: -2279748008271174692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_178
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c78d92f8e573ff30800000000000000
+      internalID: 4608156487093422022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_179
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7394df965456794e0800000000000000
+      internalID: -1974998562773317321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_180
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 168
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddc96f753ddd14d0800000000000000
+      internalID: -3162128141503574574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_181
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 168
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4785a8c263d385cd0800000000000000
+      internalID: -2569236284530075532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_182
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 136
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb75493b8b4f496b0800000000000000
+      internalID: -5290334588129486913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_183
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 136
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d121ef5dabf163bd0800000000000000
+      internalID: -2650896443346382307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_184
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 146
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef9554ba95c716d0800000000000000
+      internalID: -3019727756887482389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_185
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 133
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e6cf39bf414ff10800000000000000
+      internalID: 2302488380245307010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_186
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 133
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb02d3cedb9e4900800000000000000
+      internalID: 670644775595150275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_187
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c783b5d12228a090800000000000000
+      internalID: -8023125207445960763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_188
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177740051f4418280800000000000000
+      internalID: -9042870773562968207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_189
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1f2a3cf45ffbd90800000000000000
+      internalID: -7079670366269673029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_190
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210d67bd72306bc40800000000000000
+      internalID: 5527609062364467218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_191
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7c5f2f74cfa30d0800000000000000
+      internalID: -3442161579222251531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_192
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d988fdc3e4eff40800000000000000
+      internalID: 5764130596436090203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_193
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 142
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e988c8e662b54d70800000000000000
+      internalID: 9026817183195892198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_194
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 142
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62d8dfc7df6e7610800000000000000
+      internalID: 1620855888595702378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_195
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 136
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc603632185101e0800000000000000
+      internalID: -2233407104957256507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_196
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 136
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e64c83422f5036c0800000000000000
+      internalID: -4165725054550915357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_197
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 136
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b74a5ca49f54050800000000000000
+      internalID: 5784303395966057352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_198
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 136
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33d7b7f033f03f30800000000000000
+      internalID: 4553406614911570751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_199
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 136
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ed05fc01c5a0b60800000000000000
+      internalID: 7713078539092811320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_200
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 133
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44b6ff26e7f6ca50800000000000000
+      internalID: 6541188076821460045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_201
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 133
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fede717b7dc9a21b0800000000000000
+      internalID: -5680555529670758929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_202
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 136
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d6a8209b31bbd70800000000000000
+      internalID: 9059856760718388586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_203
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 136
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db614f9598b91fe40800000000000000
+      internalID: 5688498818567640765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_204
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 104
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6c50d4cec2d1750800000000000000
+      internalID: 6277222849040467674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_205
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 104
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458877dc0795a6410800000000000000
+      internalID: 1471086569308260436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_206
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 108
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487060616c6cb9150800000000000000
+      internalID: 5880512292537632644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_207
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 111
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4b19cad27a324b0800000000000000
+      internalID: -5466341708087053065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_208
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 103
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6400c4751058f440800000000000000
+      internalID: 4969810241886618733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_209
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 105
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6209b805493213d90800000000000000
+      internalID: -7119870415982587866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_210
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 108
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ed745eca335c5e0800000000000000
+      internalID: -1890047650937971100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_211
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 113
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0adce9011d033130800000000000000
+      internalID: 3545191698502834702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_212
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 109
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7e713fdfa8e03a0800000000000000
+      internalID: -6697262772543559729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_213
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 113
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa0ffb0a9abfe3d0800000000000000
+      internalID: -3175114041483916639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_214
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20b8174f923782c0800000000000000
+      internalID: -4429516048821604308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_215
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 104
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810d935e79c0bbd20800000000000000
+      internalID: 3295241398877016088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_216
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 112
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b626b1c6f2635b00800000000000000
+      internalID: 816104769435608758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_217
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 106
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5882b0f8bee877680800000000000000
+      internalID: -8757373808030308219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_218
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cfca327796f0d90800000000000000
+      internalID: -7129363724683641787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_219
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 104
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ea412ea94f403c0800000000000000
+      internalID: -4394118390351614369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_220
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db288bf0a154b9960800000000000000
+      internalID: 7609751973607801533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_221
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d35c7f33ffd23c0800000000000000
+      internalID: -4382566263696310930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_222
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5479be575cfebc0800000000000000
+      internalID: -3751562854321928786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_223
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1944c306a178e2360800000000000000
+      internalID: 7146798206037017745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_224
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2eeb4fa5858afe60800000000000000
+      internalID: 7996850897567870509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_225
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca12527039d321d0800000000000000
+      internalID: -3376616493498099001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_226
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 41
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2d4744a2e52c4d0800000000000000
+      internalID: -3115824456556817707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_227
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 41
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fe0d83feca069d0800000000000000
+      internalID: -2783034426264588480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_228
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 41
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89cb1842fd0294f0800000000000000
+      internalID: -823580447612352116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_229
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c564a251732359f0800000000000000
+      internalID: -481001765573728829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_230
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8933f31188a5bd0800000000000000
+      internalID: -2640648623843206940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_231
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc716724119fe330800000000000000
+      internalID: 3742369331114245368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_232
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c193bdc1c4257c2e0800000000000000
+      internalID: -2105623813917296356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_233
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242f9bf2ea2f24cd0800000000000000
+      internalID: -2575229206963555774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_234
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a351ee9e69bc46ec0800000000000000
+      internalID: -3574508355195103942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_235
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468d37297a0a4b170800000000000000
+      internalID: 8193350263670823012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_236
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf2300d0e36ce190800000000000000
+      internalID: -7931855026492592204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_237
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd07e3ceca700630800000000000000
+      internalID: 3891245106516659659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_238
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 5
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d592a0d397443dd0800000000000000
+      internalID: -2507300392352442924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_239
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 5
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6eaa846d1b46d40800000000000000
+      internalID: 5576777772491794175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_240
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 5
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5caf9ad14cbc84250800000000000000
+      internalID: 5929212952604965573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_241
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 5
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f66ce207646d5b0800000000000000
+      internalID: -5344006460193476798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_242
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 13
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798ecda5f5f3a3700800000000000000
+      internalID: 520798385693583511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_243
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 5
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a715972a2a1286a0800000000000000
+      internalID: -6448562948086098012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_244
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 13
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0cb08d2ed8ae5e0800000000000000
+      internalID: -1879533889046986555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_245
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 5
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701226fe37764ee80800000000000000
+      internalID: -8150275677998669561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Platinum_246
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 5
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049fe96820fb96690800000000000000
+      internalID: -7608340077896337088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UI_Platinum_0: -5433893795993907851
+      UI_Platinum_1: -6878508216971393283
+      UI_Platinum_10: 8697291588101158864
+      UI_Platinum_100: -1610264986108905906
+      UI_Platinum_101: 571828516313294507
+      UI_Platinum_102: 8825859874778434754
+      UI_Platinum_103: 3311208174111836465
+      UI_Platinum_104: 433528110336598406
+      UI_Platinum_105: 4914829232393959562
+      UI_Platinum_106: -8107419755901813903
+      UI_Platinum_107: -5643370442562881677
+      UI_Platinum_108: 2827569711474279281
+      UI_Platinum_109: 2099777149678198281
+      UI_Platinum_11: 8615764685254959024
+      UI_Platinum_110: -5107831029406511419
+      UI_Platinum_111: -6616458852622138985
+      UI_Platinum_112: 2728815983672053950
+      UI_Platinum_113: -5195215843888952967
+      UI_Platinum_114: 1285064314677253212
+      UI_Platinum_115: -1709511786502362896
+      UI_Platinum_116: 3587971977703661990
+      UI_Platinum_117: -2101972668890113566
+      UI_Platinum_118: -4170709779594709179
+      UI_Platinum_119: -5110459832106851107
+      UI_Platinum_12: -7138208404053663407
+      UI_Platinum_120: 3112107312797364745
+      UI_Platinum_121: -3338756756654367472
+      UI_Platinum_122: 4371220259158185579
+      UI_Platinum_123: 8061093082282696836
+      UI_Platinum_124: -9118379963934300271
+      UI_Platinum_125: -2676013221931861365
+      UI_Platinum_126: -740112788541633997
+      UI_Platinum_127: 1235778765127152396
+      UI_Platinum_128: -8659005968400735125
+      UI_Platinum_129: -7159471806854890923
+      UI_Platinum_13: -2459857903521445491
+      UI_Platinum_130: -2292584821091769460
+      UI_Platinum_131: 8881045826293846487
+      UI_Platinum_132: -2392856049963458761
+      UI_Platinum_133: -2959506438659727435
+      UI_Platinum_134: -8896369956486361056
+      UI_Platinum_135: 782231658850770868
+      UI_Platinum_136: 8093514204950660470
+      UI_Platinum_137: -6614541132934840951
+      UI_Platinum_138: -7231398692518022476
+      UI_Platinum_139: -7349462113830153625
+      UI_Platinum_14: 1002533499773531977
+      UI_Platinum_140: 959916150435943993
+      UI_Platinum_141: 3012911535455359978
+      UI_Platinum_142: 2209571456545000694
+      UI_Platinum_143: 8207478701692189486
+      UI_Platinum_144: -3705199695114132545
+      UI_Platinum_145: -6503962848204963469
+      UI_Platinum_146: -2910645901187862077
+      UI_Platinum_147: 8874964729367887142
+      UI_Platinum_148: 3840628700597766129
+      UI_Platinum_149: 2662754702074310777
+      UI_Platinum_15: 5179975254295903737
+      UI_Platinum_150: -6195576834650410372
+      UI_Platinum_151: -2352739513852967170
+      UI_Platinum_152: -625312412488198405
+      UI_Platinum_153: 3989940306197151392
+      UI_Platinum_154: -2457664352066802144
+      UI_Platinum_155: -7894498081633046207
+      UI_Platinum_156: 3315390298329253883
+      UI_Platinum_157: 4122204656103629713
+      UI_Platinum_158: -8400314373035769752
+      UI_Platinum_159: -1117665985794345868
+      UI_Platinum_16: 6364741750380641671
+      UI_Platinum_160: -7530257704203082130
+      UI_Platinum_161: -6155802170972340030
+      UI_Platinum_162: -2393269156901862445
+      UI_Platinum_163: 5071601891350207084
+      UI_Platinum_164: 4422193358127739538
+      UI_Platinum_165: -1593761997481509951
+      UI_Platinum_166: -1659174190242464914
+      UI_Platinum_167: 3808115158867135913
+      UI_Platinum_168: -7022964733438221870
+      UI_Platinum_169: 7652316989679706327
+      UI_Platinum_17: -1755711407583860220
+      UI_Platinum_170: 8925213265188641391
+      UI_Platinum_171: 5308429918635211218
+      UI_Platinum_172: 1203575666061097353
+      UI_Platinum_173: -6555055950280492880
+      UI_Platinum_174: -8542442565761624296
+      UI_Platinum_175: 3537890163206700295
+      UI_Platinum_176: -8825632519427880508
+      UI_Platinum_177: -2279748008271174692
+      UI_Platinum_178: 4608156487093422022
+      UI_Platinum_179: -1974998562773317321
+      UI_Platinum_18: -2856443559700167626
+      UI_Platinum_180: -3162128141503574574
+      UI_Platinum_181: -2569236284530075532
+      UI_Platinum_182: -5290334588129486913
+      UI_Platinum_183: -2650896443346382307
+      UI_Platinum_184: -3019727756887482389
+      UI_Platinum_185: 2302488380245307010
+      UI_Platinum_186: 670644775595150275
+      UI_Platinum_187: -8023125207445960763
+      UI_Platinum_188: -9042870773562968207
+      UI_Platinum_189: -7079670366269673029
+      UI_Platinum_19: 7426186037320582928
+      UI_Platinum_190: 5527609062364467218
+      UI_Platinum_191: -3442161579222251531
+      UI_Platinum_192: 5764130596436090203
+      UI_Platinum_193: 9026817183195892198
+      UI_Platinum_194: 1620855888595702378
+      UI_Platinum_195: -2233407104957256507
+      UI_Platinum_196: -4165725054550915357
+      UI_Platinum_197: 5784303395966057352
+      UI_Platinum_198: 4553406614911570751
+      UI_Platinum_199: 7713078539092811320
+      UI_Platinum_2: 6411314421420278235
+      UI_Platinum_20: -3535008004029523423
+      UI_Platinum_200: 6541188076821460045
+      UI_Platinum_201: -5680555529670758929
+      UI_Platinum_202: 9059856760718388586
+      UI_Platinum_203: 5688498818567640765
+      UI_Platinum_204: 6277222849040467674
+      UI_Platinum_205: 1471086569308260436
+      UI_Platinum_206: 5880512292537632644
+      UI_Platinum_207: -5466341708087053065
+      UI_Platinum_208: 4969810241886618733
+      UI_Platinum_209: -7119870415982587866
+      UI_Platinum_21: 6855737846700580687
+      UI_Platinum_210: -1890047650937971100
+      UI_Platinum_211: 3545191698502834702
+      UI_Platinum_212: -6697262772543559729
+      UI_Platinum_213: -3175114041483916639
+      UI_Platinum_214: -4429516048821604308
+      UI_Platinum_215: 3295241398877016088
+      UI_Platinum_216: 816104769435608758
+      UI_Platinum_217: -8757373808030308219
+      UI_Platinum_218: -7129363724683641787
+      UI_Platinum_219: -4394118390351614369
+      UI_Platinum_22: 899784780020794953
+      UI_Platinum_220: 7609751973607801533
+      UI_Platinum_221: -4382566263696310930
+      UI_Platinum_222: -3751562854321928786
+      UI_Platinum_223: 7146798206037017745
+      UI_Platinum_224: 7996850897567870509
+      UI_Platinum_225: -3376616493498099001
+      UI_Platinum_226: -3115824456556817707
+      UI_Platinum_227: -2783034426264588480
+      UI_Platinum_228: -823580447612352116
+      UI_Platinum_229: -481001765573728829
+      UI_Platinum_23: -6551289794141354869
+      UI_Platinum_230: -2640648623843206940
+      UI_Platinum_231: 3742369331114245368
+      UI_Platinum_232: -2105623813917296356
+      UI_Platinum_233: -2575229206963555774
+      UI_Platinum_234: -3574508355195103942
+      UI_Platinum_235: 8193350263670823012
+      UI_Platinum_236: -7931855026492592204
+      UI_Platinum_237: 3891245106516659659
+      UI_Platinum_238: -2507300392352442924
+      UI_Platinum_239: 5576777772491794175
+      UI_Platinum_24: -4351926507024122716
+      UI_Platinum_240: 5929212952604965573
+      UI_Platinum_241: -5344006460193476798
+      UI_Platinum_242: 520798385693583511
+      UI_Platinum_243: -6448562948086098012
+      UI_Platinum_244: -1879533889046986555
+      UI_Platinum_245: -8150275677998669561
+      UI_Platinum_246: -7608340077896337088
+      UI_Platinum_25: 4559835619027843536
+      UI_Platinum_26: 5324768545781522317
+      UI_Platinum_27: 7513222814109933592
+      UI_Platinum_28: -7157312482295025995
+      UI_Platinum_29: 4794572499988510067
+      UI_Platinum_3: -4434581955767110063
+      UI_Platinum_30: 6496591760039121321
+      UI_Platinum_31: -4934139177620161100
+      UI_Platinum_32: 1193830233730287312
+      UI_Platinum_33: -5304843043440811737
+      UI_Platinum_34: -4984762875560648225
+      UI_Platinum_35: -778985220050104382
+      UI_Platinum_36: 6520732761914309482
+      UI_Platinum_37: 4198750095824258568
+      UI_Platinum_38: 5291417963623944592
+      UI_Platinum_39: 3197434023879132796
+      UI_Platinum_4: 5204002853938924572
+      UI_Platinum_40: 298872070527016118
+      UI_Platinum_41: -5813148673045863954
+      UI_Platinum_42: -8897959158833925676
+      UI_Platinum_43: -2215237608238755907
+      UI_Platinum_44: 6534267372404024084
+      UI_Platinum_45: 707698713260915933
+      UI_Platinum_46: -7328172292555043871
+      UI_Platinum_47: 1448206722700732398
+      UI_Platinum_48: -8669656323625584243
+      UI_Platinum_49: 4962149752145522174
+      UI_Platinum_5: -5223182056144101249
+      UI_Platinum_50: -2265887297258343395
+      UI_Platinum_51: 2615724424681351897
+      UI_Platinum_52: -4039457301433083722
+      UI_Platinum_53: -3958363944651768888
+      UI_Platinum_54: 1989649886042769091
+      UI_Platinum_55: 2630607569660273461
+      UI_Platinum_56: -1061564169427929353
+      UI_Platinum_57: 8333481248632570973
+      UI_Platinum_58: -7680624306309785000
+      UI_Platinum_59: 6156524096018297893
+      UI_Platinum_6: -7722505822756439878
+      UI_Platinum_60: -8681251297470499023
+      UI_Platinum_61: 1687458753285749780
+      UI_Platinum_62: -1226873075859542452
+      UI_Platinum_63: -7177564333705075111
+      UI_Platinum_64: -1271848057677945827
+      UI_Platinum_65: 7765311188226616929
+      UI_Platinum_66: 1341541610579821648
+      UI_Platinum_67: 7944309117699995347
+      UI_Platinum_68: -889813439238023497
+      UI_Platinum_69: -5598777116967382961
+      UI_Platinum_7: 333953373342695506
+      UI_Platinum_70: 5232713138087161401
+      UI_Platinum_71: 433110819052983176
+      UI_Platinum_72: -4177433240265213602
+      UI_Platinum_73: 8203764053503524840
+      UI_Platinum_74: -4385827408357277573
+      UI_Platinum_75: 949334134953736116
+      UI_Platinum_76: -7345978450524501874
+      UI_Platinum_77: -8472347301627710264
+      UI_Platinum_78: 6502300169779745763
+      UI_Platinum_79: -2412814090098755006
+      UI_Platinum_8: 9126273446227192345
+      UI_Platinum_80: -3820654284557731413
+      UI_Platinum_81: 9163603566123705745
+      UI_Platinum_82: 6841187596691803309
+      UI_Platinum_83: -832993635009220205
+      UI_Platinum_84: -1895319652283327988
+      UI_Platinum_85: 1144184879510624677
+      UI_Platinum_86: 2748055283525338136
+      UI_Platinum_87: 5212911394505137086
+      UI_Platinum_88: 8813363445464412567
+      UI_Platinum_89: 7110104419177006744
+      UI_Platinum_9: -2924428766502646951
+      UI_Platinum_90: 3224638318482877180
+      UI_Platinum_91: 859970918826422662
+      UI_Platinum_92: 7858246292483884346
+      UI_Platinum_93: -7459614250146399256
+      UI_Platinum_94: -8071240941629542749
+      UI_Platinum_95: 3046044822974101687
+      UI_Platinum_96: -5100674888595277789
+      UI_Platinum_97: -106601780972750499
+      UI_Platinum_98: 7361008255377457261
+      UI_Platinum_99: 341546000117680932
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -38,7 +38,7 @@ Kural: **UI ve Audio, Gameplay'e referans veremez.** Gameplay de UI/Audio'yu bil
 | **Zaman** | `ITimeService`: timeScale sahibi tek yer. Hitstop, slow-mo, pause istekleri öncelikli yığın olarak birleşir (pause > hitstop > slow-mo). UI tween'leri unscaled. |
 | **Pool** | `PoolService` prefab başına `ObjectPool<PooledObject>`; `Prewarm` oda yüklenirken. Mermi, VFX, damage number, düşman, pickup hepsi havuzdan. Gameplay'de `Instantiate/Destroy` yasak (yalnızca Boot/oda yükleme). |
 | **RNG** | `RunRandom` (xorshift128+, serileştirilebilir durum). Alt akışlar: `Rooms`, `Loot`, `Boons`, `Combat` (biri diğerini kaydırmasın). `UnityEngine.Random` gameplay'de yasak. |
-| **Tween** | Varsayılan: DOTween (OpenUPM). Kurulum Faz 1'de; olmazsa `Core/Tweening` hafif iç kütüphane. Kural: UI tween'leri `SetUpdate(true)`. |
+| **Tween** | DOTween 1.2.825 (Asset Store, `Assets/Plugins/Demigiant`; `DOTween.Modules.asmdef` eklendi, Gameplay/UI/Editor referans verir). Kural: UI ve hitstop/pause'da akması gereken tween'ler `SetUpdate(true)`. `Core/Tweening` yalnızca `Easing` yardımcıları içerir. |
 | **Config** | Tüm sayılar SO: `PlayerConfig`, `FeelSettings`, `WeaponDefinition`, `EnemyDefinition`, `BoonDefinition`, `RoomDefinition`, `BiomeDefinition`, `LootTable`, `MetaUpgradeDefinition`, `AudioSettings`. Kodda magic number yok. |
 
 ## 3. Combat çekirdeği
@@ -119,12 +119,20 @@ Physics2D gravity = (0,0).
 
 | Parça | Faz | Uygulandı |
 |---|---|---|
-| Assembly'ler, EventBus, ServiceLocator, GSM, Pool, RNG, Time | 1 | ⬜ |
-| Input, Player, Sword, Dash, Combat çekirdeği, Feel | 1 | ⬜ |
-| Enemies + AI | 2 | ⬜ |
-| Rooms/Run + Bölge 1 | 3 | ⬜ |
-| Boons, Bow, Staff, Abilities | 4 | ⬜ |
-| Boss framework + Grumhal | 5 | ⬜ |
-| Meta + Hub | 6 | ⬜ |
-| Menüler + Save | 7 | ⬜ |
-| Audio pipeline | 8 | ⬜ |
+| Assembly'ler, EventBus, ServiceLocator, GSM, Pool, RNG, Time | 1 | ✅ (testli) |
+| Input, Player, Sword, Dash, Combat çekirdeği, Feel, HUD | 1 | ✅ kod + Test_Combat sahnesi; his testi bekliyor |
+| Enemies + AI | 2 | ✅ 6 tip, dalgalar, telegraph, attack token, status/stealth hook'ları |
+| Rooms/Run + Bölge 1 | 3 | ✅ 10 orman odası, seed'li graf, kapılar/ödül ikonları, geçişler, Run sahnesi |
+| Boons, Bow, Staff, Abilities | 4 | ✅ 24+6 boon, kart UI, yay/asa, 5 yetenek, element efektleri |
+| Boss framework + Grumhal | 5 | 🟨 yazılıyor |
+| Meta + Hub | 6 | 🟨 yazılıyor |
+| Menüler + Save | 7 | 🟨 yazılıyor |
+| Audio pipeline | 8 | ✅ ElevenLabs hattı, 125 ses (müzik hariç), AudioService, mixer, ambiyans |
+
+## 10. Uygulama notları (Faz 1)
+- Editor araçları: `Tools/Setup/Apply Project Settings`, `Tools/Art/{Reimport Pixel Art, Import Hero From ArtSource, Generate Placeholder Sprites, Port Legacy Placeholders}`, `Tools/Setup/{Build HUD Prefab, Build Test Combat Scene}`.
+- Pixel art import kuralı: `_Project/Art` altında adında `_sheet` olmayan her sprite Single mode (Unity 6 varsayılanı Multiple, animasyonda titreme yapar).
+- Core'daki easing enum'u `EaseType` (DOTween `Ease` ile çakışmasın).
+- Unity 6.5'te `GetInstanceID()` derleme hatası (CS0619): kimlik için `GetHashCode()` veya kendi id'n.
+- Editörde sahne değiştirmek (NewScene) yeni oluşturulan asset referanslarını geçersiz kılar: builder'larda önce sahne, sonra asset.
+- Odak dışı Editor'de Play Mode ilerlemez; MCP ile test için `EditorApplication.isPaused = true` + `EditorApplication.Step()`. Input System olayları odak dışında işlenmez; girdi testleri servis olaylarını doğrudan tetikler.

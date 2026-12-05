@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f34b7e29cfdd55a4e8a0c7a5ef3844c2, type: 3}
+  m_Name: BoonConfig_Default
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.BoonConfig
+  _catalog:
+  - {fileID: 11400000, guid: 97118ef0d62e6d54db4521cd3df9b5f4, type: 2}
+  - {fileID: 11400000, guid: be39c5e4ea6922848b7945ae5f4fa0a1, type: 2}
+  - {fileID: 11400000, guid: 6744b6dffb2441f44a5adc18ef9b5dc7, type: 2}
+  - {fileID: 11400000, guid: b512bf5b00c68f34abb1a71f371e937c, type: 2}
+  - {fileID: 11400000, guid: 81862dd73f5d040458ed8b01796e500a, type: 2}
+  - {fileID: 11400000, guid: e6fe803f169b88e44b1f9c912894ccaa, type: 2}
+  - {fileID: 11400000, guid: 4ef76f2ee6bb3eb4286375f9229dcb8d, type: 2}
+  - {fileID: 11400000, guid: dfbf4880829340a49b23eb538b716ac1, type: 2}
+  - {fileID: 11400000, guid: 16ead48cad47ab54ba5b059bf5ce6422, type: 2}
+  - {fileID: 11400000, guid: 611a08bfe34ed6a4ca50554a71553f1c, type: 2}
+  - {fileID: 11400000, guid: 0dc2ace640ce6514aa46e8917a030155, type: 2}
+  - {fileID: 11400000, guid: 6263972159f01ed40a1b8ef69b68250c, type: 2}
+  - {fileID: 11400000, guid: 236dce91fa831594989c212be5348215, type: 2}
+  - {fileID: 11400000, guid: 3bb4ddf2e4e8b0645b071c1821d729c4, type: 2}
+  - {fileID: 11400000, guid: d33cb031744e7ec4e84c8bcec7908e91, type: 2}
+  - {fileID: 11400000, guid: f930f0244ecdddd488026a424b20175f, type: 2}
+  - {fileID: 11400000, guid: 2aa71ffa472988b4c961d3a678291f61, type: 2}
+  - {fileID: 11400000, guid: 06199818652cf3f4c9030cfd0ea2c47b, type: 2}
+  - {fileID: 11400000, guid: 0539bf24c1bb7734284777b71e40a320, type: 2}
+  - {fileID: 11400000, guid: d782f9b06f4700d4f8b3d86eb240f2d1, type: 2}
+  - {fileID: 11400000, guid: c9b2744eb9b61b445880ab17af2665bd, type: 2}
+  - {fileID: 11400000, guid: 8b436e3277a03114f908b7f272e210a0, type: 2}
+  - {fileID: 11400000, guid: f7db2127c9b5b7e48b3b7e6eb7522704, type: 2}
+  - {fileID: 11400000, guid: 69df6c3f8c587974ba7cca3b1a2bc562, type: 2}
+  - {fileID: 11400000, guid: 140427b3236c4544ab012a5158ebf556, type: 2}
+  - {fileID: 11400000, guid: 90042429ec6b12c40b069915f29ed2e3, type: 2}
+  - {fileID: 11400000, guid: b5dac2eccbf48d244b0b050c0f404e5f, type: 2}
+  - {fileID: 11400000, guid: 5c79fed2f014e504d87b9701d7311fef, type: 2}
+  - {fileID: 11400000, guid: 51ad53cfd6db56943a3422bf9da593ae, type: 2}
+  - {fileID: 11400000, guid: b1649102d515c9a43a43c0e6f33ded8c, type: 2}
+  _offer:
+    _cardCount: 3
+    _biomeOdds:
+    - 0.7
+    - 0.25
+    - 0.05
+    - 0
+    - 0.55
+    - 0.32
+    - 0.11
+    - 0.02
+    - 0.4
+    - 0.36
+    - 0.18
+    - 0.06
+    - 0.3
+    - 0.38
+    - 0.22
+    - 0.1
+    _eliteOdds:
+    - 0
+    - 0.6
+    - 0.3
+    - 0.1
+    _luckShiftPerPoint: 0.04
+    _upgradeWeight: 1
+    _rarityMultipliers:
+    - 1
+    - 1.5
+    - 2
+    - 2.75
+  _rerollsPerRun: 1
+  _slowMotionScale: 0.1
+  _slowMotionSeconds: 0.25
+  _maxCooldownReduction: 0.4
+  _burnDps: 5
+  _burnDuration: 3
+  _chainRange: 4
+  _chainProfile:
+  - 0.6
+  - 0.4
+  - 0.25
+  _plasmaChainProfile:
+  - 0.8
+  - 0.55
+  - 0.35
+  - 0.35
+  _chainTargets: 3
+  _chainWetBonus: 0.25
+  _steamRadius: 1.8
+  _steamDamage: 40
+  _spreadRadius: 3
+  _frostRotSpreadStacks: 5
+  _frostRotFreezeExtra: 0.6
+  _plagueFlameMultiplier: 2
+  _staticDecayStacks: 2
+  _lonerCheckInterval: 0.25
+  _trailTickInterval: 0.5
+  _trailRadius: 0.8
+  _trailPoints: 4
+  _meteorSearchRadius: 10
+  _meteorRadius: 1.2
+  _lethalGuardInvulnerability: 2
+  _steamVfx: {fileID: 0}
+  _chainVfx: {fileID: 0}
+  _meteorVfx: {fileID: 0}
+  _trailVfx: {fileID: 0}

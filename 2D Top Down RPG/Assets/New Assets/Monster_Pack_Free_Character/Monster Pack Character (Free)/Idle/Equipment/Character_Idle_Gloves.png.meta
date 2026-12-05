@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 07d36e685b3dbd74fac2be4e304e761d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1599411018541800203
+    second: Character_Idle_Gloves_0
+  - first:
+      213: 6587129602040428787
+    second: Character_Idle_Gloves_1
+  - first:
+      213: -4876383874065507590
+    second: Character_Idle_Gloves_2
+  - first:
+      213: -5277064161673740628
+    second: Character_Idle_Gloves_3
+  - first:
+      213: -2586437233280908899
+    second: Character_Idle_Gloves_4
+  - first:
+      213: -758696820423909970
+    second: Character_Idle_Gloves_5
+  - first:
+      213: -5200189222033305190
+    second: Character_Idle_Gloves_6
+  - first:
+      213: -4680531715047824170
+    second: Character_Idle_Gloves_7
+  - first:
+      213: -8709040345192623849
+    second: Character_Idle_Gloves_8
+  - first:
+      213: -6671648806776467893
+    second: Character_Idle_Gloves_9
+  - first:
+      213: -8938789342684260500
+    second: Character_Idle_Gloves_10
+  - first:
+      213: -6718515821892421405
+    second: Character_Idle_Gloves_11
+  - first:
+      213: -417301522840969906
+    second: Character_Idle_Gloves_12
+  - first:
+      213: 4620884837085907600
+    second: Character_Idle_Gloves_13
+  - first:
+      213: 6274541082193757483
+    second: Character_Idle_Gloves_14
+  - first:
+      213: -5287501809236964129
+    second: Character_Idle_Gloves_15
+  - first:
+      213: -7342724265371567633
+    second: Character_Idle_Gloves_16
+  - first:
+      213: 8355325685737893840
+    second: Character_Idle_Gloves_17
+  - first:
+      213: -6683395834676978323
+    second: Character_Idle_Gloves_18
+  - first:
+      213: -372993433808608026
+    second: Character_Idle_Gloves_19
+  - first:
+      213: -1590871961002930195
+    second: Character_Idle_Gloves_20
+  - first:
+      213: 9060459243361103191
+    second: Character_Idle_Gloves_21
+  - first:
+      213: 8303939553570404043
+    second: Character_Idle_Gloves_22
+  - first:
+      213: 357328299443330778
+    second: Character_Idle_Gloves_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 439
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b970ae8df323610800000000000000
+      internalID: 1599411018541800203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_1
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 439
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f87413197f2a6b50800000000000000
+      internalID: 6587129602040428787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_2
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 439
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afad1e5e3ba935cb0800000000000000
+      internalID: -4876383874065507590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_3
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 439
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caefd72aa1a14c6b0800000000000000
+      internalID: -5277064161673740628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_4
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 439
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9182743a012b1cd0800000000000000
+      internalID: -2586437233280908899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_5
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 439
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead1a66f2419875f0800000000000000
+      internalID: -758696820423909970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_6
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 440
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91d3ef447735d7b0800000000000000
+      internalID: -5200189222033305190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_7
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 440
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4ef9424396b0fb0800000000000000
+      internalID: -4680531715047824170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_8
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 314
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7119f32d2f5432780800000000000000
+      internalID: -8709040345192623849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_9
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 314
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e0ee512ca8963a0800000000000000
+      internalID: -6671648806776467893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_10
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 315
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67d14bd37a03f380800000000000000
+      internalID: -8938789342684260500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_11
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 315
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8b24ac47903c2a0800000000000000
+      internalID: -6718515821892421405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_12
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 186
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d95d6d972753af0800000000000000
+      internalID: -417301522840969906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_13
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 186
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a8e7ed64ea02040800000000000000
+      internalID: 4620884837085907600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_14
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 187
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2501ccced5a31750800000000000000
+      internalID: 6274541082193757483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_15
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 187
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc023f6e150f96b0800000000000000
+      internalID: -5287501809236964129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_16
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9f2ee1f27691a90800000000000000
+      internalID: -7342724265371567633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_17
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 55
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfaa19517414f370800000000000000
+      internalID: 8355325685737893840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_18
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6dd0c406eecf33a0800000000000000
+      internalID: -6683395834676978323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_19
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 55
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4e84ab27cd2daf0800000000000000
+      internalID: -372993433808608026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_20
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def8a4951661ce9e0800000000000000
+      internalID: -1590871961002930195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_21
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 55
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d617e6da73dbd70800000000000000
+      internalID: 9060459243361103191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_22
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 56
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc631ee17058d3370800000000000000
+      internalID: 8303939553570404043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Character_Idle_Gloves_23
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 56
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade9384f13c75f400800000000000000
+      internalID: 357328299443330778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Character_Idle_Gloves_0: 1599411018541800203
+      Character_Idle_Gloves_1: 6587129602040428787
+      Character_Idle_Gloves_10: -8938789342684260500
+      Character_Idle_Gloves_11: -6718515821892421405
+      Character_Idle_Gloves_12: -417301522840969906
+      Character_Idle_Gloves_13: 4620884837085907600
+      Character_Idle_Gloves_14: 6274541082193757483
+      Character_Idle_Gloves_15: -5287501809236964129
+      Character_Idle_Gloves_16: -7342724265371567633
+      Character_Idle_Gloves_17: 8355325685737893840
+      Character_Idle_Gloves_18: -6683395834676978323
+      Character_Idle_Gloves_19: -372993433808608026
+      Character_Idle_Gloves_2: -4876383874065507590
+      Character_Idle_Gloves_20: -1590871961002930195
+      Character_Idle_Gloves_21: 9060459243361103191
+      Character_Idle_Gloves_22: 8303939553570404043
+      Character_Idle_Gloves_23: 357328299443330778
+      Character_Idle_Gloves_3: -5277064161673740628
+      Character_Idle_Gloves_4: -2586437233280908899
+      Character_Idle_Gloves_5: -758696820423909970
+      Character_Idle_Gloves_6: -5200189222033305190
+      Character_Idle_Gloves_7: -4680531715047824170
+      Character_Idle_Gloves_8: -8709040345192623849
+      Character_Idle_Gloves_9: -6671648806776467893
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

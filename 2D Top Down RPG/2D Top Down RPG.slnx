@@ -1,5 +1,14 @@
 ﻿<Solution>
+  <Project Path="EmberWick.UI.csproj" />
+  <Project Path="EmberWick.Gameplay.csproj" />
+  <Project Path="EmberWick.Editor.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
   <Project Path="EmberWick.Core.csproj" />
+  <Project Path="EmberWick.Tests.Composition.csproj" />
+  <Project Path="EmberWick.Tests.EditMode.csproj" />
+  <Project Path="DOTween.Modules.csproj" />
+  <Project Path="EmberWick.Tests.EditorTools.csproj" />
+  <Project Path="EmberWick.Audio.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="EmberWick.Composition.csproj" />
 </Solution>

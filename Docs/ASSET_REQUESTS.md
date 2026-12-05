@@ -190,6 +190,8 @@ Merkez pivot. Tümü `vfx_workbench` (ücretsiz, AI çizer) ile; tuval renkleri 
 
 ### 3.4 Düşmanlar — Bölge 1 (Çürükorman)
 
+> **Üretim durumu (2026-12-04):** `moss_slime` → PixelLab obje `a8c9f8b6-4f0b-47c4-9cec-890ba0b8ccd4` (create_map_object 40×40, 1 üretim) + v3 4 karelik idle / move / attack / death (4 üretim). Ham: `ArtSource/PixelLab/moss_slime/`. Görünüm iyi, ancak v3 obje animasyonlarında hareket çok az (attack/death kareleri birbirine yakın) → oyunda squash/stretch, lunge hızı ve ölüm VFX'i kodla eklenir; ileride `animate_object` pixminimax 8 kare ile yeniden denenebilir. **Not:** non-humanoid düşmanlar için `create_character v3` değil `create_map_object` + `animate_object` kullanılmalı (v3 karakter her zaman insansı çizer).
+
 Tek yön **east** (west = flip). Tuval M=40 (L=64 tank). Palet: düşük doygun yeşil/kahve/çürük sarı. Outline: siyah.
 **Animasyon kuralı:** `telegraph` (okunur uyarı) saldırının ilk kareleridir; ek olarak oyunda `fx_attack_telegraph` zemin işareti + renk flaşı kodla çalışır.
 **Standart set (özel olmayanlarda):** idle 4 @ 6 · move 6 @ 10 · telegraph 4 @ 10 · attack 5 @ 14 · hurt 3 @ 12 · death 8 @ 12.
@@ -205,6 +207,21 @@ Tek yön **east** (west = flip). Tuval M=40 (L=64 tank). Palet: düşük doygun 
 | `sprout_minion_{idle,move,attack,hurt,death}_e_NN.png` — Çağırıcı minyonu | Art/Enemies/Forest/SproutMinion | 24×24 | bottom-center | idle 4 @ 6 · move 4 @ 12 · attack 3 @ 12 · hurt 2 @ 12 · death 5 @ 14 | standart karakter (1) + 4 anim · 6 (düşük çözünürlük şablon) | A tiny angry sprout creature with two leaf ears and a bulb body, bright sickly green with brown roots as feet, sharp little teeth. STYLE | ⬜ |
 | `elite_marker_NN.png` — Elit halka/bayrak | Art/VFX/Enemy | 48×48 | merkez | 6 @ 10 (döngü) | vfx_workbench · 0 | A pulsing ground ring and small floating crown mark for elite enemies, gold-dark red. pixel art, top-down | ⬜ |
 | `shield_overlay_NN.png`, `reflect_overlay_NN.png` — Elit modifier'ları | Art/VFX/Enemy | 48×48 | merkez | 6 @ 10 | vfx_workbench · 0 | A translucent bubble shield (armored) / mirror-shard shimmer (reflect), thin outline of light. pixel art | ⬜ |
+
+**Kaynak eşlemesi (2026-12-04, hazır paketler; PixelLab harcaması yok):** kadro `Assets/New Assets/` içinden `Tools/Art/Import Enemy Art` ile `Art/Enemies/<Pascal>/Frames/<id>_<anim>_<dir>_NN.png` karelerine bölünür (karakter başına TEK ortak kırpma kutusu, +2 px pay, ayaklar alt kenarda, yatayda hücre merkezine simetrik; PPU 16, Point, bottom-center). Yönler: 4 yönlü paketlerde s/e/n (west = east flip), tek yönlülerde yalnız e. Controller state'leri `<anim>_<dir>`; `stun` yalnızca golemde.
+
+| Kimlik | Kaynak (New Assets altında) | Yön | Anim eşlemesi |
+|---|---|---|---|
+| `black_wolf` | Enemy_Single_Winter_Canines/Canines/Canine_Black_* (48×32; kaynak SOLA bakar → içe aktarırken aynalanır) | e | idle=Idle · move=Run · attack=Attack · hurt=Hit · death=Death · telegraph=attack ilk 2 kare |
+| `bone_thrower` | Monster_Pack_40 Witch Doctor (128 hücre) yeşil/koyu HSV tonlu varyant (İskelet'in Attack/Skill sheet'i yok) | s/e/n | idle=Idle · move=Move · attack=Skill · hurt=idle[0] · death=sentetik (yassılma+solma) |
+| `stone_golem` | Enemy_Galore_I/Golem Armored (64 hücre) + No Armor ölüm | e | idle=Armor_Idle · move=Armor_Run · attack=Armor_AttackA · hurt=Armor_Hit(4) · **stun=Armor_ArmorBreak** · death=DeathA+DeathB (zırhsız) |
+| `flame_skull` | Enemy_Galore_I/Skull Bones_SingleSkull_* | e | idle=Idle · move=Fly · telegraph=Hit · attack=Death ilk 4 kare (patlama) · hurt=Hit · death=Death |
+| `witch_doctor` | Monster_Pack_40 Witch Doctor | s/e/n | idle=Idle · move=Move · attack=Skill (çağırma) · hurt=idle[0] · death=sentetik |
+| `rat` | Enemy_Galore_I/Rat | e | idle=Idle · move=Run · attack=Attack · hurt=Hit · death=Death |
+| `boar` | Monster_Pack_21 Updated Boar (128 hücre) | s/e/n | idle=Idle · move=Move · attack=Attack (kare 1 = sarı hücum oku) · hurt=idle[0] · death=sentetik |
+| `grumhal` (geçici boss) | Golem Armored 2× (integer nearest) + yosun yeşili/kabuk kahvesi HSV tonu → `Art/Bosses/Grumhal/Frames` | e | idle/attack/hurt/death/telegraph; PixelLab boss gelince aynı dosya adlarıyla değişir |
+
+Lisans: paketlerde lisans dosyası yok; yayın öncesi itch/Patreon sayfalarından teyit (MANUAL_STEPS).
 
 ### 3.5 Düşmanlar — Bölge 2 ve 3 (taslak; Faz 9)
 
@@ -416,3 +433,6 @@ Durum: tümü ⬜. Maliyet toplamı ≈ 6–8.
 | Import | `AssetPostprocessor` PPU 16 / Point / No compression / mipmap kapalı / pivot (dosya adı eşlemesinden) uygular; elle ayar yok |
 | Eski sprite | Mevcut Slime/Mushroom/kılıç vb. 🟨 olarak kalır, yeni asset gelince `_Legacy` klasörüne arşivlenir veya silinir |
 | Doğrulama | Placeholder'lı sahne Play Mode'da boyut/pivot açısından sorunsuz çalışmalı; gerçek sprite geldiğinde ek kod değişikliği gerekmemeli |
+
+## Grumhal (2026-12-05)
+PixelLab obje `86d10d37-d76e-49f5-9a94-c13656212478` (create_map_object 128×128, 1 üretim) + v3 4 karelik idle / attack (ezme) / roar (→ telegraph) / death (4 üretim). Ham: `ArtSource/PixelLab/grumhal/`. `Tools/Setup/Build Grumhal Boss` bu kareleri otomatik kullanır (yoksa geçici Golem'e düşer). Ölüm animasyonu zayıf olduğu için sonuna kodla çökme + solma kareleri eklenir.

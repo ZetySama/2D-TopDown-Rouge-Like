@@ -1,0 +1,1677 @@
+fileFormatVersion: 2
+guid: 00c3ad96cbad97048b747ac4209be0c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7683582790623722707
+    second: Tiles_Summer_0
+  - first:
+      213: -7224325154695508050
+    second: Tiles_Summer_1
+  - first:
+      213: -1966718347423257790
+    second: Tiles_Summer_2
+  - first:
+      213: 6255296077541233167
+    second: Tiles_Summer_3
+  - first:
+      213: 5740991362029494312
+    second: Tiles_Summer_4
+  - first:
+      213: 6250220278259001766
+    second: Tiles_Summer_5
+  - first:
+      213: 1244522185273854594
+    second: Tiles_Summer_6
+  - first:
+      213: -291635597028861103
+    second: Tiles_Summer_7
+  - first:
+      213: 5528792632501531245
+    second: Tiles_Summer_8
+  - first:
+      213: -4160812539373235860
+    second: Tiles_Summer_9
+  - first:
+      213: -4253692760006819492
+    second: Tiles_Summer_10
+  - first:
+      213: -2000061624173864190
+    second: Tiles_Summer_11
+  - first:
+      213: 2201900661577362363
+    second: Tiles_Summer_12
+  - first:
+      213: 2029563395033388579
+    second: Tiles_Summer_13
+  - first:
+      213: -4869416891445327505
+    second: Tiles_Summer_14
+  - first:
+      213: -215890998605292129
+    second: Tiles_Summer_15
+  - first:
+      213: -1938954774235363912
+    second: Tiles_Summer_16
+  - first:
+      213: 37109692225011340
+    second: Tiles_Summer_17
+  - first:
+      213: 4709861543209876858
+    second: Tiles_Summer_18
+  - first:
+      213: -2760509876910428156
+    second: Tiles_Summer_19
+  - first:
+      213: -5267231229206751122
+    second: Tiles_Summer_20
+  - first:
+      213: -4831652893037074741
+    second: Tiles_Summer_21
+  - first:
+      213: -7313491573069522471
+    second: Tiles_Summer_22
+  - first:
+      213: 193016588920822141
+    second: Tiles_Summer_23
+  - first:
+      213: -3764199570792202525
+    second: Tiles_Summer_24
+  - first:
+      213: 2059242449322386357
+    second: Tiles_Summer_25
+  - first:
+      213: 6011250836828844129
+    second: Tiles_Summer_26
+  - first:
+      213: -2385230406166834929
+    second: Tiles_Summer_27
+  - first:
+      213: 5133755606273086029
+    second: Tiles_Summer_28
+  - first:
+      213: -2180921488850766
+    second: Tiles_Summer_29
+  - first:
+      213: -4649402327352276539
+    second: Tiles_Summer_30
+  - first:
+      213: 5228525452742043686
+    second: Tiles_Summer_31
+  - first:
+      213: -1364931893468348806
+    second: Tiles_Summer_32
+  - first:
+      213: -4079034855746313706
+    second: Tiles_Summer_33
+  - first:
+      213: -4301151212305029969
+    second: Tiles_Summer_34
+  - first:
+      213: 1338609206696674558
+    second: Tiles_Summer_35
+  - first:
+      213: -2495597349285491132
+    second: Tiles_Summer_36
+  - first:
+      213: -6633693518236510858
+    second: Tiles_Summer_37
+  - first:
+      213: 1310555625279703432
+    second: Tiles_Summer_38
+  - first:
+      213: -3788762207814931902
+    second: Tiles_Summer_39
+  - first:
+      213: -1305816554672163234
+    second: Tiles_Summer_40
+  - first:
+      213: 2372886394664023294
+    second: Tiles_Summer_41
+  - first:
+      213: 6686425164762352836
+    second: Tiles_Summer_42
+  - first:
+      213: -6668475702042005987
+    second: Tiles_Summer_43
+  - first:
+      213: -3884501116408494104
+    second: Tiles_Summer_44
+  - first:
+      213: 7253712711525995588
+    second: Tiles_Summer_45
+  - first:
+      213: -5948375998719986663
+    second: Tiles_Summer_46
+  - first:
+      213: -7229207279267878724
+    second: Tiles_Summer_47
+  - first:
+      213: -3886478865015155216
+    second: Tiles_Summer_48
+  - first:
+      213: 2501468386538203856
+    second: Tiles_Summer_49
+  - first:
+      213: -1919678966056189466
+    second: Tiles_Summer_50
+  - first:
+      213: 1775796368241248087
+    second: Tiles_Summer_51
+  - first:
+      213: 5143917063130061223
+    second: Tiles_Summer_52
+  - first:
+      213: -60250746391796694
+    second: Tiles_Summer_53
+  - first:
+      213: -8607027805258012035
+    second: Tiles_Summer_54
+  - first:
+      213: 1892186052246954166
+    second: Tiles_Summer_55
+  - first:
+      213: -7754641258433161269
+    second: Tiles_Summer_56
+  - first:
+      213: 1991124645571011416
+    second: Tiles_Summer_57
+  - first:
+      213: 878745829774162539
+    second: Tiles_Summer_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tiles_Summer_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 480
+        width: 42
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc7e65b6d191aa60800000000000000
+      internalID: 7683582790623722707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 480
+        width: 42
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf84744c8a0ebb90800000000000000
+      internalID: -7224325154695508050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_2
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 415
+        width: 14
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24be7984510d4b4e0800000000000000
+      internalID: -1966718347423257790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_3
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 431
+        width: 42
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f025dbaf3a64fc650800000000000000
+      internalID: 6255296077541233167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_4
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 431
+        width: 45
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820aa580a391caf40800000000000000
+      internalID: 5740991362029494312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_5
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 431
+        width: 46
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9229d5a3e3db650800000000000000
+      internalID: 6250220278259001766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_6
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 431
+        width: 43
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a4750755e654110800000000000000
+      internalID: 1244522185273854594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_7
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 463
+        width: 82
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b5c3b38f6e3fbf0800000000000000
+      internalID: -291635597028861103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 448
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62fc014b973abc40800000000000000
+      internalID: 5528792632501531245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_9
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 448
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61daa55a03d146c0800000000000000
+      internalID: -4160812539373235860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 423
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c518428c8f8d7f4c0800000000000000
+      internalID: -4253692760006819492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_11
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 334
+        width: 112
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bd932bc8a5e34e0800000000000000
+      internalID: -2000061624173864190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_12
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 327
+        width: 112
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb240c4cf8be8e10800000000000000
+      internalID: 2201900661577362363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_13
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 422
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326d91a97257a2c10800000000000000
+      internalID: 2029563395033388579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_14
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 351
+        width: 45
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f694d12f22b5c6cb0800000000000000
+      internalID: -4869416891445327505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_15
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 351
+        width: 45
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d5de5d740010df0800000000000000
+      internalID: -215890998605292129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_16
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 351
+        width: 46
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b54726e7e27715e0800000000000000
+      internalID: -1938954774235363912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_17
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 351
+        width: 45
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ebbc68117d38000800000000000000
+      internalID: 37109692225011340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_18
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 383
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d3c40ae1acc5140800000000000000
+      internalID: 4709861543209876858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_19
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 319
+        width: 57
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400fbcb84e2b0b9d0800000000000000
+      internalID: -2760509876910428156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_20
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 265
+        width: 14
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e689941aa1907e6b0800000000000000
+      internalID: -5267231229206751122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_21
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 265
+        width: 6
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc669800b4582fcb0800000000000000
+      internalID: -4831652893037074741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_22
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 238
+        width: 24
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9d06fa922418a90800000000000000
+      internalID: -7313491573069522471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_23
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 281
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d791262a09bbda200800000000000000
+      internalID: 193016588920822141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_24
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 289
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eeb0471f60e2cbc0800000000000000
+      internalID: -3764199570792202525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_25
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 267
+        width: 43
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3244ae816e39c10800000000000000
+      internalID: 2059242449322386357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_26
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 271
+        width: 42
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160f3f089c04c6350800000000000000
+      internalID: 6011250836828844129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_27
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 271
+        width: 42
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0117f44595f5eed0800000000000000
+      internalID: -2385230406166834929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_28
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 271
+        width: 42
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42d39b2683ce3740800000000000000
+      internalID: 5133755606273086029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_29
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 294
+        width: 111
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0cf55a67048fff0800000000000000
+      internalID: -2180921488850766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_30
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 295
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c90b4487310a7fb0800000000000000
+      internalID: -4649402327352276539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_31
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 281
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62827c582347f8840800000000000000
+      internalID: 5228525452742043686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_32
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 223
+        width: 50
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7eb733bca9ce0de0800000000000000
+      internalID: -1364931893468348806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_33
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 223
+        width: 50
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612edcc096b5467c0800000000000000
+      internalID: -4079034855746313706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_34
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 273
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa46159c2cd3f44c0800000000000000
+      internalID: -4301151212305029969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_35
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 273
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef409323bf1b39210800000000000000
+      internalID: 1338609206696674558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_36
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 223
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e8e6dde6bdd5dd0800000000000000
+      internalID: -2495597349285491132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_37
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 223
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67593b854e260f3a0800000000000000
+      internalID: -6633693518236510858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_38
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 265
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889cf27c567003210800000000000000
+      internalID: 1310555625279703432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_39
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 249
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a24c088dc9b6bc0800000000000000
+      internalID: -3788762207814931902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_40
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 191
+        width: 45
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56f0f413cec0ede0800000000000000
+      internalID: -1305816554672163234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_41
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 191
+        width: 42
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef47e469a9f2ee020800000000000000
+      internalID: 2372886394664023294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_42
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 191
+        width: 45
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc84ead244facc50800000000000000
+      internalID: 6686425164762352836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_43
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 191
+        width: 42
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e667a1ea0d473a0800000000000000
+      internalID: -6668475702042005987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_44
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 98
+        width: 75
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e70ddac0da771ac0800000000000000
+      internalID: -3884501116408494104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_45
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 127
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4441e31874d5aa460800000000000000
+      internalID: 7253712711525995588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_46
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 127
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914f5d58b8f137da0800000000000000
+      internalID: -5948375998719986663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_47
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 127
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8e19f0842bcab90800000000000000
+      internalID: -7229207279267878724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_48
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 143
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f555bf4014701ac0800000000000000
+      internalID: -3886478865015155216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_49
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 175
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0daaa748e3007b220800000000000000
+      internalID: 2501468386538203856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_50
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 127
+        width: 64
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e18e69b62eeb55e0800000000000000
+      internalID: -1919678966056189466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_51
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 63
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757c27a6365e4a810800000000000000
+      internalID: 1775796368241248087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_52
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 63
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a910f5b05dd26740800000000000000
+      internalID: 5143917063130061223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_53
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 63
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a246ddfe342f92ff0800000000000000
+      internalID: -60250746391796694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_54
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 63
+        width: 125
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7aafa720d1bd8880800000000000000
+      internalID: -8607027805258012035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_55
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 95
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0e0257035624a10800000000000000
+      internalID: 1892186052246954166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_56
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 95
+        width: 70
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7d08e7cdaf16490800000000000000
+      internalID: -7754641258433161269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_57
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 63
+        width: 106
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85329c2d055e1ab10800000000000000
+      internalID: 1991124645571011416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles_Summer_58
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 0
+        width: 228
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a7b872daee13c00800000000000000
+      internalID: 878745829774162539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tiles_Summer_0: 7683582790623722707
+      Tiles_Summer_1: -7224325154695508050
+      Tiles_Summer_10: -4253692760006819492
+      Tiles_Summer_11: -2000061624173864190
+      Tiles_Summer_12: 2201900661577362363
+      Tiles_Summer_13: 2029563395033388579
+      Tiles_Summer_14: -4869416891445327505
+      Tiles_Summer_15: -215890998605292129
+      Tiles_Summer_16: -1938954774235363912
+      Tiles_Summer_17: 37109692225011340
+      Tiles_Summer_18: 4709861543209876858
+      Tiles_Summer_19: -2760509876910428156
+      Tiles_Summer_2: -1966718347423257790
+      Tiles_Summer_20: -5267231229206751122
+      Tiles_Summer_21: -4831652893037074741
+      Tiles_Summer_22: -7313491573069522471
+      Tiles_Summer_23: 193016588920822141
+      Tiles_Summer_24: -3764199570792202525
+      Tiles_Summer_25: 2059242449322386357
+      Tiles_Summer_26: 6011250836828844129
+      Tiles_Summer_27: -2385230406166834929
+      Tiles_Summer_28: 5133755606273086029
+      Tiles_Summer_29: -2180921488850766
+      Tiles_Summer_3: 6255296077541233167
+      Tiles_Summer_30: -4649402327352276539
+      Tiles_Summer_31: 5228525452742043686
+      Tiles_Summer_32: -1364931893468348806
+      Tiles_Summer_33: -4079034855746313706
+      Tiles_Summer_34: -4301151212305029969
+      Tiles_Summer_35: 1338609206696674558
+      Tiles_Summer_36: -2495597349285491132
+      Tiles_Summer_37: -6633693518236510858
+      Tiles_Summer_38: 1310555625279703432
+      Tiles_Summer_39: -3788762207814931902
+      Tiles_Summer_4: 5740991362029494312
+      Tiles_Summer_40: -1305816554672163234
+      Tiles_Summer_41: 2372886394664023294
+      Tiles_Summer_42: 6686425164762352836
+      Tiles_Summer_43: -6668475702042005987
+      Tiles_Summer_44: -3884501116408494104
+      Tiles_Summer_45: 7253712711525995588
+      Tiles_Summer_46: -5948375998719986663
+      Tiles_Summer_47: -7229207279267878724
+      Tiles_Summer_48: -3886478865015155216
+      Tiles_Summer_49: 2501468386538203856
+      Tiles_Summer_5: 6250220278259001766
+      Tiles_Summer_50: -1919678966056189466
+      Tiles_Summer_51: 1775796368241248087
+      Tiles_Summer_52: 5143917063130061223
+      Tiles_Summer_53: -60250746391796694
+      Tiles_Summer_54: -8607027805258012035
+      Tiles_Summer_55: 1892186052246954166
+      Tiles_Summer_56: -7754641258433161269
+      Tiles_Summer_57: 1991124645571011416
+      Tiles_Summer_58: 878745829774162539
+      Tiles_Summer_6: 1244522185273854594
+      Tiles_Summer_7: -291635597028861103
+      Tiles_Summer_8: 5528792632501531245
+      Tiles_Summer_9: -4160812539373235860
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

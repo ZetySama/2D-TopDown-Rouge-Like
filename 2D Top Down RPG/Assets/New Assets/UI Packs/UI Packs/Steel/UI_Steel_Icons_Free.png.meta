@@ -1,0 +1,5863 @@
+fileFormatVersion: 2
+guid: a3ce0c5ed2e229f488f13dcb28e15f8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6462176020299413569
+    second: UI_Steel_Icons_Free_0
+  - first:
+      213: -7079179842321748299
+    second: UI_Steel_Icons_Free_1
+  - first:
+      213: 2526826258535004373
+    second: UI_Steel_Icons_Free_2
+  - first:
+      213: -4080047895214361374
+    second: UI_Steel_Icons_Free_3
+  - first:
+      213: -663783374765203312
+    second: UI_Steel_Icons_Free_4
+  - first:
+      213: -1290073736065144258
+    second: UI_Steel_Icons_Free_5
+  - first:
+      213: 1870998216911076091
+    second: UI_Steel_Icons_Free_6
+  - first:
+      213: 5875317270231428644
+    second: UI_Steel_Icons_Free_7
+  - first:
+      213: 6346610051057375968
+    second: UI_Steel_Icons_Free_8
+  - first:
+      213: -5976747232537803281
+    second: UI_Steel_Icons_Free_9
+  - first:
+      213: 3970726934151461717
+    second: UI_Steel_Icons_Free_10
+  - first:
+      213: -4363746319936703000
+    second: UI_Steel_Icons_Free_11
+  - first:
+      213: -6833254751456660327
+    second: UI_Steel_Icons_Free_12
+  - first:
+      213: 3266254611041389745
+    second: UI_Steel_Icons_Free_13
+  - first:
+      213: 2913496446941452353
+    second: UI_Steel_Icons_Free_14
+  - first:
+      213: -366268747859109826
+    second: UI_Steel_Icons_Free_15
+  - first:
+      213: 2697888895076223418
+    second: UI_Steel_Icons_Free_16
+  - first:
+      213: 4715544284785266921
+    second: UI_Steel_Icons_Free_17
+  - first:
+      213: 4947590580394777706
+    second: UI_Steel_Icons_Free_18
+  - first:
+      213: 869771378968502268
+    second: UI_Steel_Icons_Free_19
+  - first:
+      213: -3762375918129227526
+    second: UI_Steel_Icons_Free_20
+  - first:
+      213: -5469806825508267364
+    second: UI_Steel_Icons_Free_21
+  - first:
+      213: 5876673322885501771
+    second: UI_Steel_Icons_Free_22
+  - first:
+      213: -5597763633205484263
+    second: UI_Steel_Icons_Free_23
+  - first:
+      213: -7265172006602971784
+    second: UI_Steel_Icons_Free_24
+  - first:
+      213: -950897939994651996
+    second: UI_Steel_Icons_Free_25
+  - first:
+      213: 8777320959532155111
+    second: UI_Steel_Icons_Free_26
+  - first:
+      213: 3033038929393147014
+    second: UI_Steel_Icons_Free_27
+  - first:
+      213: -325965121533774713
+    second: UI_Steel_Icons_Free_28
+  - first:
+      213: 5847408447595204617
+    second: UI_Steel_Icons_Free_29
+  - first:
+      213: -2818505346373499741
+    second: UI_Steel_Icons_Free_30
+  - first:
+      213: 22863765826193590
+    second: UI_Steel_Icons_Free_31
+  - first:
+      213: -6929557499153928938
+    second: UI_Steel_Icons_Free_32
+  - first:
+      213: -878395606198536576
+    second: UI_Steel_Icons_Free_33
+  - first:
+      213: 6005002992730549100
+    second: UI_Steel_Icons_Free_34
+  - first:
+      213: 3980105320569235847
+    second: UI_Steel_Icons_Free_35
+  - first:
+      213: 7828415287278664890
+    second: UI_Steel_Icons_Free_36
+  - first:
+      213: -7199438931518964115
+    second: UI_Steel_Icons_Free_37
+  - first:
+      213: 2207143995578432051
+    second: UI_Steel_Icons_Free_38
+  - first:
+      213: 7264873746304870176
+    second: UI_Steel_Icons_Free_39
+  - first:
+      213: -7526242521235455540
+    second: UI_Steel_Icons_Free_40
+  - first:
+      213: -534737921893542114
+    second: UI_Steel_Icons_Free_41
+  - first:
+      213: 4291927813303964343
+    second: UI_Steel_Icons_Free_42
+  - first:
+      213: -5657375190230881621
+    second: UI_Steel_Icons_Free_43
+  - first:
+      213: 1100123691516790938
+    second: UI_Steel_Icons_Free_44
+  - first:
+      213: 5840706126801400285
+    second: UI_Steel_Icons_Free_45
+  - first:
+      213: -4258007245312059846
+    second: UI_Steel_Icons_Free_46
+  - first:
+      213: -3726833555610301942
+    second: UI_Steel_Icons_Free_47
+  - first:
+      213: 4007673544145111816
+    second: UI_Steel_Icons_Free_48
+  - first:
+      213: 4615265874647734724
+    second: UI_Steel_Icons_Free_49
+  - first:
+      213: -3886219499231806957
+    second: UI_Steel_Icons_Free_50
+  - first:
+      213: -8015934519706915136
+    second: UI_Steel_Icons_Free_51
+  - first:
+      213: 8465003474382012743
+    second: UI_Steel_Icons_Free_52
+  - first:
+      213: -3734906136094497721
+    second: UI_Steel_Icons_Free_53
+  - first:
+      213: 9084572254296731746
+    second: UI_Steel_Icons_Free_54
+  - first:
+      213: 2249852367634176656
+    second: UI_Steel_Icons_Free_55
+  - first:
+      213: 3731201329179150043
+    second: UI_Steel_Icons_Free_56
+  - first:
+      213: -3647136410672199348
+    second: UI_Steel_Icons_Free_57
+  - first:
+      213: 2501694997968888602
+    second: UI_Steel_Icons_Free_58
+  - first:
+      213: 1145423858471877548
+    second: UI_Steel_Icons_Free_59
+  - first:
+      213: 8575121260945111552
+    second: UI_Steel_Icons_Free_60
+  - first:
+      213: -8528551434582650166
+    second: UI_Steel_Icons_Free_61
+  - first:
+      213: 8028219894884331194
+    second: UI_Steel_Icons_Free_62
+  - first:
+      213: 334131886455094215
+    second: UI_Steel_Icons_Free_63
+  - first:
+      213: 3818322614753031935
+    second: UI_Steel_Icons_Free_64
+  - first:
+      213: 4149706425474028947
+    second: UI_Steel_Icons_Free_65
+  - first:
+      213: -6062817949071018266
+    second: UI_Steel_Icons_Free_66
+  - first:
+      213: 9208678865582103643
+    second: UI_Steel_Icons_Free_67
+  - first:
+      213: 981113356668780608
+    second: UI_Steel_Icons_Free_68
+  - first:
+      213: 4507898019194325067
+    second: UI_Steel_Icons_Free_69
+  - first:
+      213: 936117465996176932
+    second: UI_Steel_Icons_Free_70
+  - first:
+      213: 1490284981184871152
+    second: UI_Steel_Icons_Free_71
+  - first:
+      213: 6226994381400542969
+    second: UI_Steel_Icons_Free_72
+  - first:
+      213: 6054684800941383923
+    second: UI_Steel_Icons_Free_73
+  - first:
+      213: 8988831113298507493
+    second: UI_Steel_Icons_Free_74
+  - first:
+      213: -1718222586304776112
+    second: UI_Steel_Icons_Free_75
+  - first:
+      213: -1725024842047851039
+    second: UI_Steel_Icons_Free_76
+  - first:
+      213: 768095796340270664
+    second: UI_Steel_Icons_Free_77
+  - first:
+      213: 3609371120202059874
+    second: UI_Steel_Icons_Free_78
+  - first:
+      213: -7638405189096083212
+    second: UI_Steel_Icons_Free_79
+  - first:
+      213: 7246287274513208005
+    second: UI_Steel_Icons_Free_80
+  - first:
+      213: 6497101212331220721
+    second: UI_Steel_Icons_Free_81
+  - first:
+      213: 4505562764756903033
+    second: UI_Steel_Icons_Free_82
+  - first:
+      213: -2929961406696073040
+    second: UI_Steel_Icons_Free_83
+  - first:
+      213: 7738894923605271241
+    second: UI_Steel_Icons_Free_84
+  - first:
+      213: 5367385374713708256
+    second: UI_Steel_Icons_Free_85
+  - first:
+      213: -974329121092896270
+    second: UI_Steel_Icons_Free_86
+  - first:
+      213: -4676402798649844259
+    second: UI_Steel_Icons_Free_87
+  - first:
+      213: 1359663574519456654
+    second: UI_Steel_Icons_Free_88
+  - first:
+      213: 9130340123867296872
+    second: UI_Steel_Icons_Free_89
+  - first:
+      213: 577287594251462224
+    second: UI_Steel_Icons_Free_90
+  - first:
+      213: 2831190355746274226
+    second: UI_Steel_Icons_Free_91
+  - first:
+      213: -868085851345410902
+    second: UI_Steel_Icons_Free_92
+  - first:
+      213: 641786488892803269
+    second: UI_Steel_Icons_Free_93
+  - first:
+      213: 6092475277192613941
+    second: UI_Steel_Icons_Free_94
+  - first:
+      213: -2514655989361212119
+    second: UI_Steel_Icons_Free_95
+  - first:
+      213: -2268605965133018512
+    second: UI_Steel_Icons_Free_96
+  - first:
+      213: 825570834628556413
+    second: UI_Steel_Icons_Free_97
+  - first:
+      213: 4618903861738057357
+    second: UI_Steel_Icons_Free_98
+  - first:
+      213: -1397686961227572754
+    second: UI_Steel_Icons_Free_99
+  - first:
+      213: -3553225229101867808
+    second: UI_Steel_Icons_Free_100
+  - first:
+      213: -235357766089704647
+    second: UI_Steel_Icons_Free_101
+  - first:
+      213: 1229674077760698998
+    second: UI_Steel_Icons_Free_102
+  - first:
+      213: -1771601503630967162
+    second: UI_Steel_Icons_Free_103
+  - first:
+      213: 7191449516445973656
+    second: UI_Steel_Icons_Free_104
+  - first:
+      213: -2920046236490085861
+    second: UI_Steel_Icons_Free_105
+  - first:
+      213: 3195622851703053779
+    second: UI_Steel_Icons_Free_106
+  - first:
+      213: -1942580591869167631
+    second: UI_Steel_Icons_Free_107
+  - first:
+      213: -4705095933500587029
+    second: UI_Steel_Icons_Free_108
+  - first:
+      213: -785771444093103623
+    second: UI_Steel_Icons_Free_109
+  - first:
+      213: 2129518273952852896
+    second: UI_Steel_Icons_Free_110
+  - first:
+      213: -5618006523843822622
+    second: UI_Steel_Icons_Free_111
+  - first:
+      213: 4196646747251396883
+    second: UI_Steel_Icons_Free_112
+  - first:
+      213: -6518277449629776270
+    second: UI_Steel_Icons_Free_113
+  - first:
+      213: -8061129379422724400
+    second: UI_Steel_Icons_Free_114
+  - first:
+      213: -6880987124067974695
+    second: UI_Steel_Icons_Free_115
+  - first:
+      213: -8737480281540945061
+    second: UI_Steel_Icons_Free_116
+  - first:
+      213: -7661944702778959862
+    second: UI_Steel_Icons_Free_117
+  - first:
+      213: -6091725533513720030
+    second: UI_Steel_Icons_Free_118
+  - first:
+      213: 9179943584140430868
+    second: UI_Steel_Icons_Free_119
+  - first:
+      213: 692535466514788694
+    second: UI_Steel_Icons_Free_120
+  - first:
+      213: 8519585654362776143
+    second: UI_Steel_Icons_Free_121
+  - first:
+      213: -2554970252179308344
+    second: UI_Steel_Icons_Free_122
+  - first:
+      213: 9091949200978319131
+    second: UI_Steel_Icons_Free_123
+  - first:
+      213: -2070326484889510667
+    second: UI_Steel_Icons_Free_124
+  - first:
+      213: 2618548694664260290
+    second: UI_Steel_Icons_Free_125
+  - first:
+      213: -7881559118700532426
+    second: UI_Steel_Icons_Free_126
+  - first:
+      213: 2917878130789499612
+    second: UI_Steel_Icons_Free_127
+  - first:
+      213: -2236558362206294331
+    second: UI_Steel_Icons_Free_128
+  - first:
+      213: 6692880373022791507
+    second: UI_Steel_Icons_Free_129
+  - first:
+      213: -6303151168491620249
+    second: UI_Steel_Icons_Free_130
+  - first:
+      213: -2433925589098955769
+    second: UI_Steel_Icons_Free_131
+  - first:
+      213: 3539263920806395454
+    second: UI_Steel_Icons_Free_132
+  - first:
+      213: -9053931720377850457
+    second: UI_Steel_Icons_Free_133
+  - first:
+      213: -7957889733199732930
+    second: UI_Steel_Icons_Free_134
+  - first:
+      213: -7614065646341201248
+    second: UI_Steel_Icons_Free_135
+  - first:
+      213: 1301797914645619520
+    second: UI_Steel_Icons_Free_136
+  - first:
+      213: 5509848800837940043
+    second: UI_Steel_Icons_Free_137
+  - first:
+      213: -2485233221175998948
+    second: UI_Steel_Icons_Free_138
+  - first:
+      213: 4912373644887885642
+    second: UI_Steel_Icons_Free_139
+  - first:
+      213: -8824286345063785937
+    second: UI_Steel_Icons_Free_140
+  - first:
+      213: -6839683970116689387
+    second: UI_Steel_Icons_Free_141
+  - first:
+      213: 1477051717545179231
+    second: UI_Steel_Icons_Free_142
+  - first:
+      213: 2077974411181526978
+    second: UI_Steel_Icons_Free_143
+  - first:
+      213: -2815538055610624108
+    second: UI_Steel_Icons_Free_144
+  - first:
+      213: -3532307599495096008
+    second: UI_Steel_Icons_Free_145
+  - first:
+      213: -1968785581945858210
+    second: UI_Steel_Icons_Free_146
+  - first:
+      213: -3032768862367726580
+    second: UI_Steel_Icons_Free_147
+  - first:
+      213: -3811929058810973701
+    second: UI_Steel_Icons_Free_148
+  - first:
+      213: 5798737065274704419
+    second: UI_Steel_Icons_Free_149
+  - first:
+      213: -5371879864062972788
+    second: UI_Steel_Icons_Free_150
+  - first:
+      213: 6406147441732061152
+    second: UI_Steel_Icons_Free_151
+  - first:
+      213: -8652886711325719937
+    second: UI_Steel_Icons_Free_152
+  - first:
+      213: -3029574903451227180
+    second: UI_Steel_Icons_Free_153
+  - first:
+      213: -5031798705207970000
+    second: UI_Steel_Icons_Free_154
+  - first:
+      213: 8117452969013321688
+    second: UI_Steel_Icons_Free_155
+  - first:
+      213: 1676683830115247511
+    second: UI_Steel_Icons_Free_156
+  - first:
+      213: 8420054855425530516
+    second: UI_Steel_Icons_Free_157
+  - first:
+      213: -5189370545418880838
+    second: UI_Steel_Icons_Free_158
+  - first:
+      213: -1693314067683999776
+    second: UI_Steel_Icons_Free_159
+  - first:
+      213: 1158802936389989662
+    second: UI_Steel_Icons_Free_160
+  - first:
+      213: 1689424211512799483
+    second: UI_Steel_Icons_Free_161
+  - first:
+      213: -33302431288722900
+    second: UI_Steel_Icons_Free_162
+  - first:
+      213: -2061408873215032617
+    second: UI_Steel_Icons_Free_163
+  - first:
+      213: 8409411803024905253
+    second: UI_Steel_Icons_Free_164
+  - first:
+      213: -4724057975297406817
+    second: UI_Steel_Icons_Free_165
+  - first:
+      213: 6971602925285696322
+    second: UI_Steel_Icons_Free_166
+  - first:
+      213: 766163493654692302
+    second: UI_Steel_Icons_Free_167
+  - first:
+      213: -1538863345402600864
+    second: UI_Steel_Icons_Free_168
+  - first:
+      213: 6312137258632406676
+    second: UI_Steel_Icons_Free_169
+  - first:
+      213: -5354884744031343657
+    second: UI_Steel_Icons_Free_170
+  - first:
+      213: -4488122517353317954
+    second: UI_Steel_Icons_Free_171
+  - first:
+      213: 603303354211292655
+    second: UI_Steel_Icons_Free_172
+  - first:
+      213: -1175761510676472347
+    second: UI_Steel_Icons_Free_173
+  - first:
+      213: -2066081705569122949
+    second: UI_Steel_Icons_Free_174
+  - first:
+      213: 1221366664142491506
+    second: UI_Steel_Icons_Free_175
+  - first:
+      213: -4736910696954558301
+    second: UI_Steel_Icons_Free_176
+  - first:
+      213: 5093123592243225446
+    second: UI_Steel_Icons_Free_177
+  - first:
+      213: 6968561054289355257
+    second: UI_Steel_Icons_Free_178
+  - first:
+      213: -7587964765830007673
+    second: UI_Steel_Icons_Free_179
+  - first:
+      213: -3238485657727496830
+    second: UI_Steel_Icons_Free_180
+  - first:
+      213: -514337936738398292
+    second: UI_Steel_Icons_Free_181
+  - first:
+      213: 1659456975878874825
+    second: UI_Steel_Icons_Free_182
+  - first:
+      213: 2116812865441060483
+    second: UI_Steel_Icons_Free_183
+  - first:
+      213: 628641700274158119
+    second: UI_Steel_Icons_Free_184
+  - first:
+      213: -8574532490980704331
+    second: UI_Steel_Icons_Free_185
+  - first:
+      213: 2416479139504164995
+    second: UI_Steel_Icons_Free_186
+  - first:
+      213: -6191735184058213924
+    second: UI_Steel_Icons_Free_187
+  - first:
+      213: 8311120408760778622
+    second: UI_Steel_Icons_Free_188
+  - first:
+      213: -7106307439488049188
+    second: UI_Steel_Icons_Free_189
+  - first:
+      213: -8758951392122105956
+    second: UI_Steel_Icons_Free_190
+  - first:
+      213: -8313303338564865064
+    second: UI_Steel_Icons_Free_191
+  - first:
+      213: -2606253597500330789
+    second: UI_Steel_Icons_Free_192
+  - first:
+      213: -5169485870258775109
+    second: UI_Steel_Icons_Free_193
+  - first:
+      213: 8803370477220677258
+    second: UI_Steel_Icons_Free_194
+  - first:
+      213: 1849125153294425110
+    second: UI_Steel_Icons_Free_195
+  - first:
+      213: -786628586253271802
+    second: UI_Steel_Icons_Free_196
+  - first:
+      213: -8461887246656154182
+    second: UI_Steel_Icons_Free_197
+  - first:
+      213: 9127589280352458402
+    second: UI_Steel_Icons_Free_198
+  - first:
+      213: 9028270499081675150
+    second: UI_Steel_Icons_Free_199
+  - first:
+      213: -6449157666131106356
+    second: UI_Steel_Icons_Free_200
+  - first:
+      213: -2013855545809174041
+    second: UI_Steel_Icons_Free_201
+  - first:
+      213: -7082517432656924571
+    second: UI_Steel_Icons_Free_202
+  - first:
+      213: 8436682830835304964
+    second: UI_Steel_Icons_Free_203
+  - first:
+      213: -4387609276699887273
+    second: UI_Steel_Icons_Free_204
+  - first:
+      213: -3510001700671184682
+    second: UI_Steel_Icons_Free_205
+  - first:
+      213: -5049308530903414777
+    second: UI_Steel_Icons_Free_206
+  - first:
+      213: -8154823542039616516
+    second: UI_Steel_Icons_Free_207
+  - first:
+      213: -3778959882761549166
+    second: UI_Steel_Icons_Free_208
+  - first:
+      213: 1753916008042618593
+    second: UI_Steel_Icons_Free_209
+  - first:
+      213: 8832887913740863891
+    second: UI_Steel_Icons_Free_210
+  - first:
+      213: -7924577968169150899
+    second: UI_Steel_Icons_Free_211
+  - first:
+      213: 7618740117521465124
+    second: UI_Steel_Icons_Free_212
+  - first:
+      213: -7059430695830155635
+    second: UI_Steel_Icons_Free_213
+  - first:
+      213: 6879242422721497922
+    second: UI_Steel_Icons_Free_214
+  - first:
+      213: 7891504806828498474
+    second: UI_Steel_Icons_Free_215
+  - first:
+      213: -5176926322163369294
+    second: UI_Steel_Icons_Free_216
+  - first:
+      213: 5246473568553118801
+    second: UI_Steel_Icons_Free_217
+  - first:
+      213: 5478313586026396250
+    second: UI_Steel_Icons_Free_218
+  - first:
+      213: 3445417006959864067
+    second: UI_Steel_Icons_Free_219
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_0
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 351
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7810ac52db156a0800000000000000
+      internalID: -6462176020299413569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_1
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 356
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be6e45c073b1cd90800000000000000
+      internalID: -7079179842321748299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_2
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 356
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8bb1d2817111320800000000000000
+      internalID: 2526826258535004373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_3
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 356
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4fa2b6e02c067c0800000000000000
+      internalID: -4080047895214361374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_4
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 356
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0906f4b9984c9c6f0800000000000000
+      internalID: -663783374765203312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_5
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3aa6cba5ccb81ee0800000000000000
+      internalID: -1290073736065144258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_6
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfabf5e17fe17f910800000000000000
+      internalID: 1870998216911076091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_7
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42eacd2bde1598150800000000000000
+      internalID: 5875317270231428644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_8
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ead2353730b31850800000000000000
+      internalID: 6346610051057375968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_9
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe50944ee045e0da0800000000000000
+      internalID: -5976747232537803281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_10
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b7c2adb1bda1730800000000000000
+      internalID: 3970726934151461717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_11
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5314697dbd073c0800000000000000
+      internalID: -4363746319936703000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_12
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 324
+        width: 13
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994fca7f1076b21a0800000000000000
+      internalID: -6833254751456660327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_13
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc8a1d6341145d20800000000000000
+      internalID: 3266254611041389745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_14
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148de460591de6820800000000000000
+      internalID: 2913496446941452353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_15
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38d78fa380caeaf0800000000000000
+      internalID: -366268747859109826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_16
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab94d72f7a3d07520800000000000000
+      internalID: 2697888895076223418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_17
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 324
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0df310b8af07140800000000000000
+      internalID: 4715544284785266921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_18
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 292
+        width: 13
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cdf7e5b6f59a440800000000000000
+      internalID: 4947590580394777706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_19
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff183ff57c021c00800000000000000
+      internalID: 869771378968502268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_20
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af85c60590b59cbc0800000000000000
+      internalID: -3762375918129227526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_21
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 324
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a92972ca75714b0800000000000000
+      internalID: -5469806825508267364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_22
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43da9f40432e8150800000000000000
+      internalID: 5876673322885501771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_23
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 324
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915ef2242afb052b0800000000000000
+      internalID: -5597763633205484263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_24
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87561527d8cec2b90800000000000000
+      internalID: -7265172006602971784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_25
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 324
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2d7f49c5bbdc2f0800000000000000
+      internalID: -950897939994651996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_26
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0418098ee4fc970800000000000000
+      internalID: 8777320959532155111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_27
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68cd86826d4871a20800000000000000
+      internalID: 3033038929393147014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_28
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 324
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784ffc1f270f97bf0800000000000000
+      internalID: -325965121533774713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_29
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900d78f800b262150800000000000000
+      internalID: 5847408447595204617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_30
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 324
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a44edf0258a2e8d0800000000000000
+      internalID: -2818505346373499741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_31
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b84c40597a315000800000000000000
+      internalID: 22863765826193590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_32
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d294c3b2445df90800000000000000
+      internalID: -6929557499153928938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_33
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086b540a9df4fc3f0800000000000000
+      internalID: -878395606198536576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_34
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bacd0f76e065350800000000000000
+      internalID: 6005002992730549100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_35
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789eb2993bc2c3730800000000000000
+      internalID: 3980105320569235847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_36
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc7b702a3e14ac60800000000000000
+      internalID: 7828415287278664890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_37
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6eb1b0af64761c90800000000000000
+      internalID: -7199438931518964115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_38
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 306
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ab69025c951ae10800000000000000
+      internalID: 2207143995578432051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_39
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027209a6e2402d460800000000000000
+      internalID: 7264873746304870176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_40
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 306
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1025c7d4a6d8790800000000000000
+      internalID: -7526242521235455540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_41
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 292
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17da9571ba3498f0800000000000000
+      internalID: -534737921893542114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_42
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b21a994b9dff8b30800000000000000
+      internalID: 4291927813303964343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_43
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa2e211d37fc71b0800000000000000
+      internalID: -5657375190230881621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_44
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9889d13bac644f00800000000000000
+      internalID: 1100123691516790938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_45
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1f175e64b5e0150800000000000000
+      internalID: 5840706126801400285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_46
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36922468f488e4c0800000000000000
+      internalID: -4258007245312059846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_47
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a87d470a0a74cc0800000000000000
+      internalID: -3726833555610301942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_48
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b0086dadd1e9730800000000000000
+      internalID: 4007673544145111816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_49
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 292
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c95c5a3cd7bc0040800000000000000
+      internalID: 4615265874647734724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_50
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a771d94ff511ac0800000000000000
+      internalID: -3886219499231806957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_51
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cee31a460ea1c090800000000000000
+      internalID: -8015934519706915136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_52
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741ccf87fcbb97570800000000000000
+      internalID: 8465003474382012743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_53
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74429a858a2fa2cc0800000000000000
+      internalID: -3734906136094497721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_54
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260f9b94552e21e70800000000000000
+      internalID: 9084572254296731746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_55
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a18e1eec4193f10800000000000000
+      internalID: 2249852367634176656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_56
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6403317d3e7c330800000000000000
+      internalID: 3731201329179150043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_57
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c498d7202c4c26dc0800000000000000
+      internalID: -3647136410672199348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_58
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13ae4a985ec7b220800000000000000
+      internalID: 2501694997968888602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_59
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab39793eec55ef00800000000000000
+      internalID: 1145423858471877548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_60
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a78889a53f00770800000000000000
+      internalID: 8575121260945111552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_61
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac29d0d08af74a980800000000000000
+      internalID: -8528551434582650166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_62
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abeed458577f96f60800000000000000
+      internalID: 8028219894884331194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_63
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb79403e2313a400800000000000000
+      internalID: 334131886455094215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_64
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 260
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6f13210386df430800000000000000
+      internalID: 3818322614753031935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_65
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 260
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39519840208b69930800000000000000
+      internalID: 4149706425474028947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_66
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 260
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e672cf823b8cdba0800000000000000
+      internalID: -6062817949071018266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_67
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 260
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c1ba973accbcf70800000000000000
+      internalID: 9208678865582103643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_68
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 228
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04042a4566d9d9d00800000000000000
+      internalID: 981113356668780608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_69
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 228
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48c3c55d554f8e30800000000000000
+      internalID: 4507898019194325067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_70
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 228
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42eadb420e1cdfc00800000000000000
+      internalID: 936117465996176932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_71
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 228
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fabf956b4e8ea410800000000000000
+      internalID: 1490284981184871152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_72
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 228
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe8bb9d56aba6650800000000000000
+      internalID: 6226994381400542969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_73
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 228
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f061135fbf860450800000000000000
+      internalID: 6054684800941383923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_74
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 228
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6f22ec54ebebc70800000000000000
+      internalID: 8988831113298507493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_75
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 228
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058304a49a5a728e0800000000000000
+      internalID: -1718222586304776112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_76
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 228
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e57305bb0b7f08e0800000000000000
+      internalID: -1725024842047851039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_77
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 228
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8462556ae03d8aa00800000000000000
+      internalID: 768095796340270664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_78
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 228
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260923a19ef071230800000000000000
+      internalID: 3609371120202059874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_79
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 239
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f07d6553feeef590800000000000000
+      internalID: -7638405189096083212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_80
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 228
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c21bc932ebff8460800000000000000
+      internalID: 7246287274513208005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_81
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 239
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe13c621275a2a50800000000000000
+      internalID: 6497101212331220721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_82
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 228
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974ef8a8679f68e30800000000000000
+      internalID: 4505562764756903033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_83
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 228
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8d64ccf9fa657d0800000000000000
+      internalID: -2929961406696073040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_84
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 238
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2e09b3ee3166b60800000000000000
+      internalID: 7738894923605271241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_85
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 228
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eeff688f88cc7a40800000000000000
+      internalID: 5367385374713708256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_86
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 228
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f970fa93dc7a72f0800000000000000
+      internalID: -974329121092896270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_87
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 238
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd55d76e641a1fb0800000000000000
+      internalID: -4676402798649844259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_88
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 228
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83254531de7ed210800000000000000
+      internalID: 1359663574519456654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_89
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 196
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8643b91d7fb75be70800000000000000
+      internalID: 9130340123867296872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_90
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 196
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05629942200f20800800000000000000
+      internalID: 577287594251462224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_91
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 196
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbb4c5d0a86a4720800000000000000
+      internalID: 2831190355746274226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_92
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 196
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4a30c7480f3f3f0800000000000000
+      internalID: -868085851345410902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_93
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 196
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8c91c496518e800800000000000000
+      internalID: 641786488892803269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_94
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 196
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5305aeb3cf1dc8450800000000000000
+      internalID: 6092475277192613941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_95
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 196
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92501dd63b52a1dd0800000000000000
+      internalID: -2514655989361212119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_96
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 196
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a0ae0f4ea4480e0800000000000000
+      internalID: -2268605965133018512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_97
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 207
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7635fecc44057b00800000000000000
+      internalID: 825570834628556413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_98
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 196
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ea39a1794a91040800000000000000
+      internalID: 4618903861738057357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_99
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 196
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9d5d03d1b6a9ce0800000000000000
+      internalID: -1397686961227572754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_100
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 204
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec5d6cda7860bec0800000000000000
+      internalID: -3553225229101867808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_101
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 209
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bf715db57dbbcf0800000000000000
+      internalID: -235357766089704647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_102
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 196
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67abe620f0ea01110800000000000000
+      internalID: 1229674077760698998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_103
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 196
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e378c91d10a67e0800000000000000
+      internalID: -1771601503630967162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_104
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 196
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cbae7bb392dc360800000000000000
+      internalID: 7191449516445973656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_105
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 210
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1aca424b69e977d0800000000000000
+      internalID: -2920046236490085861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_106
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 196
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd91ef6d02295c20800000000000000
+      internalID: 3195622851703053779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_107
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 196
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7f1127e319a05e0800000000000000
+      internalID: -1942580591869167631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_108
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 196
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be300995d2424beb0800000000000000
+      internalID: -4705095933500587029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_109
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 200
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f15f28e8016815f0800000000000000
+      internalID: -785771444093103623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_110
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 159
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aba9a566919d8d10800000000000000
+      internalID: 2129518273952852896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_111
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 168
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb367005d4d802b0800000000000000
+      internalID: -5618006523843822622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_112
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 168
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311d7b95bfb7d3a30800000000000000
+      internalID: 4196646747251396883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_113
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 168
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276c063e13d6a85a0800000000000000
+      internalID: -6518277449629776270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_114
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 168
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de1b030a8d112090800000000000000
+      internalID: -8061129379422724400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_115
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d144edeaa2d180a0800000000000000
+      internalID: -6880987124067974695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_116
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b95c22afb3eb680800000000000000
+      internalID: -8737480281540945061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_117
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a089c2633ed4ba590800000000000000
+      internalID: -7661944702778959862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_118
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fdcb117e7d57ba0800000000000000
+      internalID: -6091725533513720030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_119
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e01d66d06b56f70800000000000000
+      internalID: 9179943584140430868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_120
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65139fb66516c9900800000000000000
+      internalID: 692535466514788694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_121
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42aec19306ab3670800000000000000
+      internalID: 8519585654362776143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_122
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 136
+        width: 13
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0892ba71cea8cd0800000000000000
+      internalID: -2554970252179308344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_123
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17953880a71d2e70800000000000000
+      internalID: 9091949200978319131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_124
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fcd313f709b443e0800000000000000
+      internalID: -2070326484889510667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_125
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2caa6840a24f65420800000000000000
+      internalID: 2618548694664260290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_126
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d2d956db31f9290800000000000000
+      internalID: -7881559118700532426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_127
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 136
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2c69b43b26e7820800000000000000
+      internalID: 2917878130789499612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_128
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cea345f40626f0e0800000000000000
+      internalID: -2236558362206294331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_129
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35715362d33e1ec50800000000000000
+      internalID: 6692880373022791507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_130
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768f7746865b688a0800000000000000
+      internalID: -6303151168491620249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_131
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 136
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70cf50c7295f83ed0800000000000000
+      internalID: -2433925589098955769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_132
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e750eb8cdfd1130800000000000000
+      internalID: 3539263920806395454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_133
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 136
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5ac32f119f95280800000000000000
+      internalID: -9053931720377850457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_134
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fd6ea4375ef8190800000000000000
+      internalID: -7957889733199732930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_135
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 136
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2e35db2a7655690800000000000000
+      internalID: -7614065646341201248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_136
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043ebcf5e4ae01210800000000000000
+      internalID: 1301797914645619520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_137
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43be0cba4ae67c40800000000000000
+      internalID: 5509848800837940043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_138
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 136
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c160ecb7d8da28dd0800000000000000
+      internalID: -2485233221175998948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_139
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47888b9dc14c2440800000000000000
+      internalID: 4912373644887885642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_140
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 136
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a942e7256d98580800000000000000
+      internalID: -8824286345063785937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_141
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512e249daaf8411a0800000000000000
+      internalID: -6839683970116689387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_142
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 136
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58392b16ba8f7410800000000000000
+      internalID: 1477051717545179231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_143
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf83d6a7b276dc10800000000000000
+      internalID: 2077974411181526978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_144
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 72
+        width: 13
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4971cb74e033de8d0800000000000000
+      internalID: -2815538055610624108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_145
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8399ea604f8bafec0800000000000000
+      internalID: -3532307599495096008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_146
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57d43db1f77da4e0800000000000000
+      internalID: -1968785581945858210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_147
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04c4b8b9c079e5d0800000000000000
+      internalID: -3032768862367726580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_148
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1359ca7be491bc0800000000000000
+      internalID: -3811929058810973701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_149
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 114
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322079943a0497050800000000000000
+      internalID: 5798737065274704419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_150
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ce37e99bf3375b0800000000000000
+      internalID: -5371879864062972788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_151
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 114
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e78733382537e850800000000000000
+      internalID: 6406147441732061152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_152
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 104
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f728bb98165cae780800000000000000
+      internalID: -8652886711325719937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_153
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbe95b3da9c4f5d0800000000000000
+      internalID: -3029574903451227180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_154
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037fecabcb57b2ab0800000000000000
+      internalID: -5031798705207970000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_155
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df9afa977cf6a070800000000000000
+      internalID: 8117452969013321688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_156
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79529ae5f07c44710800000000000000
+      internalID: 1676683830115247511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_157
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a11f6974b0ad470800000000000000
+      internalID: 8420054855425530516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_158
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 104
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8be60cbf6abf7b0800000000000000
+      internalID: -5189370545418880838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_159
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eff586b3d32088e0800000000000000
+      internalID: -1693314067683999776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_160
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 104
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15743c8125e41010800000000000000
+      internalID: 1158802936389989662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_161
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 104
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf03a229e5a027710800000000000000
+      internalID: 1689424211512799483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_162
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2af0ec7d9fa98ff0800000000000000
+      internalID: -33302431288722900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_163
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 72
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d20e273d876463e0800000000000000
+      internalID: -2061408873215032617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_164
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524d649da7b34b470800000000000000
+      internalID: 8409411803024905253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_165
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f980c04fc46c07eb0800000000000000
+      internalID: -4724057975297406817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_166
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2436ab46ceb10c060800000000000000
+      internalID: 6971602925285696322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_167
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1092f53a5f1aa00800000000000000
+      internalID: 766163493654692302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_168
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062a86bc0fbd4aae0800000000000000
+      internalID: -1538863345402600864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_169
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496ea42c467399750800000000000000
+      internalID: 6312137258632406676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_170
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db6ada52b0afa5b0800000000000000
+      internalID: -5354884744031343657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_171
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb939bc795cf6b1c0800000000000000
+      internalID: -4488122517353317954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_172
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5d097443d5f5800800000000000000
+      internalID: 603303354211292655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_173
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed5d8fa22bdeafe0800000000000000
+      internalID: -1175761510676472347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_174
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 72
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b758e96a2adc353e0800000000000000
+      internalID: -2066081705569122949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_175
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 72
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f87bc828a23f010800000000000000
+      internalID: 1221366664142491506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_176
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 72
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8864f71dc134eb0800000000000000
+      internalID: -4736910696954558301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_177
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 72
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663a1d03ce86ea640800000000000000
+      internalID: 5093123592243225446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_178
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 40
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1e98c9b5d45b060800000000000000
+      internalID: 6968561054289355257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_179
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 40
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784b58c8f3222b690800000000000000
+      internalID: -7587964765830007673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_180
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 40
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d84f8d3769e03d0800000000000000
+      internalID: -3238485657727496830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_181
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 40
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf43322f54bcd8f0800000000000000
+      internalID: -514337936738398292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_182
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 40
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6ed4fc353970710800000000000000
+      internalID: 1659456975878874825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_183
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 40
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3865794f51e606d10800000000000000
+      internalID: 2116812865441060483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_184
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 50
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ab6d3bb4269b800800000000000000
+      internalID: 628641700274158119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_185
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 37
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfbc081124210980800000000000000
+      internalID: -8574532490980704331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_186
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 37
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380994d69fe098120800000000000000
+      internalID: 2416479139504164995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_187
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd91ce2c7a9821aa0800000000000000
+      internalID: -6191735184058213924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_188
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f7fa14af7075370800000000000000
+      internalID: 8311120408760778622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_189
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf599cd803516d90800000000000000
+      internalID: -7106307439488049188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_190
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f06a3ad14f17680800000000000000
+      internalID: -8758951392122105956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_191
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3b5cac8a631ac80800000000000000
+      internalID: -8313303338564865064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_192
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdca86e592ab4dbd0800000000000000
+      internalID: -2606253597500330789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_193
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 46
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb13d77dfb4248b0800000000000000
+      internalID: -5169485870258775109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_194
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 46
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8646e88ecadb2a70800000000000000
+      internalID: 8803370477220677258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_195
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 37
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c9a53a78969a910800000000000000
+      internalID: 1849125153294425110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_196
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 37
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60db432f7755515f0800000000000000
+      internalID: -786628586253271802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_197
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 40
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5d6a5d166519a80800000000000000
+      internalID: -8461887246656154182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_198
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 40
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a652172716bbae70800000000000000
+      internalID: 9127589280352458402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_199
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81e6e16f2cda4d70800000000000000
+      internalID: 9028270499081675150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_200
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 8
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5a4c1954dff76a0800000000000000
+      internalID: -6449157666131106356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_201
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 8
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1081b0d095d04e0800000000000000
+      internalID: -2013855545809174041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_202
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 8
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560f8f67be7d5bd90800000000000000
+      internalID: -7082517432656924571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_203
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 8
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a439ec55e151570800000000000000
+      internalID: 8436682830835304964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_204
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 8
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75938110c941c13c0800000000000000
+      internalID: -4387609276699887273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_205
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 8
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d02a7ecc08f94fc0800000000000000
+      internalID: -3510001700671184682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_206
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 12
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708072eb4a04de9b0800000000000000
+      internalID: -5049308530903414777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_207
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 15
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf36cb2d13f34de80800000000000000
+      internalID: -8154823542039616516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_208
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 7
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29acb8722007e8bc0800000000000000
+      internalID: -3778959882761549166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_209
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 9
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee50411159275810800000000000000
+      internalID: 1753916008042618593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_210
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 12
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3998d5742c8b49a70800000000000000
+      internalID: 8832887913740863891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_211
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46146cf25e360290800000000000000
+      internalID: -7924577968169150899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_212
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 13
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f72e465c33bb960800000000000000
+      internalID: 7618740117521465124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_213
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 17
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e0e824f2dd70e90800000000000000
+      internalID: -7059430695830155635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_214
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 18
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24bcc12298af77f50800000000000000
+      internalID: 6879242422721497922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_215
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 8
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2edc429fc1448d60800000000000000
+      internalID: 7891504806828498474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_216
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 16
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba351340fcd728b0800000000000000
+      internalID: -5176926322163369294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_217
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 10
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ca511e9e73fc840800000000000000
+      internalID: 5246473568553118801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_218
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 6
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5abc4f5e21e60c40800000000000000
+      internalID: 5478313586026396250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_Icons_Free_219
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 8
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309aee2638490df20800000000000000
+      internalID: 3445417006959864067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UI_Steel_Icons_Free_0: -6462176020299413569
+      UI_Steel_Icons_Free_1: -7079179842321748299
+      UI_Steel_Icons_Free_10: 3970726934151461717
+      UI_Steel_Icons_Free_100: -3553225229101867808
+      UI_Steel_Icons_Free_101: -235357766089704647
+      UI_Steel_Icons_Free_102: 1229674077760698998
+      UI_Steel_Icons_Free_103: -1771601503630967162
+      UI_Steel_Icons_Free_104: 7191449516445973656
+      UI_Steel_Icons_Free_105: -2920046236490085861
+      UI_Steel_Icons_Free_106: 3195622851703053779
+      UI_Steel_Icons_Free_107: -1942580591869167631
+      UI_Steel_Icons_Free_108: -4705095933500587029
+      UI_Steel_Icons_Free_109: -785771444093103623
+      UI_Steel_Icons_Free_11: -4363746319936703000
+      UI_Steel_Icons_Free_110: 2129518273952852896
+      UI_Steel_Icons_Free_111: -5618006523843822622
+      UI_Steel_Icons_Free_112: 4196646747251396883
+      UI_Steel_Icons_Free_113: -6518277449629776270
+      UI_Steel_Icons_Free_114: -8061129379422724400
+      UI_Steel_Icons_Free_115: -6880987124067974695
+      UI_Steel_Icons_Free_116: -8737480281540945061
+      UI_Steel_Icons_Free_117: -7661944702778959862
+      UI_Steel_Icons_Free_118: -6091725533513720030
+      UI_Steel_Icons_Free_119: 9179943584140430868
+      UI_Steel_Icons_Free_12: -6833254751456660327
+      UI_Steel_Icons_Free_120: 692535466514788694
+      UI_Steel_Icons_Free_121: 8519585654362776143
+      UI_Steel_Icons_Free_122: -2554970252179308344
+      UI_Steel_Icons_Free_123: 9091949200978319131
+      UI_Steel_Icons_Free_124: -2070326484889510667
+      UI_Steel_Icons_Free_125: 2618548694664260290
+      UI_Steel_Icons_Free_126: -7881559118700532426
+      UI_Steel_Icons_Free_127: 2917878130789499612
+      UI_Steel_Icons_Free_128: -2236558362206294331
+      UI_Steel_Icons_Free_129: 6692880373022791507
+      UI_Steel_Icons_Free_13: 3266254611041389745
+      UI_Steel_Icons_Free_130: -6303151168491620249
+      UI_Steel_Icons_Free_131: -2433925589098955769
+      UI_Steel_Icons_Free_132: 3539263920806395454
+      UI_Steel_Icons_Free_133: -9053931720377850457
+      UI_Steel_Icons_Free_134: -7957889733199732930
+      UI_Steel_Icons_Free_135: -7614065646341201248
+      UI_Steel_Icons_Free_136: 1301797914645619520
+      UI_Steel_Icons_Free_137: 5509848800837940043
+      UI_Steel_Icons_Free_138: -2485233221175998948
+      UI_Steel_Icons_Free_139: 4912373644887885642
+      UI_Steel_Icons_Free_14: 2913496446941452353
+      UI_Steel_Icons_Free_140: -8824286345063785937
+      UI_Steel_Icons_Free_141: -6839683970116689387
+      UI_Steel_Icons_Free_142: 1477051717545179231
+      UI_Steel_Icons_Free_143: 2077974411181526978
+      UI_Steel_Icons_Free_144: -2815538055610624108
+      UI_Steel_Icons_Free_145: -3532307599495096008
+      UI_Steel_Icons_Free_146: -1968785581945858210
+      UI_Steel_Icons_Free_147: -3032768862367726580
+      UI_Steel_Icons_Free_148: -3811929058810973701
+      UI_Steel_Icons_Free_149: 5798737065274704419
+      UI_Steel_Icons_Free_15: -366268747859109826
+      UI_Steel_Icons_Free_150: -5371879864062972788
+      UI_Steel_Icons_Free_151: 6406147441732061152
+      UI_Steel_Icons_Free_152: -8652886711325719937
+      UI_Steel_Icons_Free_153: -3029574903451227180
+      UI_Steel_Icons_Free_154: -5031798705207970000
+      UI_Steel_Icons_Free_155: 8117452969013321688
+      UI_Steel_Icons_Free_156: 1676683830115247511
+      UI_Steel_Icons_Free_157: 8420054855425530516
+      UI_Steel_Icons_Free_158: -5189370545418880838
+      UI_Steel_Icons_Free_159: -1693314067683999776
+      UI_Steel_Icons_Free_16: 2697888895076223418
+      UI_Steel_Icons_Free_160: 1158802936389989662
+      UI_Steel_Icons_Free_161: 1689424211512799483
+      UI_Steel_Icons_Free_162: -33302431288722900
+      UI_Steel_Icons_Free_163: -2061408873215032617
+      UI_Steel_Icons_Free_164: 8409411803024905253
+      UI_Steel_Icons_Free_165: -4724057975297406817
+      UI_Steel_Icons_Free_166: 6971602925285696322
+      UI_Steel_Icons_Free_167: 766163493654692302
+      UI_Steel_Icons_Free_168: -1538863345402600864
+      UI_Steel_Icons_Free_169: 6312137258632406676
+      UI_Steel_Icons_Free_17: 4715544284785266921
+      UI_Steel_Icons_Free_170: -5354884744031343657
+      UI_Steel_Icons_Free_171: -4488122517353317954
+      UI_Steel_Icons_Free_172: 603303354211292655
+      UI_Steel_Icons_Free_173: -1175761510676472347
+      UI_Steel_Icons_Free_174: -2066081705569122949
+      UI_Steel_Icons_Free_175: 1221366664142491506
+      UI_Steel_Icons_Free_176: -4736910696954558301
+      UI_Steel_Icons_Free_177: 5093123592243225446
+      UI_Steel_Icons_Free_178: 6968561054289355257
+      UI_Steel_Icons_Free_179: -7587964765830007673
+      UI_Steel_Icons_Free_18: 4947590580394777706
+      UI_Steel_Icons_Free_180: -3238485657727496830
+      UI_Steel_Icons_Free_181: -514337936738398292
+      UI_Steel_Icons_Free_182: 1659456975878874825
+      UI_Steel_Icons_Free_183: 2116812865441060483
+      UI_Steel_Icons_Free_184: 628641700274158119
+      UI_Steel_Icons_Free_185: -8574532490980704331
+      UI_Steel_Icons_Free_186: 2416479139504164995
+      UI_Steel_Icons_Free_187: -6191735184058213924
+      UI_Steel_Icons_Free_188: 8311120408760778622
+      UI_Steel_Icons_Free_189: -7106307439488049188
+      UI_Steel_Icons_Free_19: 869771378968502268
+      UI_Steel_Icons_Free_190: -8758951392122105956
+      UI_Steel_Icons_Free_191: -8313303338564865064
+      UI_Steel_Icons_Free_192: -2606253597500330789
+      UI_Steel_Icons_Free_193: -5169485870258775109
+      UI_Steel_Icons_Free_194: 8803370477220677258
+      UI_Steel_Icons_Free_195: 1849125153294425110
+      UI_Steel_Icons_Free_196: -786628586253271802
+      UI_Steel_Icons_Free_197: -8461887246656154182
+      UI_Steel_Icons_Free_198: 9127589280352458402
+      UI_Steel_Icons_Free_199: 9028270499081675150
+      UI_Steel_Icons_Free_2: 2526826258535004373
+      UI_Steel_Icons_Free_20: -3762375918129227526
+      UI_Steel_Icons_Free_200: -6449157666131106356
+      UI_Steel_Icons_Free_201: -2013855545809174041
+      UI_Steel_Icons_Free_202: -7082517432656924571
+      UI_Steel_Icons_Free_203: 8436682830835304964
+      UI_Steel_Icons_Free_204: -4387609276699887273
+      UI_Steel_Icons_Free_205: -3510001700671184682
+      UI_Steel_Icons_Free_206: -5049308530903414777
+      UI_Steel_Icons_Free_207: -8154823542039616516
+      UI_Steel_Icons_Free_208: -3778959882761549166
+      UI_Steel_Icons_Free_209: 1753916008042618593
+      UI_Steel_Icons_Free_21: -5469806825508267364
+      UI_Steel_Icons_Free_210: 8832887913740863891
+      UI_Steel_Icons_Free_211: -7924577968169150899
+      UI_Steel_Icons_Free_212: 7618740117521465124
+      UI_Steel_Icons_Free_213: -7059430695830155635
+      UI_Steel_Icons_Free_214: 6879242422721497922
+      UI_Steel_Icons_Free_215: 7891504806828498474
+      UI_Steel_Icons_Free_216: -5176926322163369294
+      UI_Steel_Icons_Free_217: 5246473568553118801
+      UI_Steel_Icons_Free_218: 5478313586026396250
+      UI_Steel_Icons_Free_219: 3445417006959864067
+      UI_Steel_Icons_Free_22: 5876673322885501771
+      UI_Steel_Icons_Free_23: -5597763633205484263
+      UI_Steel_Icons_Free_24: -7265172006602971784
+      UI_Steel_Icons_Free_25: -950897939994651996
+      UI_Steel_Icons_Free_26: 8777320959532155111
+      UI_Steel_Icons_Free_27: 3033038929393147014
+      UI_Steel_Icons_Free_28: -325965121533774713
+      UI_Steel_Icons_Free_29: 5847408447595204617
+      UI_Steel_Icons_Free_3: -4080047895214361374
+      UI_Steel_Icons_Free_30: -2818505346373499741
+      UI_Steel_Icons_Free_31: 22863765826193590
+      UI_Steel_Icons_Free_32: -6929557499153928938
+      UI_Steel_Icons_Free_33: -878395606198536576
+      UI_Steel_Icons_Free_34: 6005002992730549100
+      UI_Steel_Icons_Free_35: 3980105320569235847
+      UI_Steel_Icons_Free_36: 7828415287278664890
+      UI_Steel_Icons_Free_37: -7199438931518964115
+      UI_Steel_Icons_Free_38: 2207143995578432051
+      UI_Steel_Icons_Free_39: 7264873746304870176
+      UI_Steel_Icons_Free_4: -663783374765203312
+      UI_Steel_Icons_Free_40: -7526242521235455540
+      UI_Steel_Icons_Free_41: -534737921893542114
+      UI_Steel_Icons_Free_42: 4291927813303964343
+      UI_Steel_Icons_Free_43: -5657375190230881621
+      UI_Steel_Icons_Free_44: 1100123691516790938
+      UI_Steel_Icons_Free_45: 5840706126801400285
+      UI_Steel_Icons_Free_46: -4258007245312059846
+      UI_Steel_Icons_Free_47: -3726833555610301942
+      UI_Steel_Icons_Free_48: 4007673544145111816
+      UI_Steel_Icons_Free_49: 4615265874647734724
+      UI_Steel_Icons_Free_5: -1290073736065144258
+      UI_Steel_Icons_Free_50: -3886219499231806957
+      UI_Steel_Icons_Free_51: -8015934519706915136
+      UI_Steel_Icons_Free_52: 8465003474382012743
+      UI_Steel_Icons_Free_53: -3734906136094497721
+      UI_Steel_Icons_Free_54: 9084572254296731746
+      UI_Steel_Icons_Free_55: 2249852367634176656
+      UI_Steel_Icons_Free_56: 3731201329179150043
+      UI_Steel_Icons_Free_57: -3647136410672199348
+      UI_Steel_Icons_Free_58: 2501694997968888602
+      UI_Steel_Icons_Free_59: 1145423858471877548
+      UI_Steel_Icons_Free_6: 1870998216911076091
+      UI_Steel_Icons_Free_60: 8575121260945111552
+      UI_Steel_Icons_Free_61: -8528551434582650166
+      UI_Steel_Icons_Free_62: 8028219894884331194
+      UI_Steel_Icons_Free_63: 334131886455094215
+      UI_Steel_Icons_Free_64: 3818322614753031935
+      UI_Steel_Icons_Free_65: 4149706425474028947
+      UI_Steel_Icons_Free_66: -6062817949071018266
+      UI_Steel_Icons_Free_67: 9208678865582103643
+      UI_Steel_Icons_Free_68: 981113356668780608
+      UI_Steel_Icons_Free_69: 4507898019194325067
+      UI_Steel_Icons_Free_7: 5875317270231428644
+      UI_Steel_Icons_Free_70: 936117465996176932
+      UI_Steel_Icons_Free_71: 1490284981184871152
+      UI_Steel_Icons_Free_72: 6226994381400542969
+      UI_Steel_Icons_Free_73: 6054684800941383923
+      UI_Steel_Icons_Free_74: 8988831113298507493
+      UI_Steel_Icons_Free_75: -1718222586304776112
+      UI_Steel_Icons_Free_76: -1725024842047851039
+      UI_Steel_Icons_Free_77: 768095796340270664
+      UI_Steel_Icons_Free_78: 3609371120202059874
+      UI_Steel_Icons_Free_79: -7638405189096083212
+      UI_Steel_Icons_Free_8: 6346610051057375968
+      UI_Steel_Icons_Free_80: 7246287274513208005
+      UI_Steel_Icons_Free_81: 6497101212331220721
+      UI_Steel_Icons_Free_82: 4505562764756903033
+      UI_Steel_Icons_Free_83: -2929961406696073040
+      UI_Steel_Icons_Free_84: 7738894923605271241
+      UI_Steel_Icons_Free_85: 5367385374713708256
+      UI_Steel_Icons_Free_86: -974329121092896270
+      UI_Steel_Icons_Free_87: -4676402798649844259
+      UI_Steel_Icons_Free_88: 1359663574519456654
+      UI_Steel_Icons_Free_89: 9130340123867296872
+      UI_Steel_Icons_Free_9: -5976747232537803281
+      UI_Steel_Icons_Free_90: 577287594251462224
+      UI_Steel_Icons_Free_91: 2831190355746274226
+      UI_Steel_Icons_Free_92: -868085851345410902
+      UI_Steel_Icons_Free_93: 641786488892803269
+      UI_Steel_Icons_Free_94: 6092475277192613941
+      UI_Steel_Icons_Free_95: -2514655989361212119
+      UI_Steel_Icons_Free_96: -2268605965133018512
+      UI_Steel_Icons_Free_97: 825570834628556413
+      UI_Steel_Icons_Free_98: 4618903861738057357
+      UI_Steel_Icons_Free_99: -1397686961227572754
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -23,6 +23,9 @@ Sahip: Bahadır (Türkçe konuş, kısa ve net, tablo/mermaid). Unity Editor'de 
 Plan → Uygula → Derle (0 error, 0 yeni warning) → Test (EditMode + PlayMode) → Doğrula → `Docs/` güncelle → §15 formatında rapor → **dur, "devam" bekle**.
 Git: push yok, commit yok (kullanıcı GitHub Desktop'la commit eder); rapora önerilen commit mesajı yazılır.
 
+## Sanat yönü (BAĞLAYICI)
+Görsel/level işinden önce [Docs/ART_DIRECTION.md](Docs/ART_DIRECTION.md) okunur. Kodla (Texture2D) karakter/düşman/boss/kapı çizmek yasak; `Assets/New Assets/` + `Assets/ThirdParty/MysticWoods/` + PixelLab kullanılır. Referans görseller: `2D Top Down RPG/Assets/World Desing Referances/`.
+
 ## Konvansiyon özeti (ayrıntı: Docs/CONVENTIONS.md)
 - Namespace `EmberWick.Roguelite.<Module>`; asmdef'ler: Core, Gameplay, UI, Audio, Editor, Tests.
 - `[SerializeField] private`, public field yok; Update'te allocation yok; `FindObjectOfType`/`Find*` yok; gameplay'de `Instantiate`/`Destroy` yok (PoolService).

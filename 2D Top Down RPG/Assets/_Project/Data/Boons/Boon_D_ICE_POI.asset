@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87cd8407fa8a5df4aab9548185c8e995, type: 3}
+  m_Name: Boon_D_ICE_POI
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.BoonDefinition
+  _id: D_ICE_POI
+  _sourceId: 28
+  _titleKey: boon.D_ICE_POI.title
+  _descriptionKey: boon.D_ICE_POI.desc
+  _defaultTitle: "K\u0131ra\u011F\u0131 \xC7\xFCr\xFC\u011F\xFC"
+  _icon: {fileID: 21300000, guid: 2f7e6a195757caa498945502e8493233, type: 3}
+  _category: 8
+  _element: 3
+  _minRarity: 2
+  _weight: 1
+  _isDuo: 1
+  _prerequisites:
+  - B_EL_ICE
+  - B_EL_POI
+  _levels:
+  - _stats: []
+    _effects:
+    - _kind: 19
+      _chance: 0
+      _value: 0
+      _count: 0
+      _duration: 0
+      _scaleWithRarity: 0
+    _description: "Donma +0.6 sn; Don k\u0131r\u0131l\u0131nca 5 Zehir stack da\u011F\u0131t\u0131l\u0131r"
+    _displayValue: 0
+    _scaleDisplay: 0

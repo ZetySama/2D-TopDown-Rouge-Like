@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87cd8407fa8a5df4aab9548185c8e995, type: 3}
+  m_Name: Boon_B_CR_03
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.BoonDefinition
+  _id: B_CR_03
+  _sourceId: 13
+  _titleKey: boon.B_CR_03.title
+  _descriptionKey: boon.B_CR_03.desc
+  _defaultTitle: "Kader Zar\u0131"
+  _icon: {fileID: 21300000, guid: 0402abe38a313074e8f23c354a7d54d6, type: 3}
+  _category: 4
+  _element: 0
+  _minRarity: 2
+  _weight: 1
+  _isDuo: 0
+  _prerequisites: []
+  _levels:
+  - _stats: []
+    _effects:
+    - _kind: 7
+      _chance: 0
+      _value: 0
+      _count: 5
+      _duration: 0
+      _scaleWithRarity: 0
+    _description: "Her {0}. vuru\u015F garantili kritik"
+    _displayValue: 5
+    _scaleDisplay: 0
+  - _stats: []
+    _effects:
+    - _kind: 7
+      _chance: 0
+      _value: 0
+      _count: 4
+      _duration: 0
+      _scaleWithRarity: 0
+    _description: "Her {0}. vuru\u015F garantili kritik"
+    _displayValue: 4
+    _scaleDisplay: 0
+  - _stats: []
+    _effects:
+    - _kind: 7
+      _chance: 0
+      _value: 0
+      _count: 3
+      _duration: 0
+      _scaleWithRarity: 0
+    _description: "Her {0}. vuru\u015F garantili kritik"
+    _displayValue: 3
+    _scaleDisplay: 0

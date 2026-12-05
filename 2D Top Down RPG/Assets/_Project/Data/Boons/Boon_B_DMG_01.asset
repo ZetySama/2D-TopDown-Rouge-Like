@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87cd8407fa8a5df4aab9548185c8e995, type: 3}
+  m_Name: Boon_B_DMG_01
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.BoonDefinition
+  _id: B_DMG_01
+  _sourceId: 1
+  _titleKey: boon.B_DMG_01.title
+  _descriptionKey: boon.B_DMG_01.desc
+  _defaultTitle: Keskin Kenar
+  _icon: {fileID: 21300000, guid: 72851556017253c4fbeaa2cd5ef1daac, type: 3}
+  _category: 0
+  _element: 0
+  _minRarity: 0
+  _weight: 1
+  _isDuo: 0
+  _prerequisites: []
+  _levels:
+  - _stats:
+    - _stat: 2
+      _kind: 1
+      _value: 0.1
+      _scaleWithRarity: 1
+    _effects: []
+    _description: +%{0} hasar
+    _displayValue: 10
+    _scaleDisplay: 1
+  - _stats:
+    - _stat: 2
+      _kind: 1
+      _value: 0.18
+      _scaleWithRarity: 1
+    _effects: []
+    _description: +%{0} hasar
+    _displayValue: 18
+    _scaleDisplay: 1
+  - _stats:
+    - _stat: 2
+      _kind: 1
+      _value: 0.26
+      _scaleWithRarity: 1
+    _effects: []
+    _description: +%{0} hasar
+    _displayValue: 26
+    _scaleDisplay: 1

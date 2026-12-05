@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87cd8407fa8a5df4aab9548185c8e995, type: 3}
+  m_Name: Boon_B_HP_03
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.BoonDefinition
+  _id: B_HP_03
+  _sourceId: 10
+  _titleKey: boon.B_HP_03.title
+  _descriptionKey: boon.B_HP_03.desc
+  _defaultTitle: "Son K\u0131v\u0131lc\u0131m"
+  _icon: {fileID: 21300000, guid: e5db599514cd0184297b2e1ade06426f, type: 3}
+  _category: 3
+  _element: 0
+  _minRarity: 2
+  _weight: 1
+  _isDuo: 0
+  _prerequisites: []
+  _levels:
+  - _stats: []
+    _effects:
+    - _kind: 6
+      _chance: 0
+      _value: 0
+      _count: 0
+      _duration: 2
+      _scaleWithRarity: 0
+    _description: "\xD6l\xFCmc\xFCl vuru\u015Fta 1 canla kal, 2 sn dokunulmaz (run
+      ba\u015F\u0131na 1)"
+    _displayValue: 0
+    _scaleDisplay: 0

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87cd8407fa8a5df4aab9548185c8e995, type: 3}
+  m_Name: Boon_B_UT_02
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.BoonDefinition
+  _id: B_UT_02
+  _sourceId: 22
+  _titleKey: boon.B_UT_02.title
+  _descriptionKey: boon.B_UT_02.desc
+  _defaultTitle: "F\u0131rsat\xE7\u0131"
+  _icon: {fileID: 21300000, guid: 163f3d59bca6714498bda3cb0e0c02dd, type: 3}
+  _category: 7
+  _element: 0
+  _minRarity: 1
+  _weight: 1
+  _isDuo: 0
+  _prerequisites: []
+  _levels:
+  - _stats: []
+    _effects:
+    - _kind: 14
+      _chance: 0
+      _value: 0.08
+      _count: 0
+      _duration: 0
+      _scaleWithRarity: 1
+    _description: Elitlere ve boss'a +%{0} hasar
+    _displayValue: 8
+    _scaleDisplay: 1
+  - _stats: []
+    _effects:
+    - _kind: 14
+      _chance: 0
+      _value: 0.14
+      _count: 0
+      _duration: 0
+      _scaleWithRarity: 1
+    _description: Elitlere ve boss'a +%{0} hasar
+    _displayValue: 14
+    _scaleDisplay: 1
+  - _stats: []
+    _effects:
+    - _kind: 14
+      _chance: 0
+      _value: 0.2
+      _count: 0
+      _duration: 0
+      _scaleWithRarity: 1
+    _description: Elitlere ve boss'a +%{0} hasar
+    _displayValue: 20
+    _scaleDisplay: 1

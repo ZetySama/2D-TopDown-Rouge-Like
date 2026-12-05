@@ -135,3 +135,10 @@ Test odası, Play Mode. Her madde 1–2 dk.
 | 7 | **Gamepad / farklı klavye düzeni** | Fiziksel cihazı yok | Elindeki cihazla Faz 1 ve 7'de dene |
 | 8 | **Steam/mağaza işleri** (hesap, sayfa, lisans, yaş derecelendirme) | Kapsam dışı ve hesap gerektirir | Yayın kararı verirsen ayrıca planlanır |
 | 9 | **Metin kalitesi** (Türkçe replik tonu, esprili/küfürlü sertlik) | Zevk meselesi | Faz 5 ve 6'da replikleri oku, beğenmediğini yaz |
+
+## Güncel notlar (2026-12-04, otonom çalışma gecesi)
+1. **Silinemeyen gereksiz dosyalar** (güvenlik kuralı nedeniyle ajan silemedi; Unity Project penceresinde seçip Delete, ~1 dk): `Assets/_Recovery/`, `Assets/_Legacy/RootLoose/GİF.gif` (16 MB), `Assets/TextMesh Pro/Examples & Extras/`, `Assets/_Legacy/Scripts/Player/{InputSystem_Actions,Player Controllers,Player Controlls}.cs` (+ .meta). Hiçbiri yeni kod tarafından kullanılmıyor.
+2. **Oynanış testi için**: Unity'de `Assets/_Project/Scenes/Run.unity` (varsa) veya `Test_Waves.unity` / `Test_Combat.unity` aç → Play. Kontroller: WASD hareket, fare nişan, Sol tık kılıç kombosu, Sağ tık dönen savuruş, Space dash, Q yetenek, E etkileşim.
+3. **Odak notu**: Unity arka plandayken Play Mode ilerlemez; ajan testleri `EditorApplication.Step()` ile kare kare yapar. Gerçek his testi (vuruş hissi, shake, hitstop süresi) senin oynamanla doğrulanır.
+4. **PixelLab bütçesi**: günlük ~20 üretim (gece +5). Düşman/boss sprite'ları günlere yayılarak üretiliyor; plan yükseltmesi süreci hızlandırır.
+5. **ElevenLabs**: free plan aylık 10.000 kredi; müzik endpoint'i free planda kapalı → müzik için mevcut (lisansı belirsiz) parçalar geçici kullanılıyor.

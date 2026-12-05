@@ -1,0 +1,98 @@
+using DG.Tweening;
+using EmberWick.Roguelite.Core;
+using TMPro;
+using UnityEngine;
+
+namespace EmberWick.Roguelite.UI
+{
+    /// <summary>
+    /// Small "[E] Take" bubble that follows a world position. Driven by <see cref="InteractPromptEvent"/>.
+    /// The bubble's anchors must be the canvas center (anchorMin = anchorMax = 0.5) and the canvas Screen Space Overlay.
+    /// </summary>
+    public sealed class InteractPromptView : MonoBehaviour
+    {
+        [SerializeField] private RectTransform _bubble;
+        [SerializeField] private CanvasGroup _group;
+        [SerializeField] private TMP_Text _label;
+        [SerializeField] private Vector2 _screenOffset = new Vector2(0f, 14f);
+        [SerializeField] private float _bobAmplitude = 1.5f;
+        [SerializeField] private float _bobSpeed = 4f;
+        [SerializeField] private float _fadeDuration = 0.12f;
+        [SerializeField] private float _popScale = 0.7f;
+
+        private Camera _camera;
+        private RectTransform _canvasRect;
+        private Canvas _canvas;
+        private Vector3 _world;
+        private bool _visible;
+        private string _lastText;
+        private Tween _tween;
+
+        private void Awake()
+        {
+            _canvas = GetComponentInParent<Canvas>();
+            if (_canvas != null) _canvasRect = _canvas.rootCanvas.transform as RectTransform;
+            _group.alpha = 0f;
+        }
+
+        private void OnEnable() => EventBus<InteractPromptEvent>.Subscribe(OnPrompt);
+
+        private void OnDisable()
+        {
+            EventBus<InteractPromptEvent>.Unsubscribe(OnPrompt);
+            _tween?.Kill();
+            _tween = null;
+            _visible = false;
+        }
+
+        private void OnPrompt(InteractPromptEvent e)
+        {
+            _world = e.WorldPosition;
+            if (e.Visible)
+            {
+                string text = string.IsNullOrEmpty(e.Text) ? Loc.Get("hud.interact") : e.Text;
+                if (!string.Equals(text, _lastText))
+                {
+                    _lastText = text;
+                    _label.text = text;
+                }
+                bool wasVisible = _visible;
+                _visible = true;
+                UpdatePosition();
+                if (!wasVisible)
+                {
+                    _tween?.Kill();
+                    _bubble.localScale = Vector3.one * _popScale;
+                    _tween = DOTween.Sequence().SetUpdate(true)
+                        .Append(_group.DOFade(1f, _fadeDuration))
+                        .Join(_bubble.DOScale(1f, _fadeDuration * 2f).SetEase(Ease.OutBack));
+                }
+            }
+            else if (_visible)
+            {
+                _visible = false;
+                _tween?.Kill();
+                _tween = _group.DOFade(0f, _fadeDuration).SetUpdate(true);
+            }
+        }
+
+        private void LateUpdate()
+        {
+            if (_visible) UpdatePosition();
+        }
+
+        private void UpdatePosition()
+        {
+            if (_camera == null) _camera = Camera.main;
+            if (_camera == null || _canvasRect == null) return;
+
+            Vector3 screen = _camera.WorldToScreenPoint(_world);
+            if (screen.z < 0f) return;
+            if (RectTransformUtility.ScreenPointToLocalPointInRectangle(_canvasRect, screen, null, out Vector2 local))
+            {
+                float bob = Mathf.Sin(Time.unscaledTime * _bobSpeed) * _bobAmplitude;
+                _bubble.anchoredPosition = local + _screenOffset + new Vector2(0f, bob);
+            }
+        }
+    }
+}

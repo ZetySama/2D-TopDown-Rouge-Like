@@ -387,19 +387,21 @@ Koşul: ilgili iki element boon'u da run'da bulunmalı (herhangi seviye). Duo ka
 
 ## 8. Düşmanlar
 
-### 8.1 Bölge 1 — Çürükorman (5 tip)
+### 8.1 Bölge 1 — Çürükorman (6 tip + elit)
 
-Eski düşmanların rollere eşlenmesi: **Blue Slime → Balçık Atılgan** (atılan koşucu), **Mushroom → Mantar Bombası** (patlayıcı). Tüm düşmanlar ortak FSM: `Idle → Chase → Telegraph → Attack → Recover`. Düşman hasarı oyuncu maks canı 100 üzerinden.
+Kadro hazır asset paketlerinden kurulur (ART_DIRECTION §5; kaynak eşlemesi ASSET_REQUESTS §3.4). Eski rol eşlemesi: Balçık Atılgan → **Kara Kurt** (atılan koşucu), Dikenli Nişancı → **Kemik Atıcı**, Kabuk Bekçisi → **Taş Golem**, Mantar Bombası → **Alev Kafatası**, Spor Ana → **Cadı Hekim**, Filiz → **Fare**; elit olarak **Yaban Domuzu** eklendi. Rol değerleri (HP/hasar/hız/telegraph) değişmedi. Tüm düşmanlar ortak FSM: `Idle → Chase → Telegraph → Attack → Recover`. Düşman hasarı oyuncu maks canı 100 üzerinden.
 
 | # | Ad | Rol | HP | Hasar | Hız (u/s) | Telegraph | Saldırı | Recover | Ölüm |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | **Balçık Atılgan** (eski Blue Slime) | Melee koşucu | 60 | 12 | 3.0 (chase) / lunge 5 u 0.25 s | 0.5 s (mavi-yeşil parlama + yerde ok) | Hedefe doğru atılma, çarpınca hasar | 0.8 s savunmasız | Patlar, balçık lekesi (zemin yavaşlatma 2 s %20), 2–3 altın |
-| 2 | **Dikenli Nişancı** | Menzilli | 40 | 10 (mermi) | 2.5, mesafe korur 6 u | 0.6 s (diken parlar) | 1 diken mermisi, hız 8 u/s | cooldown 2.0 s | Dikenler saçılır, 1 altın |
-| 3 | **Kabuk Bekçisi** | Tank / poise | 160 (poise 60) | 18 (ezme) | 2.0 | 0.8 s (yerde r 1.8 halka) | Yer ezme r 1.8, knockback 2 u | 1.2 s | Kabuk parçalanır, 6 altın; poise kırılınca 1.5 s sersem, +%25 hasar alır |
-| 4 | **Mantar Bombası** (eski Mushroom) | Patlayıcı | 30 | 25 (patlama r 3.0) | 4.5 | 0.9 s (mantar şişer, kırmızı yanıp söner) | Oyuncuya yaklaşınca sabitlenir ve patlar | — | Ölürken de 0.4 s sonra patlar (r 3.0) → öldürülünce uzağa kaçılmalı; spor bulutu 2 s |
-| 5 | **Spor Ana** | Çağırıcı | 70 | 6 (Filiz) | 2.2 (kaçınma) | 1.0 s (yeşil halka yerde) | 2 **Filiz** çağırır (HP 15, hız 4, hasar 6), maks 4 aynı anda | cooldown 6 s | Filizler solar, spor bulutu, 8 altın |
+| 1 | **Kara Kurt** | Melee koşucu | 60 | 12 | 3.0 (chase) / lunge 5 u 0.25 s | 0.5 s (kırmızı parlama + yerde ok) | Hedefe doğru atılma, çarpınca hasar | 0.8 s savunmasız | Yere yığılır, 2–3 altın |
+| 2 | **Kemik Atıcı** | Menzilli | 40 | 10 (mermi) | 2.5, mesafe korur 6 u | 0.6 s (asa parlar) | 1 mermi, hız 8 u/s | cooldown 2.0 s | Yere çöker, 1 altın |
+| 3 | **Taş Golem** | Tank / poise | 160 (poise 60) | 18 (ezme) | 2.0 | 0.8 s (yerde r 1.8 halka) | Yer ezme r 1.8, knockback 2 u | 1.2 s | Taşlar dağılır, 6 altın; poise kırılınca 1.5 s sersem (ZırhKır animasyonu), +%25 hasar alır |
+| 4 | **Alev Kafatası** | Patlayıcı | 30 | 25 (patlama r 3.0) | 4.5 | 0.9 s (kafatası titrer, kırmızı yanıp söner) | Oyuncuya yaklaşınca sabitlenir ve patlar | — | Ölürken de 0.4 s sonra patlar (r 3.0) → öldürülünce uzağa kaçılmalı |
+| 5 | **Cadı Hekim** | Çağırıcı | 70 | 6 (Fare) | 2.2 (kaçınma) | 1.0 s (yeşil halka yerde) | 2 **Fare** çağırır (HP 15, hız 4, hasar 6), maks 4 aynı anda | cooldown 6 s | Fareler kaçışır, 8 altın |
+| 6 | **Fare** (minyon) | Minyon koşucu | 15 | 6 | 4.0 | 0.5 s | Kısa atılma 3 u | 0.6 s | — |
+| 7 | **Yaban Domuzu** (elit) | Hücumcu | 120 | 20 | 3.5 chase / charge 7 u 22 u/s | 0.7 s (sarı ok, uzun yükleme) | Uzun mesafeli hücum, çarpınca hasar | 1.2 s savunmasız | Yere devrilir, 5 altın |
 
-Kod/asset kimlikleri (ASSET_REQUESTS.md ile aynı): Balçık Atılgan = `moss_slime` · Dikenli Nişancı = `thorn_spitter` · Kabuk Bekçisi = `bark_brute` · Mantar Bombası = `boom_shroom` · Spor Ana = `spore_mother` · Filiz = `sprout_minion`.
+Kod/asset kimlikleri (ASSET_REQUESTS.md ile aynı): Kara Kurt = `black_wolf` · Kemik Atıcı = `bone_thrower` · Taş Golem = `stone_golem` · Alev Kafatası = `flame_skull` · Cadı Hekim = `witch_doctor` · Fare = `rat` · Yaban Domuzu = `boar`. (Eski kimlikler `moss_slime`, `thorn_spitter`, `bark_brute`, `boom_shroom`, `spore_mother`, `sprout_minion` emekli.)
 
 Attack token: aynı anda en fazla 3 düşman saldırıya geçebilir (elit odası 4). Separation yarıçapı 0.8 u.
 

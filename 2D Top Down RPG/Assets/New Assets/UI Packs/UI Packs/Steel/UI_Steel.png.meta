@@ -1,0 +1,6565 @@
+fileFormatVersion: 2
+guid: 2e9ece3b478ff2e4e97c331023045054
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4490965479364442914
+    second: UI_Steel_0
+  - first:
+      213: -1329194087558883709
+    second: UI_Steel_1
+  - first:
+      213: 2091637514507791802
+    second: UI_Steel_2
+  - first:
+      213: 349543155615746324
+    second: UI_Steel_3
+  - first:
+      213: 2290178654734346233
+    second: UI_Steel_4
+  - first:
+      213: -7965543181798070602
+    second: UI_Steel_5
+  - first:
+      213: -6009122313025064953
+    second: UI_Steel_6
+  - first:
+      213: -4312498563206641720
+    second: UI_Steel_7
+  - first:
+      213: -2389400117183967936
+    second: UI_Steel_8
+  - first:
+      213: 4632672135397600411
+    second: UI_Steel_9
+  - first:
+      213: -1171699186582617230
+    second: UI_Steel_10
+  - first:
+      213: -4083625145072605756
+    second: UI_Steel_11
+  - first:
+      213: -5684926698379362113
+    second: UI_Steel_12
+  - first:
+      213: -6021763207759323532
+    second: UI_Steel_13
+  - first:
+      213: 7762867452234598660
+    second: UI_Steel_14
+  - first:
+      213: 2602252068786581394
+    second: UI_Steel_15
+  - first:
+      213: -4184308848219935266
+    second: UI_Steel_16
+  - first:
+      213: 5770337491207241003
+    second: UI_Steel_17
+  - first:
+      213: -6333233281610636867
+    second: UI_Steel_18
+  - first:
+      213: 6057455602317879303
+    second: UI_Steel_19
+  - first:
+      213: -6218350498957658930
+    second: UI_Steel_20
+  - first:
+      213: 8364053056059051666
+    second: UI_Steel_21
+  - first:
+      213: 1172592550997666839
+    second: UI_Steel_22
+  - first:
+      213: -1129724060955687899
+    second: UI_Steel_23
+  - first:
+      213: -5862059428924526248
+    second: UI_Steel_24
+  - first:
+      213: -5105026530808134170
+    second: UI_Steel_25
+  - first:
+      213: 9173746662326722883
+    second: UI_Steel_26
+  - first:
+      213: 3062888830392466507
+    second: UI_Steel_27
+  - first:
+      213: 2837806241521208823
+    second: UI_Steel_28
+  - first:
+      213: 2140465953568430057
+    second: UI_Steel_29
+  - first:
+      213: -1328306447735926970
+    second: UI_Steel_30
+  - first:
+      213: 7716892476533832193
+    second: UI_Steel_31
+  - first:
+      213: 7391448263592715794
+    second: UI_Steel_32
+  - first:
+      213: 6807529013271660947
+    second: UI_Steel_33
+  - first:
+      213: 5028837728380619052
+    second: UI_Steel_34
+  - first:
+      213: 3971930129012473995
+    second: UI_Steel_35
+  - first:
+      213: -4267442161321802636
+    second: UI_Steel_36
+  - first:
+      213: -4178111283366468646
+    second: UI_Steel_37
+  - first:
+      213: 5729784373286816969
+    second: UI_Steel_38
+  - first:
+      213: -4225160212652105851
+    second: UI_Steel_39
+  - first:
+      213: 5527081849588683490
+    second: UI_Steel_40
+  - first:
+      213: -2357892166951340766
+    second: UI_Steel_41
+  - first:
+      213: 3099196333629448688
+    second: UI_Steel_42
+  - first:
+      213: 7906258316626223647
+    second: UI_Steel_43
+  - first:
+      213: 3066810680044569325
+    second: UI_Steel_44
+  - first:
+      213: -7394231836278353018
+    second: UI_Steel_45
+  - first:
+      213: -5628442819982269428
+    second: UI_Steel_46
+  - first:
+      213: -527697460505496485
+    second: UI_Steel_47
+  - first:
+      213: 8437465652421734143
+    second: UI_Steel_48
+  - first:
+      213: -1640582873591393290
+    second: UI_Steel_49
+  - first:
+      213: 4396382883156884631
+    second: UI_Steel_50
+  - first:
+      213: -6279323460928915426
+    second: UI_Steel_51
+  - first:
+      213: 7952125078624849116
+    second: UI_Steel_52
+  - first:
+      213: -522590734669526903
+    second: UI_Steel_53
+  - first:
+      213: -2556356676376317228
+    second: UI_Steel_54
+  - first:
+      213: 3571594151217423260
+    second: UI_Steel_55
+  - first:
+      213: 5619732469942564940
+    second: UI_Steel_56
+  - first:
+      213: -4610688933163357759
+    second: UI_Steel_57
+  - first:
+      213: 5020939178798103771
+    second: UI_Steel_58
+  - first:
+      213: -5182486626514825262
+    second: UI_Steel_59
+  - first:
+      213: -6933869420849113314
+    second: UI_Steel_60
+  - first:
+      213: 6012531309860028970
+    second: UI_Steel_61
+  - first:
+      213: 6089748003891958202
+    second: UI_Steel_62
+  - first:
+      213: 1637786215224403756
+    second: UI_Steel_63
+  - first:
+      213: 6525672063096965985
+    second: UI_Steel_64
+  - first:
+      213: 2858410753540294567
+    second: UI_Steel_65
+  - first:
+      213: 1080214980814339430
+    second: UI_Steel_66
+  - first:
+      213: 2499826957631502594
+    second: UI_Steel_67
+  - first:
+      213: -4150215092631313810
+    second: UI_Steel_68
+  - first:
+      213: -585322797706160706
+    second: UI_Steel_69
+  - first:
+      213: 6850113016098622557
+    second: UI_Steel_70
+  - first:
+      213: 3058769254598274356
+    second: UI_Steel_71
+  - first:
+      213: -6469997879976391699
+    second: UI_Steel_72
+  - first:
+      213: 8965357436545014351
+    second: UI_Steel_73
+  - first:
+      213: 4712267157692585402
+    second: UI_Steel_74
+  - first:
+      213: -5010660930531486162
+    second: UI_Steel_75
+  - first:
+      213: -8932313734600543409
+    second: UI_Steel_76
+  - first:
+      213: -1360872842055939699
+    second: UI_Steel_77
+  - first:
+      213: -2583891879847485482
+    second: UI_Steel_78
+  - first:
+      213: -2956627838263225601
+    second: UI_Steel_79
+  - first:
+      213: 113479328570017459
+    second: UI_Steel_80
+  - first:
+      213: -2541881282514444607
+    second: UI_Steel_81
+  - first:
+      213: 7929241384776174599
+    second: UI_Steel_82
+  - first:
+      213: 5125693476510786455
+    second: UI_Steel_83
+  - first:
+      213: -5127231516634855669
+    second: UI_Steel_84
+  - first:
+      213: 6173146165480388061
+    second: UI_Steel_85
+  - first:
+      213: -3302560027246717773
+    second: UI_Steel_86
+  - first:
+      213: 4719623894150800675
+    second: UI_Steel_87
+  - first:
+      213: 3480289614734958081
+    second: UI_Steel_88
+  - first:
+      213: -4884425199636314455
+    second: UI_Steel_89
+  - first:
+      213: -5825647385784430032
+    second: UI_Steel_90
+  - first:
+      213: -2282180861772106722
+    second: UI_Steel_91
+  - first:
+      213: -4699994222072144712
+    second: UI_Steel_92
+  - first:
+      213: -5065785415051003626
+    second: UI_Steel_93
+  - first:
+      213: 1386658191987275192
+    second: UI_Steel_94
+  - first:
+      213: -112361608562385597
+    second: UI_Steel_95
+  - first:
+      213: 255300946551572415
+    second: UI_Steel_96
+  - first:
+      213: -3963544667952303558
+    second: UI_Steel_97
+  - first:
+      213: 7768999270063760088
+    second: UI_Steel_98
+  - first:
+      213: -1196218343837029239
+    second: UI_Steel_99
+  - first:
+      213: 5436506666662465997
+    second: UI_Steel_100
+  - first:
+      213: -9131360074227388790
+    second: UI_Steel_101
+  - first:
+      213: 2674835120386316626
+    second: UI_Steel_102
+  - first:
+      213: 8608741595601600258
+    second: UI_Steel_103
+  - first:
+      213: -1322781803884179177
+    second: UI_Steel_104
+  - first:
+      213: -8336940906651467421
+    second: UI_Steel_105
+  - first:
+      213: -7406221079464198919
+    second: UI_Steel_106
+  - first:
+      213: -5745736364297422644
+    second: UI_Steel_107
+  - first:
+      213: 8057321342294761654
+    second: UI_Steel_108
+  - first:
+      213: 6695798952798861100
+    second: UI_Steel_109
+  - first:
+      213: 1483038264374856136
+    second: UI_Steel_110
+  - first:
+      213: -4729163317229036381
+    second: UI_Steel_111
+  - first:
+      213: 8421609988584213886
+    second: UI_Steel_112
+  - first:
+      213: 522755992920589218
+    second: UI_Steel_113
+  - first:
+      213: 3026274693166119065
+    second: UI_Steel_114
+  - first:
+      213: -614035408952085267
+    second: UI_Steel_115
+  - first:
+      213: -5989159439844408761
+    second: UI_Steel_116
+  - first:
+      213: -2997759219062004476
+    second: UI_Steel_117
+  - first:
+      213: 4534342422963650314
+    second: UI_Steel_118
+  - first:
+      213: 4087229050592659059
+    second: UI_Steel_119
+  - first:
+      213: -6075004114949903383
+    second: UI_Steel_120
+  - first:
+      213: -1761533943482976765
+    second: UI_Steel_121
+  - first:
+      213: -7091226832253322177
+    second: UI_Steel_122
+  - first:
+      213: 6876290190723711849
+    second: UI_Steel_123
+  - first:
+      213: -1446849256995507436
+    second: UI_Steel_124
+  - first:
+      213: -7037478585329469143
+    second: UI_Steel_125
+  - first:
+      213: 827167177571565026
+    second: UI_Steel_126
+  - first:
+      213: 4759100376910783605
+    second: UI_Steel_127
+  - first:
+      213: 4786666514479391901
+    second: UI_Steel_128
+  - first:
+      213: -5898169070782746476
+    second: UI_Steel_129
+  - first:
+      213: -2264118136359168975
+    second: UI_Steel_130
+  - first:
+      213: -1459391540058231960
+    second: UI_Steel_131
+  - first:
+      213: 7621280776052131731
+    second: UI_Steel_132
+  - first:
+      213: -6478440237239846550
+    second: UI_Steel_133
+  - first:
+      213: -8995366292605640591
+    second: UI_Steel_134
+  - first:
+      213: 2471707005343380043
+    second: UI_Steel_135
+  - first:
+      213: -6854292400500346382
+    second: UI_Steel_136
+  - first:
+      213: -38005709799233726
+    second: UI_Steel_137
+  - first:
+      213: -7899620919188046946
+    second: UI_Steel_138
+  - first:
+      213: -5251635130643399388
+    second: UI_Steel_139
+  - first:
+      213: 3628072943947349822
+    second: UI_Steel_140
+  - first:
+      213: 273392423065021477
+    second: UI_Steel_141
+  - first:
+      213: 6157354652071613757
+    second: UI_Steel_142
+  - first:
+      213: -2470818071064747675
+    second: UI_Steel_143
+  - first:
+      213: -6990447994298918084
+    second: UI_Steel_144
+  - first:
+      213: 5620414686806094607
+    second: UI_Steel_145
+  - first:
+      213: -850764430529967309
+    second: UI_Steel_146
+  - first:
+      213: -4739855437658861025
+    second: UI_Steel_147
+  - first:
+      213: 3864970393273449846
+    second: UI_Steel_148
+  - first:
+      213: -5206812198945123741
+    second: UI_Steel_149
+  - first:
+      213: 705191191706537126
+    second: UI_Steel_150
+  - first:
+      213: -1931831428707834865
+    second: UI_Steel_151
+  - first:
+      213: 96670521636248307
+    second: UI_Steel_152
+  - first:
+      213: -6278455486067776981
+    second: UI_Steel_153
+  - first:
+      213: 9187356729214552499
+    second: UI_Steel_154
+  - first:
+      213: 4500618380326498894
+    second: UI_Steel_155
+  - first:
+      213: -2628019047385560274
+    second: UI_Steel_156
+  - first:
+      213: -5272207475566658267
+    second: UI_Steel_157
+  - first:
+      213: -6757625243763744236
+    second: UI_Steel_158
+  - first:
+      213: 1567841430043133913
+    second: UI_Steel_159
+  - first:
+      213: -3716960906234528173
+    second: UI_Steel_160
+  - first:
+      213: 8505693512563507274
+    second: UI_Steel_161
+  - first:
+      213: -4666287012873546849
+    second: UI_Steel_162
+  - first:
+      213: 6370138736979082436
+    second: UI_Steel_163
+  - first:
+      213: 4303946569480090971
+    second: UI_Steel_164
+  - first:
+      213: 8700803133580179609
+    second: UI_Steel_165
+  - first:
+      213: 5649205473571074731
+    second: UI_Steel_166
+  - first:
+      213: -8848747651019412291
+    second: UI_Steel_167
+  - first:
+      213: 4174429906891726849
+    second: UI_Steel_168
+  - first:
+      213: -218860107739065369
+    second: UI_Steel_169
+  - first:
+      213: 6158525593898120153
+    second: UI_Steel_170
+  - first:
+      213: -1463599687549333632
+    second: UI_Steel_171
+  - first:
+      213: -773979879084355661
+    second: UI_Steel_172
+  - first:
+      213: 8393117386066728444
+    second: UI_Steel_173
+  - first:
+      213: 6127719393219860204
+    second: UI_Steel_174
+  - first:
+      213: 8738350494905783959
+    second: UI_Steel_175
+  - first:
+      213: -395471484341541154
+    second: UI_Steel_176
+  - first:
+      213: 6513429464630923504
+    second: UI_Steel_177
+  - first:
+      213: -5998378661880465807
+    second: UI_Steel_178
+  - first:
+      213: -979064394556433864
+    second: UI_Steel_179
+  - first:
+      213: -5826760796938867535
+    second: UI_Steel_180
+  - first:
+      213: -4544945476989259245
+    second: UI_Steel_181
+  - first:
+      213: 3375146300325032209
+    second: UI_Steel_182
+  - first:
+      213: -3676871558904490992
+    second: UI_Steel_183
+  - first:
+      213: 5124846014197025585
+    second: UI_Steel_184
+  - first:
+      213: 1360796317104855085
+    second: UI_Steel_185
+  - first:
+      213: 7718349295382031548
+    second: UI_Steel_186
+  - first:
+      213: -6056604737845368304
+    second: UI_Steel_187
+  - first:
+      213: 2323228698880767617
+    second: UI_Steel_188
+  - first:
+      213: 6593169980172243913
+    second: UI_Steel_189
+  - first:
+      213: -170489967409090628
+    second: UI_Steel_190
+  - first:
+      213: 3150359161216894431
+    second: UI_Steel_191
+  - first:
+      213: 7367078006096091555
+    second: UI_Steel_192
+  - first:
+      213: -9179923235163684280
+    second: UI_Steel_193
+  - first:
+      213: -3174444694644193848
+    second: UI_Steel_194
+  - first:
+      213: -5589500941150178029
+    second: UI_Steel_195
+  - first:
+      213: 8741400483776675487
+    second: UI_Steel_196
+  - first:
+      213: -1393699068199073873
+    second: UI_Steel_197
+  - first:
+      213: 1511279526002768410
+    second: UI_Steel_198
+  - first:
+      213: 5508469568957635268
+    second: UI_Steel_199
+  - first:
+      213: -1356172728448027090
+    second: UI_Steel_200
+  - first:
+      213: 4168229297914209127
+    second: UI_Steel_201
+  - first:
+      213: 2340273529091511106
+    second: UI_Steel_202
+  - first:
+      213: 2898881067360297851
+    second: UI_Steel_203
+  - first:
+      213: 6455537150013051534
+    second: UI_Steel_204
+  - first:
+      213: 7624253049182300641
+    second: UI_Steel_205
+  - first:
+      213: -5711628920453266101
+    second: UI_Steel_206
+  - first:
+      213: -5683138972105967736
+    second: UI_Steel_207
+  - first:
+      213: -8454909558403594912
+    second: UI_Steel_208
+  - first:
+      213: 1930944325715757671
+    second: UI_Steel_209
+  - first:
+      213: -590102490706226209
+    second: UI_Steel_210
+  - first:
+      213: 8251475383818122181
+    second: UI_Steel_211
+  - first:
+      213: -4650931928083046293
+    second: UI_Steel_212
+  - first:
+      213: 7091661969273465478
+    second: UI_Steel_213
+  - first:
+      213: 1340360877519749322
+    second: UI_Steel_214
+  - first:
+      213: 7466385377983770898
+    second: UI_Steel_215
+  - first:
+      213: 3343023741844578854
+    second: UI_Steel_216
+  - first:
+      213: -4996900797365983958
+    second: UI_Steel_217
+  - first:
+      213: -8531937652209822725
+    second: UI_Steel_218
+  - first:
+      213: -4689883631713722641
+    second: UI_Steel_219
+  - first:
+      213: 2514060798394055018
+    second: UI_Steel_220
+  - first:
+      213: -3028393785493451435
+    second: UI_Steel_221
+  - first:
+      213: -1497016122320375649
+    second: UI_Steel_222
+  - first:
+      213: -1171928400805392385
+    second: UI_Steel_223
+  - first:
+      213: -905073289515129914
+    second: UI_Steel_224
+  - first:
+      213: 2449371201655571475
+    second: UI_Steel_225
+  - first:
+      213: 735512701111060741
+    second: UI_Steel_226
+  - first:
+      213: -6612103160374211314
+    second: UI_Steel_227
+  - first:
+      213: -5641398528525267976
+    second: UI_Steel_228
+  - first:
+      213: 3819753865134111376
+    second: UI_Steel_229
+  - first:
+      213: -5027858627336239215
+    second: UI_Steel_230
+  - first:
+      213: 6541753888334862297
+    second: UI_Steel_231
+  - first:
+      213: 4834999907974423834
+    second: UI_Steel_232
+  - first:
+      213: -4371632668731886913
+    second: UI_Steel_233
+  - first:
+      213: -6735116646489550521
+    second: UI_Steel_234
+  - first:
+      213: -5929965600654629598
+    second: UI_Steel_235
+  - first:
+      213: -3738558826766075042
+    second: UI_Steel_236
+  - first:
+      213: -5895491565669783099
+    second: UI_Steel_237
+  - first:
+      213: 4797706842031480219
+    second: UI_Steel_238
+  - first:
+      213: -4255247423266245238
+    second: UI_Steel_239
+  - first:
+      213: -2028202284546091612
+    second: UI_Steel_240
+  - first:
+      213: -4189822636805143113
+    second: UI_Steel_241
+  - first:
+      213: 687103563326076723
+    second: UI_Steel_242
+  - first:
+      213: 6556443742673046581
+    second: UI_Steel_243
+  - first:
+      213: -6279238348434969971
+    second: UI_Steel_244
+  - first:
+      213: -4702358525379250618
+    second: UI_Steel_245
+  - first:
+      213: -5008873289042369575
+    second: UI_Steel_246
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_Steel_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 447
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4c0ffc0b2eca1c0800000000000000
+      internalID: -4490965479364442914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_1
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386d08d0501cd8de0800000000000000
+      internalID: -1329194087558883709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_2
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 452
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd2e1bcc3df60d10800000000000000
+      internalID: 2091637514507791802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_3
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4194528e5a3d9d400800000000000000
+      internalID: 349543155615746324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_4
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 452
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f76f934a5958cf10800000000000000
+      internalID: 2290178654734346233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_5
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b624ededa4b47190800000000000000
+      internalID: -7965543181798070602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_6
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 452
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7007440181f4b9ca0800000000000000
+      internalID: -6009122313025064953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 420
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c78fa5c76de624c0800000000000000
+      internalID: -4312498563206641720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_8
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d09f4c04527ded0800000000000000
+      internalID: -2389400117183967936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_9
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 452
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c693f13ce8a4040800000000000000
+      internalID: 4632672135397600411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_10
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27301283cc94dbfe0800000000000000
+      internalID: -1171699186582617230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_11
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 420
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c52818019c0457c0800000000000000
+      internalID: -4083625145072605756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_12
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0c6f0b9451b11b0800000000000000
+      internalID: -5684926698379362113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_13
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e1df764466e6ca0800000000000000
+      internalID: -6021763207759323532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_14
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40982e081de3bbb60800000000000000
+      internalID: 7762867452234598660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 420
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fac00287e0d1420800000000000000
+      internalID: 2602252068786581394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_16
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edda35f95495ee5c0800000000000000
+      internalID: -4184308848219935266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_17
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2db68d206b541050800000000000000
+      internalID: 5770337491207241003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_18
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1aae1a2e5db18a0800000000000000
+      internalID: -6333233281610636867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_19
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7086bdac6c7601450800000000000000
+      internalID: 6057455602317879303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_20
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec471ccda2bf3b9a0800000000000000
+      internalID: -6218350498957658930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_21
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 420
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e8be890f5131470800000000000000
+      internalID: 8364053056059051666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_22
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 420
+        width: 13
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c2c7466b2e54010800000000000000
+      internalID: 1172592550997666839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_23
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 452
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524468cb3f96250f0800000000000000
+      internalID: -1129724060955687899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_24
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85179b60208c5aea0800000000000000
+      internalID: -5862059428924526248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_25
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 452
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e58c36fa6d4729b0800000000000000
+      internalID: -5105026530808134170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_26
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 420
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341e86b1cf1bf4f70800000000000000
+      internalID: 9173746662326722883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_27
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4cfd02d921918a20800000000000000
+      internalID: 3062888830392466507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_28
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd0247cdb9e16720800000000000000
+      internalID: 2837806241521208823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_29
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e79340b17674bd10800000000000000
+      internalID: 2140465953568430057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_30
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64fc6ddc258e09de0800000000000000
+      internalID: -1328306447735926970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_31
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 452
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10afea152d8e71b60800000000000000
+      internalID: 7716892476533832193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_32
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 420
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2162f1fb803b39660800000000000000
+      internalID: 7391448263592715794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_33
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 420
+        width: 13
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399093ad193397e50800000000000000
+      internalID: 6807529013271660947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_34
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29853125450ac540800000000000000
+      internalID: 5028837728380619052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_35
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80c57c78612f1730800000000000000
+      internalID: 3971930129012473995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_36
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47483e2d6fff6c4c0800000000000000
+      internalID: -4267442161321802636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_37
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3e3e2aced5406c0800000000000000
+      internalID: -4178111283366468646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_38
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 402
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc4851a788448f40800000000000000
+      internalID: 5729784373286816969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_39
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fd1c52c273d55c0800000000000000
+      internalID: -4225160212652105851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_40
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 402
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e21e3198a324bc40800000000000000
+      internalID: 5527081849588683490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_41
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 388
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225703a1195174fd0800000000000000
+      internalID: -2357892166951340766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_42
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f12d2b25ae820b20800000000000000
+      internalID: 3099196333629448688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_43
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12ebf0cc0ca8bd60800000000000000
+      internalID: 7906258316626223647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_44
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de24e6990108f8a20800000000000000
+      internalID: 3066810680044569325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_45
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6839ebb3259626990800000000000000
+      internalID: -7394231836278353018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_46
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04eb547311c3e1b0800000000000000
+      internalID: -5628442819982269428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_47
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54b1bd94fd3da8f0800000000000000
+      internalID: -527697460505496485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_48
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe2829ae46e71570800000000000000
+      internalID: 8437465652421734143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_49
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3def2919a7b39e0800000000000000
+      internalID: -1640582873591393290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_50
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c7c2f60f6130d30800000000000000
+      internalID: 4396382883156884631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_51
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 388
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e183e81e49c5bd8a0800000000000000
+      internalID: -6279323460928915426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_52
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcc8e870af9b5e60800000000000000
+      internalID: 7952125078624849116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_53
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 388
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988cc11ee726fb8f0800000000000000
+      internalID: -522590734669526903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_54
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d23461a52ff58cd0800000000000000
+      internalID: -2556356676376317228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_55
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c936d2915f9d09130800000000000000
+      internalID: 3571594151217423260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_56
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48b7a328ec4dfd40800000000000000
+      internalID: 5619732469942564940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_57
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c929f008da8300c0800000000000000
+      internalID: -4610688933163357759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_58
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc3a1fb495fda540800000000000000
+      internalID: 5020939178798103771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_59
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df0f550fdb1418b0800000000000000
+      internalID: -5182486626514825262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_60
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17585bbf72f5cf90800000000000000
+      internalID: -6933869420849113314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_61
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a220f1dde5dc07350800000000000000
+      internalID: 6012531309860028970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_62
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1df9f6b81238450800000000000000
+      internalID: 6089748003891958202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_63
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c276b78a2e59ab610800000000000000
+      internalID: 1637786215224403756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_64
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bc599ba28df8a50800000000000000
+      internalID: 6525672063096965985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_65
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 356
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a70de29f6d1ba720800000000000000
+      internalID: 2858410753540294567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_66
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 356
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d7e744dc1bdfe00800000000000000
+      internalID: 1080214980814339430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_67
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 356
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20932919f5b21b220800000000000000
+      internalID: 2499826957631502594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_68
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62ee3eac597766c0800000000000000
+      internalID: -4150215092631313810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_69
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 356
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb559c3440480e7f0800000000000000
+      internalID: -585322797706160706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_70
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 356
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c86d3ae7d701f50800000000000000
+      internalID: 6850113016098622557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_71
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 356
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d67365e6ee27a20800000000000000
+      internalID: 3058769254598274356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_72
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 324
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb0a7a2533f536a0800000000000000
+      internalID: -6469997879976391699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_73
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 324
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a1ca986195b6c70800000000000000
+      internalID: 8965357436545014351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_74
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 324
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab591056306556140800000000000000
+      internalID: 4712267157692585402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_75
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 324
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e261eb96e6e867ab0800000000000000
+      internalID: -5010660930531486162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_76
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 324
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43bacadbfb0a0480800000000000000
+      internalID: -8932313734600543409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_77
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8987c04c553d1de0800000000000000
+      internalID: -1360872842055939699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_78
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df9cab760c242cd0800000000000000
+      internalID: -2583891879847485482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_79
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 335
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff21a4f55a2f7f6d0800000000000000
+      internalID: -2956627838263225601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_80
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 324
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b604cc19d8239100800000000000000
+      internalID: 113479328570017459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_81
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 335
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce1386e07c69bcd0800000000000000
+      internalID: -2541881282514444607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_82
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 324
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c09ed47035a0e60800000000000000
+      internalID: 7929241384776174599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_83
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 324
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79366fe4f0f122740800000000000000
+      internalID: 5125693476510786455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_84
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 334
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07cac1d91a68d8b0800000000000000
+      internalID: -5127231516634855669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_85
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 324
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5f5041bbb6ba550800000000000000
+      internalID: 6173146165480388061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_86
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 324
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b41e862723fa22d0800000000000000
+      internalID: -3302560027246717773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_87
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 334
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325ed441de87f7140800000000000000
+      internalID: 4719623894150800675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_88
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 324
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e12c917f87c4030800000000000000
+      internalID: 3480289614734958081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_89
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 324
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a606b3e829073cb0800000000000000
+      internalID: -4884425199636314455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_90
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032d2a77194272fa0800000000000000
+      internalID: -5825647385784430032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_91
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 324
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14f0e409901450e0800000000000000
+      internalID: -2282180861772106722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_92
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 324
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc500b182446ceb0800000000000000
+      internalID: -4699994222072144712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_93
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 324
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619b7833107b2b9b0800000000000000
+      internalID: -5065785415051003626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_94
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 292
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5794e57466e3310800000000000000
+      internalID: 1386658191987275192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_95
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 292
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d5f3b56bfc07ef0800000000000000
+      internalID: -112361608562385597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_96
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 292
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb70706bbd20b8300800000000000000
+      internalID: 255300946551572415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_97
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 303
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a323f4fcf19aef8c0800000000000000
+      internalID: -3963544667952303558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_98
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 292
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d26b689ca701db60800000000000000
+      internalID: 7768999270063760088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_99
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 292
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ca9cd01cd266fe0800000000000000
+      internalID: -1196218343837029239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_100
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 300
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1957d620a527b40800000000000000
+      internalID: 5436506666662465997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_101
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 305
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eed7b7464e64180800000000000000
+      internalID: -9131360074227388790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_102
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2599d5fbe5cee1520800000000000000
+      internalID: 2674835120386316626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_103
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 292
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f76f0ced4687770800000000000000
+      internalID: 8608741595601600258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_104
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 292
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711122035f884ade0800000000000000
+      internalID: -1322781803884179177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_105
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 306
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361cd999a6c3d4c80800000000000000
+      internalID: -8336940906651467421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_106
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 292
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcb6860b21d73990800000000000000
+      internalID: -7406221079464198919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_107
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 292
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8f109083b0340b0800000000000000
+      internalID: -5745736364297422644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_108
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 292
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b027a0421b51df60800000000000000
+      internalID: 8057321342294761654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_109
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 296
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c273205fba14cec50800000000000000
+      internalID: 6695798952798861100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c90068a17fc49410800000000000000
+      internalID: 1483038264374856136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_111
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 264
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac51c7e403ae5eb0800000000000000
+      internalID: -4729163317229036381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_112
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 264
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d817e3aa19fd470800000000000000
+      internalID: 8421609988584213886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_113
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 264
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a30d3e4ec3314700800000000000000
+      internalID: 522755992920589218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_114
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 264
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998bbeeaccc7ff920800000000000000
+      internalID: 3026274693166119065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_115
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de436e18c028a77f0800000000000000
+      internalID: -614035408952085267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_116
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74285eca83b32eca0800000000000000
+      internalID: -5989159439844408761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_117
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40528a18fd1d566d0800000000000000
+      internalID: -2997759219062004476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_118
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f7bb2e8683dee30800000000000000
+      internalID: 4534342422963650314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_119
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3768b3c9a21c8b830800000000000000
+      internalID: 4087229050592659059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_120
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebef57b1ff31bba0800000000000000
+      internalID: -6075004114949903383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_121
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 232
+        width: 13
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30677ee1636cd87e0800000000000000
+      internalID: -1761533943482976765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_122
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 264
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c72d954c6e69d90800000000000000
+      internalID: -7091226832253322177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_123
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 264
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963079e0f7d7d6f50800000000000000
+      internalID: 6876290190723711849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_124
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413be393442cbebe0800000000000000
+      internalID: -1446849256995507436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_125
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929b407438ad55e90800000000000000
+      internalID: -7037478585329469143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_126
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 264
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edf30d5a20ba7b00800000000000000
+      internalID: 827167177571565026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_127
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 264
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574e138f398bb0240800000000000000
+      internalID: 4759100376910783605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_128
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d942dc585d7ad6240800000000000000
+      internalID: 4786666514479391901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_129
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4907cceda7e752ea0800000000000000
+      internalID: -5898169070782746476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_130
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134dac00d8c3490e0800000000000000
+      internalID: -2264118136359168975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_131
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 232
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b6e9260233fbbe0800000000000000
+      internalID: -1459391540058231960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_132
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397c91e8c7a34c960800000000000000
+      internalID: 7621280776052131731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_133
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 232
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69b8b0bde4f716a0800000000000000
+      internalID: -6478440237239846550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_134
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170e7b0340a0a2380800000000000000
+      internalID: -8995366292605640591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_135
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 232
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42365afc644d4220800000000000000
+      internalID: 2471707005343380043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_136
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f174899069a0e0a0800000000000000
+      internalID: -6854292400500346382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_137
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247eaff120af87ff0800000000000000
+      internalID: -38005709799233726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_138
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 232
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b3d83c0a8ee5290800000000000000
+      internalID: -7899620919188046946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_139
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42db90c4ca17e17b0800000000000000
+      internalID: -5251635130643399388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_140
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 232
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fff23ce11895230800000000000000
+      internalID: 3628072943947349822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_141
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ce215d5f84bc300800000000000000
+      internalID: 273392423065021477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_142
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35d3d8de61537550800000000000000
+      internalID: 6157354652071613757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_143
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 232
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561e1992e04e5bdd0800000000000000
+      internalID: -2470818071064747675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_144
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 200
+        width: 9
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b98fe0690fcfe90800000000000000
+      internalID: -6990447994298918084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_145
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0337712169bffd40800000000000000
+      internalID: 5620414686806094607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_146
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b49ba024a7134f0800000000000000
+      internalID: -850764430529967309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_147
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12d3af9796a83eb0800000000000000
+      internalID: -4739855437658861025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_148
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d377e581223a530800000000000000
+      internalID: 3864970393273449846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_149
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 210
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36294b554efadb7b0800000000000000
+      internalID: -5206812198945123741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_150
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac076017a759c900800000000000000
+      internalID: 705191191706537126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_151
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 210
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f042fe50d81c035e0800000000000000
+      internalID: -1931831428707834865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_152
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 200
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa5166c351775100800000000000000
+      internalID: 96670521636248307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_153
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22e3d600027ed8a0800000000000000
+      internalID: -6278455486067776981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_154
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9c0adb44c008f70800000000000000
+      internalID: 9187356729214552499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_155
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4274f45298657e30800000000000000
+      internalID: 4500618380326498894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_156
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b8f99a996678bd0800000000000000
+      internalID: -2628019047385560274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_157
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52db0bcfb3b55d6b0800000000000000
+      internalID: -5272207475566658267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_158
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412ef3ce4a71832a0800000000000000
+      internalID: -6757625243763744236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_159
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d78cdd497712c510800000000000000
+      internalID: 1567841430043133913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_160
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 200
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e70e3cfb3ba6cc0800000000000000
+      internalID: -3716960906234528173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_161
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4041b04f2b4a0670800000000000000
+      internalID: 8505693512563507274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_162
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 200
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9357a15fa40e3fb0800000000000000
+      internalID: -4666287012873546849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_163
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 200
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccf79b4e67476850800000000000000
+      internalID: 6370138736979082436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_164
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b553f160a90babb30800000000000000
+      internalID: 4303946569480090971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_165
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998f6a5e9567fb870800000000000000
+      internalID: 8700803133580179609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_166
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2756b8272066e40800000000000000
+      internalID: 5649205473571074731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_167
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc6ae1e4eee23580800000000000000
+      internalID: -8848747651019412291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_168
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1006c0c12ed8ee930800000000000000
+      internalID: 4174429906891726849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_169
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e395be34e376fcf0800000000000000
+      internalID: -218860107739065369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_170
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3f27cf56a777550800000000000000
+      internalID: 6158525593898120153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_171
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fcf32b6df30bbe0800000000000000
+      internalID: -1463599687549333632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_172
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf80e396654245f0800000000000000
+      internalID: -773979879084355661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_173
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf599a24bc75a7470800000000000000
+      internalID: 8393117386066728444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_174
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6542472580a0550800000000000000
+      internalID: 6127719393219860204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_175
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 168
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796d7b33a7bd44970800000000000000
+      internalID: 8738350494905783959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_176
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6a601c7c0038af0800000000000000
+      internalID: -395471484341541154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_177
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f093e4a699546a50800000000000000
+      internalID: 6513429464630923504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_178
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176f456436a71cca0800000000000000
+      internalID: -5998378661880465807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_179
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 168
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a1b36de1aa962f0800000000000000
+      internalID: -979064394556433864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_180
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 168
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc694b3def232fa0800000000000000
+      internalID: -5826760796938867535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_181
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 168
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31279883b2c1de0c0800000000000000
+      internalID: -4544945476989259245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_182
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 136
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111f8d78dade6de20800000000000000
+      internalID: 3375146300325032209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_183
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 136
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014d2ce4cc029fcc0800000000000000
+      internalID: -3676871558904490992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_184
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 146
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b4acc1c4c1f1740800000000000000
+      internalID: 5124846014197025585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_185
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 133
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28d1b46a0582e210800000000000000
+      internalID: 1360796317104855085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_186
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 133
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbce1a36ac51d1b60800000000000000
+      internalID: 7718349295382031548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_187
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a67c7841e92fba0800000000000000
+      internalID: -6056604737845368304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_188
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186f7c05134cd3020800000000000000
+      internalID: 2323228698880767617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_189
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c39fe33a25af7b50800000000000000
+      internalID: 6593169980172243913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_190
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf20d6274c42adf0800000000000000
+      internalID: -170489967409090628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_191
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd50b3f37f258bb20800000000000000
+      internalID: 3150359161216894431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_192
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a953f10a6e1d3660800000000000000
+      internalID: 7367078006096091555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_193
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 142
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842c6b6747c5a9080800000000000000
+      internalID: -9179923235163684280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_194
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 142
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c50c908e5b12f3d0800000000000000
+      internalID: -3174444694644193848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_195
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 136
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315380b228a1e62b0800000000000000
+      internalID: -5589500941150178029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_196
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 136
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ebfe21d61bf4970800000000000000
+      internalID: 8741400483776675487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_197
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 136
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa78334e41698ace0800000000000000
+      internalID: -1393699068199073873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_198
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 136
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a37b7c8b429f410800000000000000
+      internalID: 1511279526002768410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_199
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 136
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cad4c943e3027c40800000000000000
+      internalID: 5508469568957635268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_200
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 133
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2678cab618ed2de0800000000000000
+      internalID: -1356172728448027090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_201
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 133
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7636d84567688d930800000000000000
+      internalID: 4168229297914209127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_202
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 136
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243dfba10625a7020800000000000000
+      internalID: 2340273529091511106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_203
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 136
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73ad1ac8f4ea3820800000000000000
+      internalID: 2898881067360297851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_204
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 104
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e829dd4c5dca69950800000000000000
+      internalID: 6455537150013051534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_205
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 104
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e92332d0c9cec960800000000000000
+      internalID: 7624253049182300641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_206
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 108
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45098322c73cb0b0800000000000000
+      internalID: -5711628920453266101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_207
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 111
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887f176273f6121b0800000000000000
+      internalID: -5683138972105967736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_208
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 103
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0658c4b7d802aaa80800000000000000
+      internalID: -8454909558403594912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_209
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 105
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a085732a71cca10800000000000000
+      internalID: 1930944325715757671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_210
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 108
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3d16449e88fc7f0800000000000000
+      internalID: -590102490706226209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_211
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 113
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3fb55b421238270800000000000000
+      internalID: 8251475383818122181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_212
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 109
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6066189d02947fb0800000000000000
+      internalID: -4650931928083046293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_213
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 113
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a21b1ecf4aa6260800000000000000
+      internalID: 7091661969273465478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_214
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac04567dd1be99210800000000000000
+      internalID: 1340360877519749322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_215
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 104
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211b4e251fded9760800000000000000
+      internalID: 7466385377983770898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_216
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 112
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622e750916ec46e20800000000000000
+      internalID: 3343023741844578854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_217
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 106
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a256223133177aab0800000000000000
+      internalID: -4996900797365983958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_218
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3d042d8e7789980800000000000000
+      internalID: -8531937652209822725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_219
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 104
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feed8cd5faf2aeeb0800000000000000
+      internalID: -4689883631713722641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_220
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a693300e9fcb3e220800000000000000
+      internalID: 2514060798394055018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_221
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d89afa5ebf8f5d0800000000000000
+      internalID: -3028393785493451435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_222
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90bf0ea4c7893be0800000000000000
+      internalID: -1497016122320375649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_223
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff8dcf14597cbfe0800000000000000
+      internalID: -1171928400805392385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_224
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3a1c273a88073f0800000000000000
+      internalID: -905073289515129914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_225
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31480cd612aedf120800000000000000
+      internalID: 2449371201655571475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_226
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 41
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509438d97e0153a00800000000000000
+      internalID: 735512701111060741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_227
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 41
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d48a345371d34a0800000000000000
+      internalID: -6612103160374211314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_228
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 41
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb07de7de9b5b1b0800000000000000
+      internalID: -5641398528525267976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_229
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a7eb407ed720530800000000000000
+      internalID: 3819753865134111376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_230
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1978db89735793ab0800000000000000
+      internalID: -5027858627336239215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_231
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 37
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7da32708af8ca50800000000000000
+      internalID: 6541753888334862297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_232
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15acd3acce591340800000000000000
+      internalID: 4834999907974423834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_233
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb23ebbef37d453c0800000000000000
+      internalID: -4371632668731886913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_234
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7419b2d181f0882a0800000000000000
+      internalID: -6735116646489550521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_235
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225e1ba54b784bda0800000000000000
+      internalID: -5929965600654629598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_236
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bf4b60e88fd1cc0800000000000000
+      internalID: -3738558826766075042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_237
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 38
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9e0fb18a10f2ea0800000000000000
+      internalID: -5895491565669783099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_238
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 5
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d5fb714f0e49240800000000000000
+      internalID: 4797706842031480219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_239
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 5
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85b1d8830352f4c0800000000000000
+      internalID: -4255247423266245238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_240
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 5
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a59ef0a4c06ad3e0800000000000000
+      internalID: -2028202284546091612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_241
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 5
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5c65da282cad5c0800000000000000
+      internalID: -4189822636805143113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_242
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 13
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337b4f7ec05198900800000000000000
+      internalID: 687103563326076723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_243
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 5
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c0cdfa8da2dfa50800000000000000
+      internalID: 6556443742673046581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_244
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 13
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ae58dadf9abd8a0800000000000000
+      internalID: -6279238348434969971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_245
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 5
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6467d38d5ddddbeb0800000000000000
+      internalID: -4702358525379250618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Steel_246
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 5
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3efa12848ec7ab0800000000000000
+      internalID: -5008873289042369575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UI_Steel_0: -4490965479364442914
+      UI_Steel_1: -1329194087558883709
+      UI_Steel_10: -1171699186582617230
+      UI_Steel_100: 5436506666662465997
+      UI_Steel_101: -9131360074227388790
+      UI_Steel_102: 2674835120386316626
+      UI_Steel_103: 8608741595601600258
+      UI_Steel_104: -1322781803884179177
+      UI_Steel_105: -8336940906651467421
+      UI_Steel_106: -7406221079464198919
+      UI_Steel_107: -5745736364297422644
+      UI_Steel_108: 8057321342294761654
+      UI_Steel_109: 6695798952798861100
+      UI_Steel_11: -4083625145072605756
+      UI_Steel_110: 1483038264374856136
+      UI_Steel_111: -4729163317229036381
+      UI_Steel_112: 8421609988584213886
+      UI_Steel_113: 522755992920589218
+      UI_Steel_114: 3026274693166119065
+      UI_Steel_115: -614035408952085267
+      UI_Steel_116: -5989159439844408761
+      UI_Steel_117: -2997759219062004476
+      UI_Steel_118: 4534342422963650314
+      UI_Steel_119: 4087229050592659059
+      UI_Steel_12: -5684926698379362113
+      UI_Steel_120: -6075004114949903383
+      UI_Steel_121: -1761533943482976765
+      UI_Steel_122: -7091226832253322177
+      UI_Steel_123: 6876290190723711849
+      UI_Steel_124: -1446849256995507436
+      UI_Steel_125: -7037478585329469143
+      UI_Steel_126: 827167177571565026
+      UI_Steel_127: 4759100376910783605
+      UI_Steel_128: 4786666514479391901
+      UI_Steel_129: -5898169070782746476
+      UI_Steel_13: -6021763207759323532
+      UI_Steel_130: -2264118136359168975
+      UI_Steel_131: -1459391540058231960
+      UI_Steel_132: 7621280776052131731
+      UI_Steel_133: -6478440237239846550
+      UI_Steel_134: -8995366292605640591
+      UI_Steel_135: 2471707005343380043
+      UI_Steel_136: -6854292400500346382
+      UI_Steel_137: -38005709799233726
+      UI_Steel_138: -7899620919188046946
+      UI_Steel_139: -5251635130643399388
+      UI_Steel_14: 7762867452234598660
+      UI_Steel_140: 3628072943947349822
+      UI_Steel_141: 273392423065021477
+      UI_Steel_142: 6157354652071613757
+      UI_Steel_143: -2470818071064747675
+      UI_Steel_144: -6990447994298918084
+      UI_Steel_145: 5620414686806094607
+      UI_Steel_146: -850764430529967309
+      UI_Steel_147: -4739855437658861025
+      UI_Steel_148: 3864970393273449846
+      UI_Steel_149: -5206812198945123741
+      UI_Steel_15: 2602252068786581394
+      UI_Steel_150: 705191191706537126
+      UI_Steel_151: -1931831428707834865
+      UI_Steel_152: 96670521636248307
+      UI_Steel_153: -6278455486067776981
+      UI_Steel_154: 9187356729214552499
+      UI_Steel_155: 4500618380326498894
+      UI_Steel_156: -2628019047385560274
+      UI_Steel_157: -5272207475566658267
+      UI_Steel_158: -6757625243763744236
+      UI_Steel_159: 1567841430043133913
+      UI_Steel_16: -4184308848219935266
+      UI_Steel_160: -3716960906234528173
+      UI_Steel_161: 8505693512563507274
+      UI_Steel_162: -4666287012873546849
+      UI_Steel_163: 6370138736979082436
+      UI_Steel_164: 4303946569480090971
+      UI_Steel_165: 8700803133580179609
+      UI_Steel_166: 5649205473571074731
+      UI_Steel_167: -8848747651019412291
+      UI_Steel_168: 4174429906891726849
+      UI_Steel_169: -218860107739065369
+      UI_Steel_17: 5770337491207241003
+      UI_Steel_170: 6158525593898120153
+      UI_Steel_171: -1463599687549333632
+      UI_Steel_172: -773979879084355661
+      UI_Steel_173: 8393117386066728444
+      UI_Steel_174: 6127719393219860204
+      UI_Steel_175: 8738350494905783959
+      UI_Steel_176: -395471484341541154
+      UI_Steel_177: 6513429464630923504
+      UI_Steel_178: -5998378661880465807
+      UI_Steel_179: -979064394556433864
+      UI_Steel_18: -6333233281610636867
+      UI_Steel_180: -5826760796938867535
+      UI_Steel_181: -4544945476989259245
+      UI_Steel_182: 3375146300325032209
+      UI_Steel_183: -3676871558904490992
+      UI_Steel_184: 5124846014197025585
+      UI_Steel_185: 1360796317104855085
+      UI_Steel_186: 7718349295382031548
+      UI_Steel_187: -6056604737845368304
+      UI_Steel_188: 2323228698880767617
+      UI_Steel_189: 6593169980172243913
+      UI_Steel_19: 6057455602317879303
+      UI_Steel_190: -170489967409090628
+      UI_Steel_191: 3150359161216894431
+      UI_Steel_192: 7367078006096091555
+      UI_Steel_193: -9179923235163684280
+      UI_Steel_194: -3174444694644193848
+      UI_Steel_195: -5589500941150178029
+      UI_Steel_196: 8741400483776675487
+      UI_Steel_197: -1393699068199073873
+      UI_Steel_198: 1511279526002768410
+      UI_Steel_199: 5508469568957635268
+      UI_Steel_2: 2091637514507791802
+      UI_Steel_20: -6218350498957658930
+      UI_Steel_200: -1356172728448027090
+      UI_Steel_201: 4168229297914209127
+      UI_Steel_202: 2340273529091511106
+      UI_Steel_203: 2898881067360297851
+      UI_Steel_204: 6455537150013051534
+      UI_Steel_205: 7624253049182300641
+      UI_Steel_206: -5711628920453266101
+      UI_Steel_207: -5683138972105967736
+      UI_Steel_208: -8454909558403594912
+      UI_Steel_209: 1930944325715757671
+      UI_Steel_21: 8364053056059051666
+      UI_Steel_210: -590102490706226209
+      UI_Steel_211: 8251475383818122181
+      UI_Steel_212: -4650931928083046293
+      UI_Steel_213: 7091661969273465478
+      UI_Steel_214: 1340360877519749322
+      UI_Steel_215: 7466385377983770898
+      UI_Steel_216: 3343023741844578854
+      UI_Steel_217: -4996900797365983958
+      UI_Steel_218: -8531937652209822725
+      UI_Steel_219: -4689883631713722641
+      UI_Steel_22: 1172592550997666839
+      UI_Steel_220: 2514060798394055018
+      UI_Steel_221: -3028393785493451435
+      UI_Steel_222: -1497016122320375649
+      UI_Steel_223: -1171928400805392385
+      UI_Steel_224: -905073289515129914
+      UI_Steel_225: 2449371201655571475
+      UI_Steel_226: 735512701111060741
+      UI_Steel_227: -6612103160374211314
+      UI_Steel_228: -5641398528525267976
+      UI_Steel_229: 3819753865134111376
+      UI_Steel_23: -1129724060955687899
+      UI_Steel_230: -5027858627336239215
+      UI_Steel_231: 6541753888334862297
+      UI_Steel_232: 4834999907974423834
+      UI_Steel_233: -4371632668731886913
+      UI_Steel_234: -6735116646489550521
+      UI_Steel_235: -5929965600654629598
+      UI_Steel_236: -3738558826766075042
+      UI_Steel_237: -5895491565669783099
+      UI_Steel_238: 4797706842031480219
+      UI_Steel_239: -4255247423266245238
+      UI_Steel_24: -5862059428924526248
+      UI_Steel_240: -2028202284546091612
+      UI_Steel_241: -4189822636805143113
+      UI_Steel_242: 687103563326076723
+      UI_Steel_243: 6556443742673046581
+      UI_Steel_244: -6279238348434969971
+      UI_Steel_245: -4702358525379250618
+      UI_Steel_246: -5008873289042369575
+      UI_Steel_25: -5105026530808134170
+      UI_Steel_26: 9173746662326722883
+      UI_Steel_27: 3062888830392466507
+      UI_Steel_28: 2837806241521208823
+      UI_Steel_29: 2140465953568430057
+      UI_Steel_3: 349543155615746324
+      UI_Steel_30: -1328306447735926970
+      UI_Steel_31: 7716892476533832193
+      UI_Steel_32: 7391448263592715794
+      UI_Steel_33: 6807529013271660947
+      UI_Steel_34: 5028837728380619052
+      UI_Steel_35: 3971930129012473995
+      UI_Steel_36: -4267442161321802636
+      UI_Steel_37: -4178111283366468646
+      UI_Steel_38: 5729784373286816969
+      UI_Steel_39: -4225160212652105851
+      UI_Steel_4: 2290178654734346233
+      UI_Steel_40: 5527081849588683490
+      UI_Steel_41: -2357892166951340766
+      UI_Steel_42: 3099196333629448688
+      UI_Steel_43: 7906258316626223647
+      UI_Steel_44: 3066810680044569325
+      UI_Steel_45: -7394231836278353018
+      UI_Steel_46: -5628442819982269428
+      UI_Steel_47: -527697460505496485
+      UI_Steel_48: 8437465652421734143
+      UI_Steel_49: -1640582873591393290
+      UI_Steel_5: -7965543181798070602
+      UI_Steel_50: 4396382883156884631
+      UI_Steel_51: -6279323460928915426
+      UI_Steel_52: 7952125078624849116
+      UI_Steel_53: -522590734669526903
+      UI_Steel_54: -2556356676376317228
+      UI_Steel_55: 3571594151217423260
+      UI_Steel_56: 5619732469942564940
+      UI_Steel_57: -4610688933163357759
+      UI_Steel_58: 5020939178798103771
+      UI_Steel_59: -5182486626514825262
+      UI_Steel_6: -6009122313025064953
+      UI_Steel_60: -6933869420849113314
+      UI_Steel_61: 6012531309860028970
+      UI_Steel_62: 6089748003891958202
+      UI_Steel_63: 1637786215224403756
+      UI_Steel_64: 6525672063096965985
+      UI_Steel_65: 2858410753540294567
+      UI_Steel_66: 1080214980814339430
+      UI_Steel_67: 2499826957631502594
+      UI_Steel_68: -4150215092631313810
+      UI_Steel_69: -585322797706160706
+      UI_Steel_7: -4312498563206641720
+      UI_Steel_70: 6850113016098622557
+      UI_Steel_71: 3058769254598274356
+      UI_Steel_72: -6469997879976391699
+      UI_Steel_73: 8965357436545014351
+      UI_Steel_74: 4712267157692585402
+      UI_Steel_75: -5010660930531486162
+      UI_Steel_76: -8932313734600543409
+      UI_Steel_77: -1360872842055939699
+      UI_Steel_78: -2583891879847485482
+      UI_Steel_79: -2956627838263225601
+      UI_Steel_8: -2389400117183967936
+      UI_Steel_80: 113479328570017459
+      UI_Steel_81: -2541881282514444607
+      UI_Steel_82: 7929241384776174599
+      UI_Steel_83: 5125693476510786455
+      UI_Steel_84: -5127231516634855669
+      UI_Steel_85: 6173146165480388061
+      UI_Steel_86: -3302560027246717773
+      UI_Steel_87: 4719623894150800675
+      UI_Steel_88: 3480289614734958081
+      UI_Steel_89: -4884425199636314455
+      UI_Steel_9: 4632672135397600411
+      UI_Steel_90: -5825647385784430032
+      UI_Steel_91: -2282180861772106722
+      UI_Steel_92: -4699994222072144712
+      UI_Steel_93: -5065785415051003626
+      UI_Steel_94: 1386658191987275192
+      UI_Steel_95: -112361608562385597
+      UI_Steel_96: 255300946551572415
+      UI_Steel_97: -3963544667952303558
+      UI_Steel_98: 7768999270063760088
+      UI_Steel_99: -1196218343837029239
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

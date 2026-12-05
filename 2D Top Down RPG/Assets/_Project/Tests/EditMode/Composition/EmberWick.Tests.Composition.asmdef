@@ -1,0 +1,23 @@
+{
+  "name": "EmberWick.Tests.Composition",
+  "rootNamespace": "EmberWick.Roguelite.Tests.Composition",
+  "references": [
+    "EmberWick.Composition",
+    "EmberWick.Gameplay",
+    "EmberWick.UI",
+    "EmberWick.Core",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}

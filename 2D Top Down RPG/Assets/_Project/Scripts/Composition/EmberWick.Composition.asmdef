@@ -1,0 +1,15 @@
+{
+  "name": "EmberWick.Composition",
+  "rootNamespace": "EmberWick.Roguelite.Composition",
+  "references": [
+    "EmberWick.Core",
+    "EmberWick.Gameplay",
+    "EmberWick.UI",
+    "EmberWick.Audio",
+    "Unity.InputSystem",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "DOTween.Modules"
+  ],
+  "autoReferenced": true
+}

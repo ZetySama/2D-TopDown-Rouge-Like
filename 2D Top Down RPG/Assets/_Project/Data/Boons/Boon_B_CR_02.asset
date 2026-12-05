@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87cd8407fa8a5df4aab9548185c8e995, type: 3}
+  m_Name: Boon_B_CR_02
+  m_EditorClassIdentifier: EmberWick.Gameplay::EmberWick.Roguelite.Gameplay.BoonDefinition
+  _id: B_CR_02
+  _sourceId: 12
+  _titleKey: boon.B_CR_02.title
+  _descriptionKey: boon.B_CR_02.desc
+  _defaultTitle: Kan Kokusu
+  _icon: {fileID: 21300000, guid: ddc43f01ab8b58741851c62845635c03, type: 3}
+  _category: 4
+  _element: 0
+  _minRarity: 1
+  _weight: 1
+  _isDuo: 0
+  _prerequisites: []
+  _levels:
+  - _stats:
+    - _stat: 5
+      _kind: 0
+      _value: 0.25
+      _scaleWithRarity: 1
+    _effects: []
+    _description: "Kritik \xE7arpan\u0131 +{0}"
+    _displayValue: 0.25
+    _scaleDisplay: 1
+  - _stats:
+    - _stat: 5
+      _kind: 0
+      _value: 0.45
+      _scaleWithRarity: 1
+    _effects: []
+    _description: "Kritik \xE7arpan\u0131 +{0}"
+    _displayValue: 0.45
+    _scaleDisplay: 1
+  - _stats:
+    - _stat: 5
+      _kind: 0
+      _value: 0.7
+      _scaleWithRarity: 1
+    _effects: []
+    _description: "Kritik \xE7arpan\u0131 +{0}"
+    _displayValue: 0.7
+    _scaleDisplay: 1
